@@ -1,14 +1,14 @@
 {
   "authority": {
     "compiler_is_source_of_catalogue": true,
-    "complete_snapshot_sha256": "f906817c51f296f1795a2fba56689abdbd004956398dae583e24ddcabdbfaf2e",
-    "dictionary_sha256": "fb0652ae6050b400dfbf857f0ab3d85a595f2d60fd120824511998f275e63980",
+    "complete_snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe",
+    "dictionary_sha256": "fdd70b341f1b31a8e055d4bd863ddf4be7392a47a66433aee0eac90f453dab0a",
     "generated": true,
-    "masterdata_sha256": "ae3917369af4e85e5c1a31259d73baff042fd5dc17c614f0423af700fdbf89bd",
+    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
     "numeric_values_manual": false,
-    "runtime_enums_sha256": "9ef98dadae11b9e817a450de0be7fe56deb454b3bbf14257c6417ba03844b090"
+    "runtime_enums_sha256": "25176fa9217003b019b5dab8f0f58bd7d3c833f9540425bcc2d678222eafbfd8"
   },
-  "baseline_version": "1.6.1.1",
+  "baseline_version": "1.7.0.1",
   "bindings": {
     "panel_profile": {
       "10110020": "panel.10110020",
@@ -1809,7 +1809,7 @@
     "cost_asset_policy": "RESOLVE_THUMBNAIL_LOGICAL_PATH_TO_CERTIFIED_CONVERTED_PNG_SHA256",
     "critical_additive_rate_formula": "add_value/10000 percentage points",
     "fixed_point_scale": 10000,
-    "fixed_point_scale_inference_occurrences": 2396,
+    "fixed_point_scale_inference_occurrences": 1762,
     "healing_interpolation_policy": "DISPLAY_ENDPOINTS_AND_MARK_FORMULA_UNRESOLVED",
     "last_on_hit_condition_policy": "RAW_THRESHOLD_RUNTIME_SEMANTICS_UNRESOLVED",
     "lottery_scale": 10000,
@@ -2040,7 +2040,7 @@
     },
     "vocations": 9
   },
-  "game_version": "1.6.1.4",
+  "game_version": "1.7.1.1",
   "panel_costs": {
     "10110010": {
       "cumulative_by_state": {
@@ -178897,44 +178897,18 @@
             "conditions": [
               "Compatible Memory requirement: Cost 90+.",
               "Compatible Memory requirement: Magical Might 100 or less.",
-              "Physical attacks only.",
               "Elemental damage only.",
-              "Magical attacks only.",
-              "Pick Skill attacks only."
+              "Magical attacks only."
             ],
             "description": "Increases fire, ice, lightning, earth,\nwind, light, and dark damage. Increases magical damage.",
             "id": "active",
             "label": "Active effect",
             "outputs": [
               {
-                "label": "Physical damage",
-                "provenance": {
-                  "ability_id": 303370020,
-                  "condition": "is_physical_attack==1&is_normal_element_attack==0",
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
-                  "raw": 10200,
-                  "table": "m_ability_correct_attack_damage"
-                },
-                "value": "+2%"
-              },
-              {
-                "label": "Magical damage",
-                "provenance": {
-                  "ability_id": 301820020,
-                  "condition": "is_magic_attack==1&is_normal_element_attack==0",
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
-                  "raw": 10200,
-                  "table": "m_ability_correct_attack_damage"
-                },
-                "value": "+2%"
-              },
-              {
                 "label": "Damage",
                 "provenance": {
-                  "ability_id": 202130020,
-                  "condition": "is_pick_skill_attack==1&is_normal_element_attack==0",
+                  "ability_id": 302130020,
+                  "condition": "is_normal_element_attack==0",
                   "field": "multiply_value",
                   "formula": "(raw/10000 - 1) × 100",
                   "raw": 10200,
@@ -178965,10 +178939,8 @@
       "conditions": [
         "Compatible Memory requirement: Cost 90+.",
         "Compatible Memory requirement: Magical Might 100 or less.",
-        "Physical attacks only.",
         "Elemental damage only.",
-        "Magical attacks only.",
-        "Pick Skill attacks only."
+        "Magical attacks only."
       ],
       "default_state": "active",
       "description": "Increases fire, ice, lightning, earth,\nwind, light, and dark damage. Increases magical damage.",
@@ -178987,7 +178959,7 @@
             "decoded_source_rows": [
               {
                 "row": {
-                  "ability_id": 303370020,
+                  "ability_id": 302130020,
                   "add_fixed_hit_chance_value": 0,
                   "critical_damage_add_rate": 0,
                   "fix_critical_damage_add_value": 0,
@@ -179000,45 +178972,7 @@
                   "multiply_attack_value": 10000,
                   "multiply_magic_value": 10000,
                   "multiply_value": 10200,
-                  "on_hit_condition": "is_physical_attack==1&is_normal_element_attack==0"
-                },
-                "table": "m_ability_correct_attack_damage"
-              },
-              {
-                "row": {
-                  "ability_id": 301820020,
-                  "add_fixed_hit_chance_value": 0,
-                  "critical_damage_add_rate": 0,
-                  "fix_critical_damage_add_value": 0,
-                  "fix_damage_add_value": 0,
-                  "flinch_add_value": 0,
-                  "hit_effect_name": null,
-                  "hitback_distance": 0,
-                  "hitback_time_frame": 0,
-                  "is_only_hit_back": 0,
-                  "multiply_attack_value": 10000,
-                  "multiply_magic_value": 10000,
-                  "multiply_value": 10200,
-                  "on_hit_condition": "is_magic_attack==1&is_normal_element_attack==0"
-                },
-                "table": "m_ability_correct_attack_damage"
-              },
-              {
-                "row": {
-                  "ability_id": 202130020,
-                  "add_fixed_hit_chance_value": 0,
-                  "critical_damage_add_rate": 0,
-                  "fix_critical_damage_add_value": 0,
-                  "fix_damage_add_value": 0,
-                  "flinch_add_value": 0,
-                  "hit_effect_name": null,
-                  "hitback_distance": 0,
-                  "hitback_time_frame": 0,
-                  "is_only_hit_back": 0,
-                  "multiply_attack_value": 10000,
-                  "multiply_magic_value": 10000,
-                  "multiply_value": 10200,
-                  "on_hit_condition": "is_pick_skill_attack==1&is_normal_element_attack==0"
+                  "on_hit_condition": "is_normal_element_attack==0"
                 },
                 "table": "m_ability_correct_attack_damage"
               }
@@ -185400,10 +185334,8 @@
               "Compatible Memory requirement: Magical Mending 40 or less.",
               "Compatible Memory requirement: ??? family.",
               "Compatible Memory requirement: Cost 15 or less.",
-              "Physical attacks only.",
               "Elemental damage only.",
               "Magical attacks only.",
-              "Pick Skill attacks only.",
               "Coup de Grâce attacks only."
             ],
             "description": "Increases the character's resilience. Increases fire, ice, lightning, earth,\nwind, light, and dark damage. Increases magical damage. Increases Coup de Grâce magical damage.",
@@ -185423,34 +185355,10 @@
                 "value": "+9"
               },
               {
-                "label": "Physical damage",
-                "provenance": {
-                  "ability_id": 303370030,
-                  "condition": "is_physical_attack==1&is_normal_element_attack==0",
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
-                  "raw": 10300,
-                  "table": "m_ability_correct_attack_damage"
-                },
-                "value": "+3%"
-              },
-              {
-                "label": "Magical damage",
-                "provenance": {
-                  "ability_id": 301820030,
-                  "condition": "is_magic_attack==1&is_normal_element_attack==0",
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
-                  "raw": 10300,
-                  "table": "m_ability_correct_attack_damage"
-                },
-                "value": "+3%"
-              },
-              {
                 "label": "Damage",
                 "provenance": {
-                  "ability_id": 202130030,
-                  "condition": "is_pick_skill_attack==1&is_normal_element_attack==0",
+                  "ability_id": 302130030,
+                  "condition": "is_normal_element_attack==0",
                   "field": "multiply_value",
                   "formula": "(raw/10000 - 1) × 100",
                   "raw": 10300,
@@ -185495,10 +185403,8 @@
         "Compatible Memory requirement: Magical Mending 40 or less.",
         "Compatible Memory requirement: ??? family.",
         "Compatible Memory requirement: Cost 15 or less.",
-        "Physical attacks only.",
         "Elemental damage only.",
         "Magical attacks only.",
-        "Pick Skill attacks only.",
         "Coup de Grâce attacks only."
       ],
       "default_state": "active",
@@ -185554,7 +185460,7 @@
             "decoded_source_rows": [
               {
                 "row": {
-                  "ability_id": 303370030,
+                  "ability_id": 302130030,
                   "add_fixed_hit_chance_value": 0,
                   "critical_damage_add_rate": 0,
                   "fix_critical_damage_add_value": 0,
@@ -185567,45 +185473,7 @@
                   "multiply_attack_value": 10000,
                   "multiply_magic_value": 10000,
                   "multiply_value": 10300,
-                  "on_hit_condition": "is_physical_attack==1&is_normal_element_attack==0"
-                },
-                "table": "m_ability_correct_attack_damage"
-              },
-              {
-                "row": {
-                  "ability_id": 301820030,
-                  "add_fixed_hit_chance_value": 0,
-                  "critical_damage_add_rate": 0,
-                  "fix_critical_damage_add_value": 0,
-                  "fix_damage_add_value": 0,
-                  "flinch_add_value": 0,
-                  "hit_effect_name": null,
-                  "hitback_distance": 0,
-                  "hitback_time_frame": 0,
-                  "is_only_hit_back": 0,
-                  "multiply_attack_value": 10000,
-                  "multiply_magic_value": 10000,
-                  "multiply_value": 10300,
-                  "on_hit_condition": "is_magic_attack==1&is_normal_element_attack==0"
-                },
-                "table": "m_ability_correct_attack_damage"
-              },
-              {
-                "row": {
-                  "ability_id": 202130030,
-                  "add_fixed_hit_chance_value": 0,
-                  "critical_damage_add_rate": 0,
-                  "fix_critical_damage_add_value": 0,
-                  "fix_damage_add_value": 0,
-                  "flinch_add_value": 0,
-                  "hit_effect_name": null,
-                  "hitback_distance": 0,
-                  "hitback_time_frame": 0,
-                  "is_only_hit_back": 0,
-                  "multiply_attack_value": 10000,
-                  "multiply_magic_value": 10000,
-                  "multiply_value": 10300,
-                  "on_hit_condition": "is_pick_skill_attack==1&is_normal_element_attack==0"
+                  "on_hit_condition": "is_normal_element_attack==0"
                 },
                 "table": "m_ability_correct_attack_damage"
               }
@@ -199244,6 +199112,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "bad_status_count>=1&is_finish_attack==1|bad_status_count>=1&is_sub_finish_attack==1|bad_status_count>=1&is_special_attack==1",
                     "projectile_name": "Group_fenrir_hunt_01",
                     "refresh_projectile_life_time": 0,
@@ -199481,6 +199350,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "bad_status_count>=1&is_finish_attack==1|bad_status_count>=1&is_sub_finish_attack==1|bad_status_count>=1&is_special_attack==1",
                     "projectile_name": "Group_fenrir_hunt_01",
                     "refresh_projectile_life_time": 0,
@@ -199718,6 +199588,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "bad_status_count>=1&is_finish_attack==1|bad_status_count>=1&is_sub_finish_attack==1|bad_status_count>=1&is_special_attack==1",
                     "projectile_name": "Group_fenrir_hunt_01",
                     "refresh_projectile_life_time": 0,
@@ -200217,6 +200088,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
                     "projectile_name": "Group_ShadowBind_01",
                     "refresh_projectile_life_time": 0,
@@ -200243,6 +200115,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
                     "projectile_name": "Group_ShadowBind_02",
                     "refresh_projectile_life_time": 0,
@@ -200269,6 +200142,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
                     "projectile_name": "Group_ShadowBind_03",
                     "refresh_projectile_life_time": 0,
@@ -200364,6 +200238,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=300",
                     "projectile_name": "Group_ShadowBind_01",
                     "refresh_projectile_life_time": 0,
@@ -200390,6 +200265,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=300",
                     "projectile_name": "Group_ShadowBind_02",
                     "refresh_projectile_life_time": 0,
@@ -200416,6 +200292,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=300",
                     "projectile_name": "Group_ShadowBind_03",
                     "refresh_projectile_life_time": 0,
@@ -200511,6 +200388,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=500",
                     "projectile_name": "Group_ShadowBind_01",
                     "refresh_projectile_life_time": 0,
@@ -200537,6 +200415,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=500",
                     "projectile_name": "Group_ShadowBind_02",
                     "refresh_projectile_life_time": 0,
@@ -200563,6 +200442,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=500",
                     "projectile_name": "Group_ShadowBind_03",
                     "refresh_projectile_life_time": 0,
@@ -200658,6 +200538,7 @@
               "emit_count": 0,
               "exist_limit": 0,
               "first_cycle_time_milli_seconds": 0,
+              "on_bad_status_condition": "",
               "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
               "projectile_name": "Group_ShadowBind_01",
               "refresh_projectile_life_time": 0,
@@ -200753,6 +200634,7 @@
               "emit_count": 0,
               "exist_limit": 0,
               "first_cycle_time_milli_seconds": 0,
+              "on_bad_status_condition": "",
               "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
               "projectile_name": "Group_ShadowBind_02",
               "refresh_projectile_life_time": 0,
@@ -200915,6 +200797,7 @@
               "emit_count": 0,
               "exist_limit": 0,
               "first_cycle_time_milli_seconds": 0,
+              "on_bad_status_condition": "",
               "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
               "projectile_name": "Group_ShadowBind_03",
               "refresh_projectile_life_time": 0,
@@ -201688,6 +201571,7 @@
               "emit_count": 0,
               "exist_limit": 0,
               "first_cycle_time_milli_seconds": 0,
+              "on_bad_status_condition": "",
               "on_hit_condition": "",
               "projectile_name": "Group_PickSkill_HolyKnight'sJudgment_01",
               "refresh_projectile_life_time": 0,
@@ -201823,6 +201707,7 @@
               "emit_count": 0,
               "exist_limit": 0,
               "first_cycle_time_milli_seconds": 0,
+              "on_bad_status_condition": "",
               "on_hit_condition": "",
               "projectile_name": "Group_PickSkill_HolyKnight'sJudgment_02",
               "refresh_projectile_life_time": 0,
@@ -201958,6 +201843,7 @@
               "emit_count": 0,
               "exist_limit": 0,
               "first_cycle_time_milli_seconds": 0,
+              "on_bad_status_condition": "",
               "on_hit_condition": "",
               "projectile_name": "Group_PickSkill_HolyKnight'sJudgment_03",
               "refresh_projectile_life_time": 0,
@@ -202488,6 +202374,7 @@
                     "cycle_milli_seconds": 0,
                     "first_cycle_time_milli_seconds": 0,
                     "hit_count": 10,
+                    "on_bad_status_condition": "",
                     "on_emit_normal_attack_first_collider_condition": "",
                     "on_heal_condition": "",
                     "on_hit_condition": "",
@@ -202679,6 +202566,7 @@
                     "cycle_milli_seconds": 0,
                     "first_cycle_time_milli_seconds": 0,
                     "hit_count": 10,
+                    "on_bad_status_condition": "",
                     "on_emit_normal_attack_first_collider_condition": "",
                     "on_heal_condition": "",
                     "on_hit_condition": "",
@@ -202889,6 +202777,7 @@
                     "cycle_milli_seconds": 0,
                     "first_cycle_time_milli_seconds": 0,
                     "hit_count": 10,
+                    "on_bad_status_condition": "",
                     "on_emit_normal_attack_first_collider_condition": "",
                     "on_heal_condition": "",
                     "on_hit_condition": "",
@@ -203444,6 +203333,7 @@
                     "cycle_milli_seconds": 0,
                     "first_cycle_time_milli_seconds": 0,
                     "hit_count": 0,
+                    "on_bad_status_condition": "",
                     "on_emit_normal_attack_first_collider_condition": "",
                     "on_heal_condition": "",
                     "on_hit_condition": "",
@@ -203488,6 +203378,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                     "projectile_name": "Group_Down_Attack_1",
                     "refresh_projectile_life_time": 0,
@@ -203514,6 +203405,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                     "projectile_name": "Group_Down_Attack_1",
                     "refresh_projectile_life_time": 0,
@@ -203540,6 +203432,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1",
                     "projectile_name": "Group_Double_Edged_Counter_01",
                     "refresh_projectile_life_time": 0,
@@ -203601,6 +203494,7 @@
                     "cycle_milli_seconds": 0,
                     "first_cycle_time_milli_seconds": 0,
                     "hit_count": 0,
+                    "on_bad_status_condition": "",
                     "on_emit_normal_attack_first_collider_condition": "",
                     "on_heal_condition": "",
                     "on_hit_condition": "",
@@ -203645,6 +203539,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                     "projectile_name": "Group_Down_Attack_1",
                     "refresh_projectile_life_time": 0,
@@ -203671,6 +203566,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                     "projectile_name": "Group_Down_Attack_1",
                     "refresh_projectile_life_time": 0,
@@ -203697,6 +203593,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1",
                     "projectile_name": "Group_Double_Edged_Counter_01",
                     "refresh_projectile_life_time": 0,
@@ -203758,6 +203655,7 @@
                     "cycle_milli_seconds": 0,
                     "first_cycle_time_milli_seconds": 0,
                     "hit_count": 0,
+                    "on_bad_status_condition": "",
                     "on_emit_normal_attack_first_collider_condition": "",
                     "on_heal_condition": "",
                     "on_hit_condition": "",
@@ -203802,6 +203700,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                     "projectile_name": "Group_Down_Attack_1",
                     "refresh_projectile_life_time": 0,
@@ -203828,6 +203727,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                     "projectile_name": "Group_Down_Attack_1",
                     "refresh_projectile_life_time": 0,
@@ -203854,6 +203754,7 @@
                     "emit_count": 0,
                     "exist_limit": 0,
                     "first_cycle_time_milli_seconds": 0,
+                    "on_bad_status_condition": "",
                     "on_hit_condition": "is_force_attack_action==1",
                     "projectile_name": "Group_Double_Edged_Counter_01",
                     "refresh_projectile_life_time": 0,
@@ -204693,13 +204594,13 @@
   },
   "schema": "smashdump.vocation_mechanics.compiler.v6",
   "source_binding": {
-    "acquisition_seal_sha256": "8fbf4c5e056f160ee3580fb137d55d5b98978ecffd75c009f76eaa1f36474c6a",
-    "asset_a_sha256": "3126b5f82b11723655a51332164d164baa4f2885e26e03462a866661de5a19c7",
-    "asset_snapshot_sha256": "f906817c51f296f1795a2fba56689abdbd004956398dae583e24ddcabdbfaf2e",
-    "dictionary_sha256": "fb0652ae6050b400dfbf857f0ab3d85a595f2d60fd120824511998f275e63980",
-    "masterdata_sha256": "ae3917369af4e85e5c1a31259d73baff042fd5dc17c614f0423af700fdbf89bd",
-    "repository_manifest_sha256": "1e291e1b8f47775cf51ed98995a3252260e2e9628f145b6699bf08ed424ef4e9",
-    "runtime_enums_sha256": "9ef98dadae11b9e817a450de0be7fe56deb454b3bbf14257c6417ba03844b090",
+    "acquisition_seal_sha256": "7e2f89860431080d918690659845d69af5baaf247f68e45f2b002ebf1083dc78",
+    "asset_a_sha256": "d4b7d11cea72fb6ab702667f1a9f7b6f479c7220ed317c147bbc1cc9d68e00ec",
+    "asset_snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe",
+    "dictionary_sha256": "fdd70b341f1b31a8e055d4bd863ddf4be7392a47a66433aee0eac90f453dab0a",
+    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
+    "repository_manifest_sha256": "51747daf558d273fa5a94e717186d6cfe2801e2bbe285ff04744b5ac2817a970",
+    "runtime_enums_sha256": "25176fa9217003b019b5dab8f0f58bd7d3c833f9540425bcc2d678222eafbfd8",
     "s1_id": "SMASHDUMP_S1_SUCCESSOR_CONSTRUCTION_R1"
   },
   "trait_profiles": [
@@ -205472,6 +205373,7 @@
                 "cycle_milli_seconds": 7500,
                 "first_cycle_time_milli_seconds": 7500,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -205516,6 +205418,7 @@
                 "cycle_milli_seconds": 7500,
                 "first_cycle_time_milli_seconds": 7500,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -205560,6 +205463,7 @@
                 "cycle_milli_seconds": 7500,
                 "first_cycle_time_milli_seconds": 7500,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -206046,6 +205950,7 @@
                 "cycle_milli_seconds": 15000,
                 "first_cycle_time_milli_seconds": 15000,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -206104,6 +206009,7 @@
                 "cycle_milli_seconds": 12000,
                 "first_cycle_time_milli_seconds": 12000,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -206162,6 +206068,7 @@
                 "cycle_milli_seconds": 7500,
                 "first_cycle_time_milli_seconds": 7500,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -207813,6 +207720,7 @@
                 "cycle_milli_seconds": 7500,
                 "first_cycle_time_milli_seconds": 7500,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -207882,6 +207790,7 @@
                 "cycle_milli_seconds": 7500,
                 "first_cycle_time_milli_seconds": 7500,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -207951,6 +207860,7 @@
                 "cycle_milli_seconds": 7500,
                 "first_cycle_time_milli_seconds": 7500,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -208426,6 +208336,7 @@
                 "emit_count": 0,
                 "exist_limit": 0,
                 "first_cycle_time_milli_seconds": 1000,
+                "on_bad_status_condition": "",
                 "on_hit_condition": "",
                 "projectile_name": "Group_RangerKnife_01",
                 "refresh_projectile_life_time": 0,
@@ -208467,6 +208378,7 @@
                 "emit_count": 0,
                 "exist_limit": 0,
                 "first_cycle_time_milli_seconds": 875,
+                "on_bad_status_condition": "",
                 "on_hit_condition": "",
                 "projectile_name": "Group_RangerKnife_01",
                 "refresh_projectile_life_time": 0,
@@ -208508,6 +208420,7 @@
                 "emit_count": 0,
                 "exist_limit": 0,
                 "first_cycle_time_milli_seconds": 750,
+                "on_bad_status_condition": "",
                 "on_hit_condition": "",
                 "projectile_name": "Group_RangerKnife_01",
                 "refresh_projectile_life_time": 0,
@@ -209715,6 +209628,7 @@
                 "cycle_milli_seconds": 0,
                 "first_cycle_time_milli_seconds": 0,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -209773,6 +209687,7 @@
                 "cycle_milli_seconds": 0,
                 "first_cycle_time_milli_seconds": 0,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",
@@ -209831,6 +209746,7 @@
                 "cycle_milli_seconds": 0,
                 "first_cycle_time_milli_seconds": 0,
                 "hit_count": 0,
+                "on_bad_status_condition": "",
                 "on_emit_normal_attack_first_collider_condition": "",
                 "on_heal_condition": "",
                 "on_hit_condition": "",

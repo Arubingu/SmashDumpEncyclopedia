@@ -114,7 +114,7 @@
     }
   },
   "authority_state": "CURRENT_GENERATED",
-  "baseline_version": "1.6.1.1",
+  "baseline_version": "1.7.0.1",
   "candidate_only": true,
   "category_identity_policies": {
     "abilities": {
@@ -204,7 +204,7 @@
     }
   },
   "deferred_not_in_this_patch": [],
-  "game_version": "1.6.1.4",
+  "game_version": "1.7.1.1",
   "generated_utc": null,
   "item_corrections": {
     "profile_pose_class_fallback": {
@@ -486,7 +486,7 @@
   },
   "source_database": {
     "authority": "certified current source",
-    "snapshot_sha256": "f906817c51f296f1795a2fba56689abdbd004956398dae583e24ddcabdbfaf2e"
+    "snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe"
   },
   "stage_ui_corrections": {
     "scope": "current-source derived; no predecessor chapter identity carry-forward"

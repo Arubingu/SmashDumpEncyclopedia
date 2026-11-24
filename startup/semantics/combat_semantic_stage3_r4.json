@@ -1,13 +1,13 @@
 {
   "authority": {
-    "dictionary_sha256": "fb0652ae6050b400dfbf857f0ab3d85a595f2d60fd120824511998f275e63980",
-    "equipment_model_sha256": "397dc4fb21e59622fc12221293f4a8a88790da505eea18a5f6618e0793fc7257",
-    "masterdata_sha256": "ae3917369af4e85e5c1a31259d73baff042fd5dc17c614f0423af700fdbf89bd",
-    "memory_model_sha256": "089a45397aeed4574ed423eeb57dbc6a1726c45799bda47b24dab6db2155250e",
+    "dictionary_sha256": "fdd70b341f1b31a8e055d4bd863ddf4be7392a47a66433aee0eac90f453dab0a",
+    "equipment_model_sha256": "9419d8550bec2a1f7c087bf4543bc32a23418d47ceda1df7d6e8cfd3d9111aff",
+    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
+    "memory_model_sha256": "21cf5153ad30fc5a30f65a2a640e972818735e4ac17c09816dca24bfc648e50a",
     "source_encyclopedia_revision": "SMASHDUMP_S1_CURRENT_SOURCE_SCAFFOLD_R1",
-    "source_encyclopedia_sha256": "6f9d41860f4c740ea62c9d82c8ea629928a3f70dda17275e2b5422864cd288cc"
+    "source_encyclopedia_sha256": "cd6239d9380e65633ce8950ab716273180e1dcf0bfce980fe781a5d1a23c68a3"
   },
-  "baseline_version": "1.6.1.1",
+  "baseline_version": "1.7.0.1",
   "candidate_only": true,
   "contracts": {
     "future_capture": "All skills, variants, levels, Coup de Grâce records, tags, elements and backlinks are enumerated from captured tables/models. No individual skill, weapon, Memory, vocation or special-attack ID is embedded in the browser renderer.",
@@ -2756,6 +2756,73 @@
         }
       ]
     },
+    "303004": {
+      "backlinks": [
+        {
+          "category": "weapons",
+          "id": 303004,
+          "name": "Manslayer Spear",
+          "relation": "Granted by weapon"
+        }
+      ],
+      "description": "The Master of Monsterkind's flaming fury. Deals 50% potency fire breath damage every second for 10 seconds. Inflicts burn on hit.",
+      "entity_id": 303004,
+      "id": 303004,
+      "image": null,
+      "kind": "coup_de_grace",
+      "name": "Inferno",
+      "source_ids": [
+        303004
+      ],
+      "subtitle": "Coup de Grâce",
+      "variant_count": 1,
+      "variants": [
+        {
+          "backlinks": [
+            {
+              "category": "weapons",
+              "id": 303004,
+              "name": "Manslayer Spear",
+              "relation": "Granted by weapon"
+            }
+          ],
+          "cooldown_seconds": 10.0,
+          "damage_modes": [],
+          "description": "The Master of Monsterkind's flaming fury. Deals 50% potency fire breath damage every second for 10 seconds. Inflicts burn on hit.",
+          "elements": [
+            {
+              "icon_path": "prt_icon_attribute_element_01",
+              "id": 1,
+              "image": null,
+              "name": "Fire"
+            }
+          ],
+          "enhancements": [],
+          "gauge_charge": 50000,
+          "id": 303004,
+          "label": "Inferno",
+          "source": {
+            "action_data_name": "PlayerSpecialAttackPsaroSpearSSR",
+            "after_effect_name": "",
+            "cut_scene_id": 30,
+            "cutin_off_action_data_name": "PlayerSpecialAttackCutinPsaroSpearSSR",
+            "cutin_on_action_data_name": "PlayerSpecialAttackCutinPsaroSpearSSR_Cutin",
+            "description": "specialattack/Specialattack_303004_description",
+            "name": "specialattack/Specialattack_303004_name",
+            "prepare_off_action_data_name": "PlayerSpecialAttackPreparePsaroSpearSSR",
+            "prepare_on_action_data_name": "PlayerSpecialAttackPreparePsaroSpearSSR_Cutin",
+            "prioritize_target_type": null,
+            "prioritize_unit_family": null,
+            "recast_charge_text": "Status/SpecialAttackChargeType/status_specialattackchargetype_middle_name",
+            "recast_charge_value": 50000,
+            "recast_cooldown_time_milli_sec": 10000,
+            "special_attack_master_id": 303004,
+            "special_attack_type": 3,
+            "video_clip_path": "Movies/Specials/mov_spe_spr0010"
+          }
+        }
+      ]
+    },
     "30302": {
       "backlinks": [
         {
@@ -2972,6 +3039,75 @@
             "special_attack_master_id": 304002,
             "special_attack_type": 1,
             "video_clip_path": "Movies/Specials/mov_spe_clw0007"
+          }
+        }
+      ]
+    },
+    "304003": {
+      "backlinks": [
+        {
+          "category": "weapons",
+          "id": 304003,
+          "name": "Marquis Claws",
+          "relation": "Granted by weapon"
+        }
+      ],
+      "description": "A wild barrage that deals 150% potency physical ice damage and increases Marquis's Majesty stock by 3 (Max 9). Each follow-up dash attack depletes one Marquis's Majesty stock in exchange for dealing an additional 150% potency physical ice damage.",
+      "entity_id": 304003,
+      "id": 304003,
+      "image": null,
+      "kind": "coup_de_grace",
+      "name": "Wild Frost",
+      "source_ids": [
+        304003
+      ],
+      "subtitle": "Coup de Grâce",
+      "variant_count": 1,
+      "variants": [
+        {
+          "backlinks": [
+            {
+              "category": "weapons",
+              "id": 304003,
+              "name": "Marquis Claws",
+              "relation": "Granted by weapon"
+            }
+          ],
+          "cooldown_seconds": 10.0,
+          "damage_modes": [
+            "Physical"
+          ],
+          "description": "A wild barrage that deals 150% potency physical ice damage and increases Marquis's Majesty stock by 3 (Max 9). Each follow-up dash attack depletes one Marquis's Majesty stock in exchange for dealing an additional 150% potency physical ice damage.",
+          "elements": [
+            {
+              "icon_path": "prt_icon_attribute_element_02",
+              "id": 2,
+              "image": null,
+              "name": "Ice"
+            }
+          ],
+          "enhancements": [],
+          "gauge_charge": 50000,
+          "id": 304003,
+          "label": "Wild Frost",
+          "source": {
+            "action_data_name": "PlayerSpecialAttackMarquisDeLeonClawSSR",
+            "after_effect_name": "",
+            "cut_scene_id": 29,
+            "cutin_off_action_data_name": "PlayerSpecialAttackCutinMarquisDeLeonClawSSR",
+            "cutin_on_action_data_name": "PlayerSpecialAttackCutinMarquisDeLeonClawSSR_Cutin",
+            "description": "specialattack/Specialattack_304003_description",
+            "name": "specialattack/Specialattack_304003_name",
+            "prepare_off_action_data_name": "PlayerSpecialAttackPrepareMarquisDeLeonClawSSR",
+            "prepare_on_action_data_name": "PlayerSpecialAttackPrepareMarquisDeLeonClawSSR_Cutin",
+            "prioritize_target_type": null,
+            "prioritize_unit_family": null,
+            "recast_charge_text": "Status/SpecialAttackChargeType/status_specialattackchargetype_middle_name",
+            "recast_charge_value": 50000,
+            "recast_cooldown_time_milli_sec": 10000,
+            "special_attack_master_id": 304003,
+            "special_attack_type": 8,
+            "video_clip_path": "Movies/Specials/mov_spe_clw0008"
           }
         }
       ]
@@ -3459,16 +3595,16 @@
     }
   },
   "coverage": {
-    "cdg_weapon_backlinks": 51,
-    "coup_de_grace_rows": 51,
+    "cdg_weapon_backlinks": 53,
+    "coup_de_grace_rows": 53,
     "grouped_duplicate_cdg_rows": 5,
     "grouped_duplicate_skill_rows": 29,
-    "raw_pick_skills": 141,
-    "semantic_coup_de_grace_families": 46,
-    "semantic_skill_families": 112,
-    "skill_backlinks": 71,
-    "skill_level_rows": 300,
-    "visible_entities": 158
+    "raw_pick_skills": 136,
+    "semantic_coup_de_grace_families": 48,
+    "semantic_skill_families": 107,
+    "skill_backlinks": 67,
+    "skill_level_rows": 297,
+    "visible_entities": 155
   },
   "entities": [
     {
@@ -4529,6 +4665,46 @@
       "numeric_id": 182,
       "r4_ref": {
         "id": 182,
+        "kind": "skill"
+      },
+      "status": "Unchanged",
+      "subtitle": "Skill"
+    },
+    {
+      "category": "abilities",
+      "description": {
+        "text": "Acquired at Quest Start\nEvery 16th blast-type Blessing hit restores 10% HP to the active character (subject to cooldown)."
+      },
+      "display_asset": {
+        "bytes": 57888,
+        "fallback_url": "../../../assets/current/66d06da8ce860cdc8f8ff931436f3d53370aaa2575ca29ecf0ef5eaa3aa5dc5a.webp",
+        "locale": "neutral",
+        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_4029",
+        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
+        "orientation": "AS_STORED",
+        "presentation_transform": "native",
+        "role": "source_asset",
+        "sha256": "66d06da8ce860cdc8f8ff931436f3d53370aaa2575ca29ecf0ef5eaa3aa5dc5a",
+        "source": {
+          "converted_kind": "texture_png",
+          "stable_row_id": "36d28a192d818e4fa148978f41001aee69941c7d",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "url": "../../../assets/current/66d06da8ce860cdc8f8ff931436f3d53370aaa2575ca29ecf0ef5eaa3aa5dc5a.webp"
+      },
+      "facts": [
+        "2 levels",
+        "1 variant",
+        "Weapon-granted"
+      ],
+      "id": 1000000268,
+      "name": {
+        "text": "Cure de Léon"
+      },
+      "numeric_id": 1000000268,
+      "r4_ref": {
+        "id": 1000000268,
         "kind": "skill"
       },
       "status": "Unchanged",
@@ -5725,6 +5901,47 @@
       "numeric_id": 1000000227,
       "r4_ref": {
         "id": 1000000227,
+        "kind": "skill"
+      },
+      "status": "Unchanged",
+      "subtitle": "Skill"
+    },
+    {
+      "category": "abilities",
+      "description": {
+        "text": "Acquired at Quest Start\nDrops a fire-infused sword on burning enemies."
+      },
+      "display_asset": {
+        "bytes": 82320,
+        "fallback_url": "../../../assets/current/aec25723862db09e3fa2296a6f678aba13eb78f6f0b8a1221ded9dc33852dd99.webp",
+        "locale": "neutral",
+        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_4030",
+        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
+        "orientation": "AS_STORED",
+        "presentation_transform": "native",
+        "role": "source_asset",
+        "sha256": "aec25723862db09e3fa2296a6f678aba13eb78f6f0b8a1221ded9dc33852dd99",
+        "source": {
+          "converted_kind": "texture_png",
+          "stable_row_id": "747270cefd175460b325df07e74eadb7b570877e",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "url": "../../../assets/current/aec25723862db09e3fa2296a6f678aba13eb78f6f0b8a1221ded9dc33852dd99.webp"
+      },
+      "facts": [
+        "2 levels",
+        "1 variant",
+        "Weapon-granted",
+        "Follow-up attack"
+      ],
+      "id": 1000000269,
+      "name": {
+        "text": "Infernal Sword"
+      },
+      "numeric_id": 1000000269,
+      "r4_ref": {
+        "id": 1000000269,
         "kind": "skill"
       },
       "status": "Unchanged",
@@ -7631,279 +7848,6 @@
     {
       "category": "abilities",
       "description": {
-        "text": "Equip to a red Memory slot with a star icon for a chance to get the ‘Alena: Multifeet’ Blessing."
-      },
-      "display_asset": {
-        "bytes": 69707,
-        "fallback_url": "../../../assets/current/8b407cd14b2cffc645f98edcb0222a11f875c2fe1e8885034ddc804a03794aed.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2035",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "8b407cd14b2cffc645f98edcb0222a11f875c2fe1e8885034ddc804a03794aed",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "2206e61d69d63c9e71fe2febd5e691c59c744245",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/8b407cd14b2cffc645f98edcb0222a11f875c2fe1e8885034ddc804a03794aed.webp"
-      },
-      "facts": [
-        "1 level",
-        "1 variant"
-      ],
-      "id": 210,
-      "name": {
-        "text": "★Alena: Multifeet"
-      },
-      "numeric_id": 210,
-      "r4_ref": {
-        "id": 210,
-        "kind": "skill"
-      },
-      "status": "Unchanged",
-      "subtitle": "Skill"
-    },
-    {
-      "category": "abilities",
-      "description": {
-        "text": "Equip to a purple Memory slot with a star icon for a chance to get the ‘Borya: Crackle Blast’ Blessing"
-      },
-      "display_asset": {
-        "bytes": 65318,
-        "fallback_url": "../../../assets/current/dd1ffa8653b3279f6cd52b76ba9464c98ce930684bb6317984607b78928517db.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2041",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "dd1ffa8653b3279f6cd52b76ba9464c98ce930684bb6317984607b78928517db",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "6a53cbdb9052f8333d7daa7444b2f3f1f6c3d0c0",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/dd1ffa8653b3279f6cd52b76ba9464c98ce930684bb6317984607b78928517db.webp"
-      },
-      "facts": [
-        "1 level",
-        "1 variant"
-      ],
-      "id": 212,
-      "name": {
-        "text": "★Borya: Crackle Blast"
-      },
-      "numeric_id": 212,
-      "r4_ref": {
-        "id": 212,
-        "kind": "skill"
-      },
-      "status": "Unchanged",
-      "subtitle": "Skill"
-    },
-    {
-      "category": "abilities",
-      "description": {
-        "text": "Equip to a green Memory slot with a star icon for a chance to get the ‘Kiryl: Whack’ Blessing."
-      },
-      "display_asset": {
-        "bytes": 51850,
-        "fallback_url": "../../../assets/current/7d39285cf7e7c4482451cbd0d67ff41d3aef0b5a90a8fae5a949b6b5af3c1046.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2036",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "7d39285cf7e7c4482451cbd0d67ff41d3aef0b5a90a8fae5a949b6b5af3c1046",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "1039c72b4e4c802fae9569f5603c90aa8dfa6780",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/7d39285cf7e7c4482451cbd0d67ff41d3aef0b5a90a8fae5a949b6b5af3c1046.webp"
-      },
-      "facts": [
-        "1 level",
-        "1 variant"
-      ],
-      "id": 211,
-      "name": {
-        "text": "★Kiryl: Whack"
-      },
-      "numeric_id": 211,
-      "r4_ref": {
-        "id": 211,
-        "kind": "skill"
-      },
-      "status": "Unchanged",
-      "subtitle": "Skill"
-    },
-    {
-      "category": "abilities",
-      "description": {
-        "text": "Equip to a purple Memory slot with a star icon for a chance to get the ‘Maya: Frizzle’ Blessing."
-      },
-      "display_asset": {
-        "bytes": 59501,
-        "fallback_url": "../../../assets/current/2e77a3eb6fd051b28046b656557c60be162a73903de6872e0801e2b243c2fde1.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2040",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "2e77a3eb6fd051b28046b656557c60be162a73903de6872e0801e2b243c2fde1",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "7abc147d4c8ca32108604f89498b733a1aea59f3",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/2e77a3eb6fd051b28046b656557c60be162a73903de6872e0801e2b243c2fde1.webp"
-      },
-      "facts": [
-        "1 level",
-        "1 variant"
-      ],
-      "id": 215,
-      "name": {
-        "text": "★Maya: Frizzle"
-      },
-      "numeric_id": 215,
-      "r4_ref": {
-        "id": 215,
-        "kind": "skill"
-      },
-      "status": "Unchanged",
-      "subtitle": "Skill"
-    },
-    {
-      "category": "abilities",
-      "description": {
-        "text": "Equip to a green Memory slot with a star icon for a chance to get the ‘Meena: Snooze’ Blessing."
-      },
-      "display_asset": {
-        "bytes": 63556,
-        "fallback_url": "../../../assets/current/5be80a9fe9eb42015b9c06099853a2a8128f7984f06d1516aa549ecb271c1d9b.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2039",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "5be80a9fe9eb42015b9c06099853a2a8128f7984f06d1516aa549ecb271c1d9b",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "b295d01f1d31677400258ff66795c532e420b27b",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/5be80a9fe9eb42015b9c06099853a2a8128f7984f06d1516aa549ecb271c1d9b.webp"
-      },
-      "facts": [
-        "1 level",
-        "1 variant"
-      ],
-      "id": 214,
-      "name": {
-        "text": "★Meena: Snooze"
-      },
-      "numeric_id": 214,
-      "r4_ref": {
-        "id": 214,
-        "kind": "skill"
-      },
-      "status": "Unchanged",
-      "subtitle": "Skill"
-    },
-    {
-      "category": "abilities",
-      "description": {
-        "text": "Equip to a yellow Memory slot with a star icon for a chance to get the ‘Ragnar: Healie's Bond’ Blessing."
-      },
-      "display_asset": {
-        "bytes": 63660,
-        "fallback_url": "../../../assets/current/10c27440ad1075ab7a77d6f42081d1d2cf7b97ea024768c5b3966ed63b4e1dda.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2037",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "10c27440ad1075ab7a77d6f42081d1d2cf7b97ea024768c5b3966ed63b4e1dda",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "3038e5e505acf452b036b0b07c6f180846508aa2",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/10c27440ad1075ab7a77d6f42081d1d2cf7b97ea024768c5b3966ed63b4e1dda.webp"
-      },
-      "facts": [
-        "1 level",
-        "1 variant"
-      ],
-      "id": 209,
-      "name": {
-        "text": "★Ragnar: Healie's Bond"
-      },
-      "numeric_id": 209,
-      "r4_ref": {
-        "id": 209,
-        "kind": "skill"
-      },
-      "status": "Unchanged",
-      "subtitle": "Skill"
-    },
-    {
-      "category": "abilities",
-      "description": {
-        "text": "Equip to a blue Memory slot with a star icon for a chance to get the ‘Torneko: Merchant's Stash’ Blessing."
-      },
-      "display_asset": {
-        "bytes": 77428,
-        "fallback_url": "../../../assets/current/03daf9c36d695611c364c0c1727cf3277efa7b6c954309a5379e3b3589cb0ce4.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2038",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "03daf9c36d695611c364c0c1727cf3277efa7b6c954309a5379e3b3589cb0ce4",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "c8bf33a93c03b1e8625967fb6696b55f4c6e1dbe",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/03daf9c36d695611c364c0c1727cf3277efa7b6c954309a5379e3b3589cb0ce4.webp"
-      },
-      "facts": [
-        "1 level",
-        "1 variant"
-      ],
-      "id": 213,
-      "name": {
-        "text": "★Torneko: Merchant's Stash"
-      },
-      "numeric_id": 213,
-      "r4_ref": {
-        "id": 213,
-        "kind": "skill"
-      },
-      "status": "Unchanged",
-      "subtitle": "Skill"
-    },
-    {
-      "category": "abilities",
-      "description": {
         "text": "A skilful attack that rips through the ground, dealing 80% potency physical earth damage. (Max 6 hits)"
       },
       "display_asset": null,
@@ -8358,6 +8302,28 @@
       "numeric_id": 105001,
       "r4_ref": {
         "id": 105001,
+        "kind": "coup_de_grace"
+      },
+      "status": "Unchanged",
+      "subtitle": "Coup de Grâce"
+    },
+    {
+      "category": "abilities",
+      "description": {
+        "text": "The Master of Monsterkind's flaming fury. Deals 50% potency fire breath damage every second for 10 seconds. Inflicts burn on hit."
+      },
+      "display_asset": null,
+      "facts": [
+        "1 variant",
+        "1 weapon link"
+      ],
+      "id": 303004,
+      "name": {
+        "text": "Inferno"
+      },
+      "numeric_id": 303004,
+      "r4_ref": {
+        "id": 303004,
         "kind": "coup_de_grace"
       },
       "status": "Unchanged",
@@ -8850,6 +8816,28 @@
     {
       "category": "abilities",
       "description": {
+        "text": "A wild barrage that deals 150% potency physical ice damage and increases Marquis's Majesty stock by 3 (Max 9). Each follow-up dash attack depletes one Marquis's Majesty stock in exchange for dealing an additional 150% potency physical ice damage."
+      },
+      "display_asset": null,
+      "facts": [
+        "1 variant",
+        "1 weapon link"
+      ],
+      "id": 304003,
+      "name": {
+        "text": "Wild Frost"
+      },
+      "numeric_id": 304003,
+      "r4_ref": {
+        "id": 304003,
+        "kind": "coup_de_grace"
+      },
+      "status": "Unchanged",
+      "subtitle": "Coup de Grâce"
+    },
+    {
+      "category": "abilities",
+      "description": {
         "text": "Whip up a whirlwind that deals 180% potency non-elemental physical damage (216% to elemental-family enemies)."
       },
       "display_asset": null,
@@ -8936,7 +8924,7 @@
       "Weapon-granted"
     ]
   },
-  "game_version": "1.6.1.4",
+  "game_version": "1.7.1.1",
   "patch_id": "SMASHDUMP_STAGE3_R4_SKILLS_ABILITIES_AND_COUP_DE_GRACE",
   "publication_allowed": false,
   "schema": "smashdump.semantic_model.stage3.r4.combat.v1",
@@ -9604,6 +9592,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "is_finish_attack==1",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -9758,6 +9747,7 @@
                       "emit_count": 0,
                       "exist_limit": 15,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id!=1000001038&receiver_status_hp_percent==0",
                       "projectile_name": "Group_WeaponPickSkill_FireCrushShot",
                       "refresh_projectile_life_time": 0,
@@ -9830,6 +9820,7 @@
                       "emit_count": 0,
                       "exist_limit": 15,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id!=1000001038&receiver_status_hp_percent==0",
                       "projectile_name": "Group_WeaponPickSkill_FireCrushShot_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -9978,6 +9969,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -10042,6 +10034,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -10195,6 +10188,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_IceWave_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -10267,6 +10261,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_IceWave_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -10422,6 +10417,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 1500,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_ThunderBigArrow",
                       "refresh_projectile_life_time": 0,
@@ -10503,6 +10499,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 1500,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_ThunderBigArrow_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -10708,6 +10705,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_PickSkill_FallAttack_Normal_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -10780,6 +10778,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_PickSkill_FallAttack_Normal_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -10852,6 +10851,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_PickSkill_FallAttack_Normal_Lv3",
                       "refresh_projectile_life_time": 0,
@@ -10924,6 +10924,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_PickSkill_FallAttack_Normal_Lv4",
                       "refresh_projectile_life_time": 0,
@@ -10996,6 +10997,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_PickSkill_FallAttack_Normal_Lv5",
                       "refresh_projectile_life_time": 0,
@@ -11068,6 +11070,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_PickSkill_FallAttack_Normal_Lv6",
                       "refresh_projectile_life_time": 0,
@@ -11264,6 +11267,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_BigArrow_Normal_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -11345,6 +11349,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_BigArrow_Normal_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -11426,6 +11431,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_BigArrow_Normal_Lv3",
                       "refresh_projectile_life_time": 0,
@@ -11507,6 +11513,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_BigArrow_Normal_Lv4",
                       "refresh_projectile_life_time": 0,
@@ -11588,6 +11595,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_BigArrow_Normal_Lv5",
                       "refresh_projectile_life_time": 0,
@@ -11669,6 +11677,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_BigArrow_Normal_Lv6",
                       "refresh_projectile_life_time": 0,
@@ -11916,6 +11925,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_CrushShot_Normal_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -11997,6 +12007,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_CrushShot_Normal_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -12078,6 +12089,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_CrushShot_Normal_Lv3",
                       "refresh_projectile_life_time": 0,
@@ -12159,6 +12171,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_CrushShot_Normal_Lv4",
                       "refresh_projectile_life_time": 0,
@@ -12240,6 +12253,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_CrushShot_Normal_Lv5",
                       "refresh_projectile_life_time": 0,
@@ -12321,6 +12335,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_CrushShot_Normal_Lv6",
                       "refresh_projectile_life_time": 0,
@@ -13008,6 +13023,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Effect_PickSkill_Trap_BoulderTrap_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -13080,6 +13096,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Effect_PickSkill_Trap_BoulderTrap_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -13152,6 +13169,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Effect_PickSkill_Trap_BoulderTrap_Lv3",
                       "refresh_projectile_life_time": 0,
@@ -13224,6 +13242,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Effect_PickSkill_Trap_BoulderTrap_Lv4",
                       "refresh_projectile_life_time": 0,
@@ -13296,6 +13315,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Effect_PickSkill_Trap_BoulderTrap_Lv5",
                       "refresh_projectile_life_time": 0,
@@ -13368,6 +13388,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Effect_PickSkill_Trap_BoulderTrap_Lv6",
                       "refresh_projectile_life_time": 0,
@@ -13862,6 +13883,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_followup_attack==1",
                       "projectile_name": "Group_PickSkill_EnhanceUpgrade_Drain",
                       "refresh_projectile_life_time": 0,
@@ -14000,6 +14022,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_followup_attack==1",
                       "projectile_name": "Group_PickSkill_AddCircleAtask_01",
                       "refresh_projectile_life_time": 0,
@@ -14138,6 +14161,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_arrow_attack==1",
                       "projectile_name": "Group_BadStatus_Laceration",
                       "refresh_projectile_life_time": 0,
@@ -14292,6 +14316,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_arrow_attack==1",
                       "projectile_name": "Group_PickSkill_EnhanceUpgrade_Slow",
                       "refresh_projectile_life_time": 0,
@@ -14430,6 +14455,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_pebble_attack==1",
                       "projectile_name": "Group_PickSkill_AddCircleAtask_02",
                       "refresh_projectile_life_time": 0,
@@ -14605,6 +14631,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_pebble_attack==1",
                       "projectile_name": "Group_PickSkill_EnhanceUpgrade_Poison",
                       "refresh_projectile_life_time": 0,
@@ -14786,6 +14813,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_blade_attack==1",
                       "projectile_name": "Group_PickSkill_EnhanceUpgrade_Poison",
                       "refresh_projectile_life_time": 0,
@@ -14983,6 +15011,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_blade_attack==1",
                       "projectile_name": "Group_PickSkill_EnhanceUpgrade_Drain",
                       "refresh_projectile_life_time": 0,
@@ -15176,6 +15205,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_field_attack==1",
                       "projectile_name": "Group_PickSkill_EnhanceUpgrade_Slow",
                       "refresh_projectile_life_time": 0,
@@ -15330,6 +15360,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_field_attack==1",
                       "projectile_name": "Group_BadStatus_Laceration_02",
                       "refresh_projectile_life_time": 0,
@@ -15485,6 +15516,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_field_attack==1",
                       "projectile_name": "Group_WeaponPickSkill_TrapAddHitEarth_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -15557,6 +15589,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_field_attack==1",
                       "projectile_name": "Group_WeaponPickSkill_TrapAddHitEarth_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -15712,6 +15745,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1&is_receiver_bad_status==1",
                       "projectile_name": "Group_WeaponPickSkill_FlashOfBlindAttack_LV1",
                       "refresh_projectile_life_time": 0,
@@ -15784,6 +15818,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1&is_receiver_bad_status==1",
                       "projectile_name": "Group_WeaponPickSkill_FlashOfBlindAttack_LV2",
                       "refresh_projectile_life_time": 0,
@@ -15939,6 +15974,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_followup_attack==1",
                       "projectile_name": "Group_WeaponPickSkill_SowrdAddHitLight_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -16011,6 +16047,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_followup_attack==1",
                       "projectile_name": "Group_WeaponPickSkill_SowrdAddHitLight_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -16159,6 +16196,7 @@
                       "cycle_milli_seconds": 10000,
                       "first_cycle_time_milli_seconds": 3000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -16223,6 +16261,7 @@
                       "cycle_milli_seconds": 10000,
                       "first_cycle_time_milli_seconds": 3000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -16569,6 +16608,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 1500,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_KillingArrow_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -16650,6 +16690,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 1500,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_KillingArrow_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -16835,6 +16876,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_KillingDragonPebble_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -16966,6 +17008,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_KillingDragonPebble_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -17529,6 +17572,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id==130001",
                       "projectile_name": "Group_WeaponPickSkill_BreakIllusion_02_01",
                       "refresh_projectile_life_time": 0,
@@ -17562,6 +17606,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -17693,6 +17738,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id==130001",
                       "projectile_name": "Group_WeaponPickSkill_BreakIllusion_02_02",
                       "refresh_projectile_life_time": 0,
@@ -17726,6 +17772,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -17880,6 +17927,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 4000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_ElectricSpike_01",
                       "refresh_projectile_life_time": 0,
@@ -17961,6 +18009,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 4000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_ElectricSpike_02",
                       "refresh_projectile_life_time": 0,
@@ -18125,6 +18174,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_blade_attack==1",
                       "projectile_name": "Group_WeaponPickSkill_SeaSpray_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -18197,6 +18247,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_blade_attack==1",
                       "projectile_name": "Group_WeaponPickSkill_SeaSpray_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -18373,6 +18424,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_SizzleTrap_01_01",
                       "refresh_projectile_life_time": 0,
@@ -18529,6 +18581,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_WeaponPickSkill_SizzleTrap_03_01",
                       "refresh_projectile_life_time": 0,
@@ -18645,6 +18698,454 @@
             "special_effect_description": null,
             "special_effect_name": null,
             "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_4025",
+            "weight": 150
+          }
+        }
+      ]
+    },
+    "1000000268": {
+      "backlinks": [
+        {
+          "category": "weapons",
+          "detail": "Level 1",
+          "id": 304003,
+          "name": "Marquis Claws",
+          "relation": "Granted by weapon"
+        }
+      ],
+      "description": "Acquired at Quest Start\nEvery 16th blast-type Blessing hit restores 10% HP to the active character (subject to cooldown).",
+      "element": null,
+      "entity_id": 1000000268,
+      "id": 1000000268,
+      "image": {
+        "bytes": 57888,
+        "fallback_url": "../../../assets/current/66d06da8ce860cdc8f8ff931436f3d53370aaa2575ca29ecf0ef5eaa3aa5dc5a.webp",
+        "locale": "neutral",
+        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_4029",
+        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
+        "orientation": "AS_STORED",
+        "presentation_transform": "native",
+        "role": "source_asset",
+        "sha256": "66d06da8ce860cdc8f8ff931436f3d53370aaa2575ca29ecf0ef5eaa3aa5dc5a",
+        "source": {
+          "converted_kind": "texture_png",
+          "stable_row_id": "36d28a192d818e4fa148978f41001aee69941c7d",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "url": "../../../assets/current/66d06da8ce860cdc8f8ff931436f3d53370aaa2575ca29ecf0ef5eaa3aa5dc5a.webp"
+      },
+      "kind": "skill",
+      "level_count": 2,
+      "name": "Cure de Léon",
+      "source_ids": [
+        1000000268
+      ],
+      "subtitle": "Skill",
+      "tags": [
+        "Weapon-granted"
+      ],
+      "technical_tags": [
+        "Cluster"
+      ],
+      "variant_count": 1,
+      "variants": [
+        {
+          "backlinks": [
+            {
+              "category": "weapons",
+              "detail": "Level 1",
+              "id": 304003,
+              "name": "Marquis Claws",
+              "relation": "Granted by weapon"
+            }
+          ],
+          "description": "Acquired at Quest Start\nEvery 16th blast-type Blessing hit restores 10% HP to the active character (subject to cooldown).",
+          "id": 1000000268,
+          "label": "Cure de Léon",
+          "levels": [
+            {
+              "ability_ids": [
+                309010010
+              ],
+              "description": "Acquired at Quest Start\nEvery 16th blast-type Blessing hit restores 10% HP to the active character (subject to cooldown).",
+              "level": 1,
+              "mechanics": {
+                "components": [
+                  {
+                    "row": {
+                      "ability_category": 17,
+                      "activate_condition": "",
+                      "activation_effect_attach_part": "",
+                      "activation_effect_name": "",
+                      "duration_milli_seconds": null,
+                      "effect_target": 1,
+                      "gain_effect_name": "",
+                      "id": 309010010,
+                      "limit_count": null
+                    },
+                    "table": "m_ability"
+                  },
+                  {
+                    "row": {
+                      "ability_id": 309010010,
+                      "add_ability_id_list": "[309010011]",
+                      "count_share_group_id": 309010010,
+                      "cycle_milli_seconds": 0,
+                      "first_cycle_time_milli_seconds": 0,
+                      "hit_count": 16,
+                      "on_bad_status_condition": "",
+                      "on_emit_normal_attack_first_collider_condition": "",
+                      "on_heal_condition": "",
+                      "on_hit_condition": "is_cluster_attack==1",
+                      "target_range_radius_milli_meter": 0,
+                      "trigger_add_type": 2,
+                      "trigger_cool_time_milli_seconds": 3000,
+                      "trigger_source_ability_id": null
+                    },
+                    "table": "m_ability_trigger_add_ability"
+                  }
+                ],
+                "conditions": [],
+                "outputs": []
+              },
+              "params": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "source": {
+                "ability_id_list": "[309010010]",
+                "description": "PickSkill/pickskill_heal_wave_Lv1_description",
+                "frame_type": 40,
+                "level": 1,
+                "param_1": 0,
+                "param_2": 0,
+                "param_3": 0,
+                "param_4": 0,
+                "param_5": 0,
+                "pick_skill_id": 1000000268
+              }
+            },
+            {
+              "ability_ids": [
+                309010020
+              ],
+              "description": "Decreases the number of blast hits needed to trigger Cure de Léon by 8.",
+              "level": 2,
+              "mechanics": {
+                "components": [
+                  {
+                    "row": {
+                      "ability_category": 17,
+                      "activate_condition": "",
+                      "activation_effect_attach_part": "",
+                      "activation_effect_name": "",
+                      "duration_milli_seconds": null,
+                      "effect_target": 1,
+                      "gain_effect_name": "",
+                      "id": 309010020,
+                      "limit_count": null
+                    },
+                    "table": "m_ability"
+                  },
+                  {
+                    "row": {
+                      "ability_id": 309010020,
+                      "add_ability_id_list": "[309010021]",
+                      "count_share_group_id": 309010010,
+                      "cycle_milli_seconds": 0,
+                      "first_cycle_time_milli_seconds": 0,
+                      "hit_count": 8,
+                      "on_bad_status_condition": "",
+                      "on_emit_normal_attack_first_collider_condition": "",
+                      "on_heal_condition": "",
+                      "on_hit_condition": "is_cluster_attack==1",
+                      "target_range_radius_milli_meter": 0,
+                      "trigger_add_type": 2,
+                      "trigger_cool_time_milli_seconds": 3000,
+                      "trigger_source_ability_id": null
+                    },
+                    "table": "m_ability_trigger_add_ability"
+                  }
+                ],
+                "conditions": [],
+                "outputs": []
+              },
+              "params": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "source": {
+                "ability_id_list": "[309010020]",
+                "description": "PickSkill/pickskill_heal_wave_Lv2_description",
+                "frame_type": 40,
+                "level": 2,
+                "param_1": 0,
+                "param_2": 0,
+                "param_3": 0,
+                "param_4": 0,
+                "param_5": 0,
+                "pick_skill_id": 1000000268
+              }
+            }
+          ],
+          "source": {
+            "activation_type": 1,
+            "effect_type": 86,
+            "element": 99,
+            "enhance_type": 7,
+            "id": 1000000268,
+            "ignition_type": 1,
+            "is_auto_pick": 1,
+            "is_enhance_upgrade": 1,
+            "is_metal_hit": 0,
+            "is_replace_action": 0,
+            "is_show_trigger_log": 0,
+            "lot_tag_list": "[\"Weapon\", \"Cluster\"]",
+            "name": "PickSkill/pickskill_heal_wave_name",
+            "special_effect_description": null,
+            "special_effect_name": null,
+            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_4029",
+            "weight": 150
+          }
+        }
+      ]
+    },
+    "1000000269": {
+      "backlinks": [
+        {
+          "category": "weapons",
+          "detail": "Level 1",
+          "id": 303004,
+          "name": "Manslayer Spear",
+          "relation": "Granted by weapon"
+        }
+      ],
+      "description": "Acquired at Quest Start\nDrops a fire-infused sword on burning enemies.",
+      "element": {
+        "icon_path": "prt_icon_attribute_element_01",
+        "id": 1,
+        "image": null,
+        "name": "Fire"
+      },
+      "entity_id": 1000000269,
+      "id": 1000000269,
+      "image": {
+        "bytes": 82320,
+        "fallback_url": "../../../assets/current/aec25723862db09e3fa2296a6f678aba13eb78f6f0b8a1221ded9dc33852dd99.webp",
+        "locale": "neutral",
+        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_4030",
+        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
+        "orientation": "AS_STORED",
+        "presentation_transform": "native",
+        "role": "source_asset",
+        "sha256": "aec25723862db09e3fa2296a6f678aba13eb78f6f0b8a1221ded9dc33852dd99",
+        "source": {
+          "converted_kind": "texture_png",
+          "stable_row_id": "747270cefd175460b325df07e74eadb7b570877e",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "url": "../../../assets/current/aec25723862db09e3fa2296a6f678aba13eb78f6f0b8a1221ded9dc33852dd99.webp"
+      },
+      "kind": "skill",
+      "level_count": 2,
+      "name": "Infernal Sword",
+      "source_ids": [
+        1000000269
+      ],
+      "subtitle": "Skill",
+      "tags": [
+        "Weapon-granted",
+        "Follow-up attack"
+      ],
+      "technical_tags": [],
+      "variant_count": 1,
+      "variants": [
+        {
+          "backlinks": [
+            {
+              "category": "weapons",
+              "detail": "Level 1",
+              "id": 303004,
+              "name": "Manslayer Spear",
+              "relation": "Granted by weapon"
+            }
+          ],
+          "description": "Acquired at Quest Start\nDrops a fire-infused sword on burning enemies.",
+          "id": 1000000269,
+          "label": "Infernal Sword",
+          "levels": [
+            {
+              "ability_ids": [
+                309020010
+              ],
+              "description": "Acquired at Quest Start\nDrops a fire-infused sword on burning enemies.",
+              "level": 1,
+              "mechanics": {
+                "components": [
+                  {
+                    "row": {
+                      "ability_category": 9,
+                      "activate_condition": "",
+                      "activation_effect_attach_part": "",
+                      "activation_effect_name": "",
+                      "duration_milli_seconds": null,
+                      "effect_target": 1,
+                      "gain_effect_name": "",
+                      "id": 309020010,
+                      "limit_count": null
+                    },
+                    "table": "m_ability"
+                  },
+                  {
+                    "row": {
+                      "ability_id": 309020010,
+                      "activate_chance": 10000,
+                      "consecutive_emit_count": 0,
+                      "consecutive_emit_delay_frame": 0,
+                      "count_share_group_id": null,
+                      "cycle_time_milli_seconds": 0,
+                      "dont_destroy_on_deactivate": 1,
+                      "emission_ability_id": null,
+                      "emission_type": 20,
+                      "emit_cool_time_milli_seconds": 0,
+                      "emit_count": 0,
+                      "exist_limit": 10,
+                      "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "is_receiver_bad_status_burn==1",
+                      "on_hit_condition": "",
+                      "projectile_name": "Group_PickSkill_DemonFlameSword_Lv1",
+                      "refresh_projectile_life_time": 0,
+                      "same_attack_max_emit_count": 0,
+                      "spawn_at_target": 1,
+                      "spawn_target_type": 2,
+                      "target_range_radius": 0,
+                      "trigger_count": 0
+                    },
+                    "table": "m_ability_projectile_emission"
+                  }
+                ],
+                "conditions": [],
+                "outputs": []
+              },
+              "params": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "source": {
+                "ability_id_list": "[309020010]",
+                "description": "PickSkill/pickskill_demon_flame_sword_Lv1_description",
+                "frame_type": 40,
+                "level": 1,
+                "param_1": 0,
+                "param_2": 0,
+                "param_3": 0,
+                "param_4": 0,
+                "param_5": 0,
+                "pick_skill_id": 1000000269
+              }
+            },
+            {
+              "ability_ids": [
+                309020020
+              ],
+              "description": "Increases the damage dealt by Infernal Sword.",
+              "level": 2,
+              "mechanics": {
+                "components": [
+                  {
+                    "row": {
+                      "ability_category": 9,
+                      "activate_condition": "",
+                      "activation_effect_attach_part": "",
+                      "activation_effect_name": "",
+                      "duration_milli_seconds": null,
+                      "effect_target": 1,
+                      "gain_effect_name": "",
+                      "id": 309020020,
+                      "limit_count": null
+                    },
+                    "table": "m_ability"
+                  },
+                  {
+                    "row": {
+                      "ability_id": 309020020,
+                      "activate_chance": 10000,
+                      "consecutive_emit_count": 0,
+                      "consecutive_emit_delay_frame": 0,
+                      "count_share_group_id": null,
+                      "cycle_time_milli_seconds": 0,
+                      "dont_destroy_on_deactivate": 1,
+                      "emission_ability_id": null,
+                      "emission_type": 20,
+                      "emit_cool_time_milli_seconds": 0,
+                      "emit_count": 0,
+                      "exist_limit": 10,
+                      "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "is_receiver_bad_status_burn==1",
+                      "on_hit_condition": "",
+                      "projectile_name": "Group_PickSkill_DemonFlameSword_Lv2",
+                      "refresh_projectile_life_time": 0,
+                      "same_attack_max_emit_count": 0,
+                      "spawn_at_target": 1,
+                      "spawn_target_type": 2,
+                      "target_range_radius": 0,
+                      "trigger_count": 0
+                    },
+                    "table": "m_ability_projectile_emission"
+                  }
+                ],
+                "conditions": [],
+                "outputs": []
+              },
+              "params": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "source": {
+                "ability_id_list": "[309020020]",
+                "description": "PickSkill/pickskill_demon_flame_sword_Lv2_description",
+                "frame_type": 40,
+                "level": 2,
+                "param_1": 0,
+                "param_2": 0,
+                "param_3": 0,
+                "param_4": 0,
+                "param_5": 0,
+                "pick_skill_id": 1000000269
+              }
+            }
+          ],
+          "source": {
+            "activation_type": 1,
+            "effect_type": 86,
+            "element": 1,
+            "enhance_type": 2,
+            "id": 1000000269,
+            "ignition_type": 1,
+            "is_auto_pick": 1,
+            "is_enhance_upgrade": 0,
+            "is_metal_hit": 0,
+            "is_replace_action": 0,
+            "is_show_trigger_log": 0,
+            "lot_tag_list": "[\"Weapon\", \"FollowUp\"]",
+            "name": "PickSkill/pickskill_demon_flame_sword_name",
+            "special_effect_description": null,
+            "special_effect_name": null,
+            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_4030",
             "weight": 150
           }
         }
@@ -19521,6 +20022,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -19679,6 +20181,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -19837,6 +20340,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "is_finish_attack==1",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -20009,6 +20513,7 @@
                       "cycle_milli_seconds": 15000,
                       "first_cycle_time_milli_seconds": 3000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -20074,6 +20579,13 @@
           "id": 20024,
           "name": "Starry Studs",
           "relation": "Granted by accessory"
+        },
+        {
+          "category": "memories",
+          "detail": "S rank",
+          "id": 620003,
+          "name": "Marquis de Léon",
+          "relation": "Granted by Memory"
         }
       ],
       "description": "Conjure 3 close-range blasts at regular intervals that inflict light damage.",
@@ -20119,6 +20631,13 @@
               "id": 20024,
               "name": "Starry Studs",
               "relation": "Granted by accessory"
+            },
+            {
+              "category": "memories",
+              "detail": "S rank",
+              "id": 620003,
+              "name": "Marquis de Léon",
+              "relation": "Granted by Memory"
             }
           ],
           "description": "Conjure 3 close-range blasts at regular intervals that inflict light damage.",
@@ -20225,6 +20744,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -20265,6 +20785,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -20413,6 +20934,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -20453,6 +20975,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -20601,6 +21124,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv3",
                       "refresh_projectile_life_time": 0,
@@ -20641,6 +21165,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv3",
                       "refresh_projectile_life_time": 0,
@@ -20789,6 +21314,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv4",
                       "refresh_projectile_life_time": 0,
@@ -20829,6 +21355,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv4",
                       "refresh_projectile_life_time": 0,
@@ -20977,6 +21504,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv5",
                       "refresh_projectile_life_time": 0,
@@ -21017,6 +21545,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv5",
                       "refresh_projectile_life_time": 0,
@@ -21165,6 +21694,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv6",
                       "refresh_projectile_life_time": 0,
@@ -21205,6 +21735,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 5000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_PreClusterAttack_Lv6",
                       "refresh_projectile_life_time": 0,
@@ -21377,6 +21908,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_cluster_attack==1",
                       "projectile_name": "Group_PickSkill_EnhanceUpgrade_Burn",
                       "refresh_projectile_life_time": 0,
@@ -21537,6 +22069,7 @@
                       "emit_count": 0,
                       "exist_limit": 50,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_cluster_attack==1",
                       "projectile_name": "Group_BadStatus_Laceration_02",
                       "refresh_projectile_life_time": 0,
@@ -21792,6 +22325,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Master_Zone_Lv1_01",
                       "refresh_projectile_life_time": 0,
@@ -21873,6 +22407,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Master_Zone_Lv2_01",
                       "refresh_projectile_life_time": 0,
@@ -21954,6 +22489,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Master_Zone_Lv3_01",
                       "refresh_projectile_life_time": 0,
@@ -22099,6 +22635,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_HolyWater_Lv1_01",
                       "refresh_projectile_life_time": 0,
@@ -22180,6 +22717,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_HolyWater_Lv2_01",
                       "refresh_projectile_life_time": 0,
@@ -22261,6 +22799,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_HolyWater_Lv3_01",
                       "refresh_projectile_life_time": 0,
@@ -23959,6 +24498,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_GolemPunch_Lv1_01",
                       "refresh_projectile_life_time": 0,
@@ -24040,6 +24580,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_GolemPunch_Lv2_01",
                       "refresh_projectile_life_time": 0,
@@ -24121,6 +24662,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_GolemPunch_Lv3_01",
                       "refresh_projectile_life_time": 0,
@@ -24229,6 +24771,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_GolemPunch_Lv1_01",
                       "refresh_projectile_life_time": 0,
@@ -24310,6 +24853,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_GolemPunch_Lv2_01",
                       "refresh_projectile_life_time": 0,
@@ -24391,6 +24935,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_GolemPunch_Lv3_01",
                       "refresh_projectile_life_time": 0,
@@ -24557,6 +25102,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_01_01",
                       "refresh_projectile_life_time": 0,
@@ -24629,6 +25175,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_01_02",
                       "refresh_projectile_life_time": 0,
@@ -24701,6 +25248,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_01_03",
                       "refresh_projectile_life_time": 0,
@@ -24800,6 +25348,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_01_01",
                       "refresh_projectile_life_time": 0,
@@ -24872,6 +25421,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_01_02",
                       "refresh_projectile_life_time": 0,
@@ -24944,6 +25494,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_01_03",
                       "refresh_projectile_life_time": 0,
@@ -25043,6 +25594,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_02_01",
                       "refresh_projectile_life_time": 0,
@@ -25115,6 +25667,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_02_02",
                       "refresh_projectile_life_time": 0,
@@ -25187,6 +25740,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_02_03",
                       "refresh_projectile_life_time": 0,
@@ -25286,6 +25840,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_03_01",
                       "refresh_projectile_life_time": 0,
@@ -25358,6 +25913,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_03_02",
                       "refresh_projectile_life_time": 0,
@@ -25430,6 +25986,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_03_03",
                       "refresh_projectile_life_time": 0,
@@ -25529,6 +26086,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_04_01",
                       "refresh_projectile_life_time": 0,
@@ -25601,6 +26159,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_04_02",
                       "refresh_projectile_life_time": 0,
@@ -25673,6 +26232,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_04_03",
                       "refresh_projectile_life_time": 0,
@@ -25772,6 +26332,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_05_01",
                       "refresh_projectile_life_time": 0,
@@ -25844,6 +26405,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_05_02",
                       "refresh_projectile_life_time": 0,
@@ -25916,6 +26478,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_05_03",
                       "refresh_projectile_life_time": 0,
@@ -26015,6 +26578,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_06_01",
                       "refresh_projectile_life_time": 0,
@@ -26087,6 +26651,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_06_02",
                       "refresh_projectile_life_time": 0,
@@ -26159,6 +26724,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_06_03",
                       "refresh_projectile_life_time": 0,
@@ -26258,6 +26824,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_07_01",
                       "refresh_projectile_life_time": 0,
@@ -26330,6 +26897,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_07_02",
                       "refresh_projectile_life_time": 0,
@@ -26402,6 +26970,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_07_03",
                       "refresh_projectile_life_time": 0,
@@ -26501,6 +27070,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_08_01",
                       "refresh_projectile_life_time": 0,
@@ -26573,6 +27143,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_08_02",
                       "refresh_projectile_life_time": 0,
@@ -26645,6 +27216,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_08_03",
                       "refresh_projectile_life_time": 0,
@@ -26744,6 +27316,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_09_01",
                       "refresh_projectile_life_time": 0,
@@ -26816,6 +27389,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_09_02",
                       "refresh_projectile_life_time": 0,
@@ -26888,6 +27462,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_09_03",
                       "refresh_projectile_life_time": 0,
@@ -26987,6 +27562,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_10_01",
                       "refresh_projectile_life_time": 0,
@@ -27059,6 +27635,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_10_02",
                       "refresh_projectile_life_time": 0,
@@ -27131,6 +27708,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_10_03",
                       "refresh_projectile_life_time": 0,
@@ -27230,6 +27808,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_11_01",
                       "refresh_projectile_life_time": 0,
@@ -27302,6 +27881,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_11_02",
                       "refresh_projectile_life_time": 0,
@@ -27374,6 +27954,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_11_03",
                       "refresh_projectile_life_time": 0,
@@ -27473,6 +28054,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_12_01",
                       "refresh_projectile_life_time": 0,
@@ -27545,6 +28127,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_12_02",
                       "refresh_projectile_life_time": 0,
@@ -27617,6 +28200,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_MeraComboArrow_12_03",
                       "refresh_projectile_life_time": 0,
@@ -27755,6 +28339,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Kill_ExplosionShockWave",
                       "refresh_projectile_life_time": 0,
@@ -27827,6 +28412,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Kill_ExplosionShockWave_enhance1",
                       "refresh_projectile_life_time": 0,
@@ -27899,6 +28485,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Kill_ExplosionShockWave_enhance2",
                       "refresh_projectile_life_time": 0,
@@ -28046,6 +28633,7 @@
                   {
                     "row": {
                       "ability_id": 200201,
+                      "display_number_type": null,
                       "icon_path": "UI/Download/productimage/buffer/prt_icon_buffer_4033",
                       "is_positive": 1
                     },
@@ -28158,6 +28746,7 @@
                   {
                     "row": {
                       "ability_id": 200204,
+                      "display_number_type": null,
                       "icon_path": "UI/Download/productimage/buffer/prt_icon_buffer_4033",
                       "is_positive": 1
                     },
@@ -29158,6 +29747,7 @@
                       "cycle_milli_seconds": 5000,
                       "first_cycle_time_milli_seconds": 5000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29190,6 +29780,7 @@
                       "cycle_milli_seconds": 5000,
                       "first_cycle_time_milli_seconds": 5000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29222,6 +29813,7 @@
                       "cycle_milli_seconds": 10000,
                       "first_cycle_time_milli_seconds": 10000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29254,6 +29846,7 @@
                       "cycle_milli_seconds": 10000,
                       "first_cycle_time_milli_seconds": 10000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29286,6 +29879,7 @@
                       "cycle_milli_seconds": 15000,
                       "first_cycle_time_milli_seconds": 15000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29318,6 +29912,7 @@
                       "cycle_milli_seconds": 15000,
                       "first_cycle_time_milli_seconds": 15000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29430,6 +30025,7 @@
                       "cycle_milli_seconds": 5000,
                       "first_cycle_time_milli_seconds": 5000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29462,6 +30058,7 @@
                       "cycle_milli_seconds": 5000,
                       "first_cycle_time_milli_seconds": 5000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29494,6 +30091,7 @@
                       "cycle_milli_seconds": 10000,
                       "first_cycle_time_milli_seconds": 10000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29526,6 +30124,7 @@
                       "cycle_milli_seconds": 10000,
                       "first_cycle_time_milli_seconds": 10000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29558,6 +30157,7 @@
                       "cycle_milli_seconds": 15000,
                       "first_cycle_time_milli_seconds": 15000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29590,6 +30190,7 @@
                       "cycle_milli_seconds": 15000,
                       "first_cycle_time_milli_seconds": 15000,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29742,6 +30343,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29774,6 +30376,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29806,6 +30409,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29964,6 +30568,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -29996,6 +30601,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -30028,6 +30634,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -30446,6 +31053,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -30510,6 +31118,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -30574,6 +31183,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -30702,6 +31312,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -30766,6 +31377,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -30830,6 +31442,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -31698,6 +32311,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "bad_status_count>=1&is_finish_attack==1|bad_status_count>=1&is_sub_finish_attack==1|bad_status_count>=1&is_special_attack==1",
                       "projectile_name": "Group_fenrir_hunt_01",
                       "refresh_projectile_life_time": 0,
@@ -31967,6 +32581,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "bad_status_count>=1&is_finish_attack==1|bad_status_count>=1&is_sub_finish_attack==1|bad_status_count>=1&is_special_attack==1",
                       "projectile_name": "Group_fenrir_hunt_01",
                       "refresh_projectile_life_time": 0,
@@ -32236,6 +32851,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "bad_status_count>=1&is_finish_attack==1|bad_status_count>=1&is_sub_finish_attack==1|bad_status_count>=1&is_special_attack==1",
                       "projectile_name": "Group_fenrir_hunt_01",
                       "refresh_projectile_life_time": 0,
@@ -32408,6 +33024,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_HolyKnight'sJudgment_01",
                       "refresh_projectile_life_time": 0,
@@ -32613,6 +33230,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_HolyKnight'sJudgment_02",
                       "refresh_projectile_life_time": 0,
@@ -32818,6 +33436,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_HolyKnight'sJudgment_03",
                       "refresh_projectile_life_time": 0,
@@ -33082,6 +33701,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33114,6 +33734,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33146,6 +33767,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33178,6 +33800,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33210,6 +33833,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33242,6 +33866,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33274,6 +33899,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33404,6 +34030,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 6,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33562,6 +34189,7 @@
                       "emit_count": 0,
                       "exist_limit": 1,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Mireille_Avatar",
                       "refresh_projectile_life_time": 0,
@@ -33610,6 +34238,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 3000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Mireille_02",
                       "refresh_projectile_life_time": 0,
@@ -33771,6 +34400,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 30,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "is_field_attack==1",
@@ -33803,6 +34433,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 30,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "is_field_attack==1",
@@ -33954,6 +34585,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -33986,6 +34618,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -34116,6 +34749,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 30,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "is_blade_attack==1",
@@ -34272,6 +34906,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
                       "projectile_name": "Group_ShadowBind_01",
                       "refresh_projectile_life_time": 0,
@@ -34312,6 +34947,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
                       "projectile_name": "Group_ShadowBind_02",
                       "refresh_projectile_life_time": 0,
@@ -34352,6 +34988,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=200",
                       "projectile_name": "Group_ShadowBind_03",
                       "refresh_projectile_life_time": 0,
@@ -34445,6 +35082,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=300",
                       "projectile_name": "Group_ShadowBind_01",
                       "refresh_projectile_life_time": 0,
@@ -34485,6 +35123,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=300",
                       "projectile_name": "Group_ShadowBind_02",
                       "refresh_projectile_life_time": 0,
@@ -34525,6 +35164,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=300",
                       "projectile_name": "Group_ShadowBind_03",
                       "refresh_projectile_life_time": 0,
@@ -34618,6 +35258,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=500",
                       "projectile_name": "Group_ShadowBind_01",
                       "refresh_projectile_life_time": 0,
@@ -34658,6 +35299,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=500",
                       "projectile_name": "Group_ShadowBind_02",
                       "refresh_projectile_life_time": 0,
@@ -34698,6 +35340,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1&lottery_random<=500",
                       "projectile_name": "Group_ShadowBind_03",
                       "refresh_projectile_life_time": 0,
@@ -34841,6 +35484,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_field_attack==1",
                       "projectile_name": "Group_PickSkill_ThinAir_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -34913,6 +35557,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_field_attack==1",
                       "projectile_name": "Group_PickSkill_ThinAir_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -34985,6 +35630,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_field_attack==1",
                       "projectile_name": "Group_PickSkill_ThinAir_Lv3",
                       "refresh_projectile_life_time": 0,
@@ -35123,6 +35769,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_PickSkill_FizzleSword_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -35273,6 +35920,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 10,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -35402,6 +36050,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 10,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -35569,6 +36218,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 10,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -35809,6 +36459,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_WeaponPickSkill_RaideinSword_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -35881,6 +36532,7 @@
                       "emit_count": 0,
                       "exist_limit": 10,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_finish_attack==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_WeaponPickSkill_RaideinSword_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -36063,6 +36715,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1",
                       "projectile_name": "Group_PickSkill_SkySwordWave_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -36103,6 +36756,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1",
                       "projectile_name": "Group_PickSkill_SkySwordWave_Lv1",
                       "refresh_projectile_life_time": 0,
@@ -36196,6 +36850,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1",
                       "projectile_name": "Group_PickSkill_SkySwordWave_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -36236,6 +36891,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_normal_attack==1&is_finish_attack==1",
                       "projectile_name": "Group_PickSkill_SkySwordWave_Lv2",
                       "refresh_projectile_life_time": 0,
@@ -36367,6 +37023,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 1,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -36512,6 +37169,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 15000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Alena_01",
                       "refresh_projectile_life_time": 0,
@@ -36693,6 +37351,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 15000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Kiryl_01",
                       "refresh_projectile_life_time": 0,
@@ -36863,6 +37522,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 20,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "is_cluster_attack==1",
@@ -36993,6 +37653,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -37159,6 +37820,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Meena_01",
                       "refresh_projectile_life_time": 0,
@@ -37207,6 +37869,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Meena_01",
                       "refresh_projectile_life_time": 0,
@@ -37388,6 +38051,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Maya_01",
                       "refresh_projectile_life_time": 0,
@@ -37436,6 +38100,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 30000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Maya_01",
                       "refresh_projectile_life_time": 0,
@@ -37581,6 +38246,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 10,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -37634,784 +38300,6 @@
             "special_effect_name": null,
             "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_2034",
             "weight": 100
-          }
-        }
-      ]
-    },
-    "209": {
-      "backlinks": [
-        {
-          "category": "memories",
-          "detail": "S rank",
-          "id": 740011,
-          "name": "Ragnar",
-          "relation": "Granted by Memory"
-        }
-      ],
-      "description": "Equip to a yellow Memory slot with a star icon for a chance to get the ‘Ragnar: Healie's Bond’ Blessing.",
-      "element": null,
-      "entity_id": 209,
-      "id": 209,
-      "image": {
-        "bytes": 63660,
-        "fallback_url": "../../../assets/current/10c27440ad1075ab7a77d6f42081d1d2cf7b97ea024768c5b3966ed63b4e1dda.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2037",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "10c27440ad1075ab7a77d6f42081d1d2cf7b97ea024768c5b3966ed63b4e1dda",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "3038e5e505acf452b036b0b07c6f180846508aa2",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/10c27440ad1075ab7a77d6f42081d1d2cf7b97ea024768c5b3966ed63b4e1dda.webp"
-      },
-      "kind": "skill",
-      "level_count": 1,
-      "name": "★Ragnar: Healie's Bond",
-      "source_ids": [
-        209
-      ],
-      "subtitle": "Skill",
-      "tags": [],
-      "technical_tags": [],
-      "variant_count": 1,
-      "variants": [
-        {
-          "backlinks": [
-            {
-              "category": "memories",
-              "detail": "S rank",
-              "id": 740011,
-              "name": "Ragnar",
-              "relation": "Granted by Memory"
-            }
-          ],
-          "description": "Equip to a yellow Memory slot with a star icon for a chance to get the ‘Ragnar: Healie's Bond’ Blessing.",
-          "id": 209,
-          "label": "★Ragnar: Healie's Bond",
-          "levels": [
-            {
-              "ability_ids": [],
-              "description": "Equip to a yellow Memory slot with a star icon for a chance to get the ‘Ragnar: Healie's Bond’ Blessing.",
-              "level": 1,
-              "mechanics": {
-                "components": [],
-                "conditions": [],
-                "outputs": []
-              },
-              "params": [
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "source": {
-                "ability_id_list": "[]",
-                "description": "PickSkill/pickskill_friendshipevent309_raian_star_description",
-                "frame_type": 30,
-                "level": 1,
-                "param_1": 0,
-                "param_2": 0,
-                "param_3": 0,
-                "param_4": 0,
-                "param_5": 0,
-                "pick_skill_id": 209
-              }
-            }
-          ],
-          "source": {
-            "activation_type": 1,
-            "effect_type": 86,
-            "element": 99,
-            "enhance_type": null,
-            "id": 209,
-            "ignition_type": 1,
-            "is_auto_pick": 1,
-            "is_enhance_upgrade": 0,
-            "is_metal_hit": 0,
-            "is_replace_action": 0,
-            "is_show_trigger_log": 0,
-            "lot_tag_list": "[]",
-            "name": "PickSkill/pickskill_friendshipevent309_raian_star_name",
-            "special_effect_description": "Status/SpecialEffects/status_specialeffects_800350001_description",
-            "special_effect_name": "Status/SpecialEffects/status_specialeffects_800350001_name",
-            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_2037",
-            "weight": 1
-          }
-        }
-      ]
-    },
-    "210": {
-      "backlinks": [
-        {
-          "category": "memories",
-          "detail": "S rank",
-          "id": 740008,
-          "name": "Alena",
-          "relation": "Granted by Memory"
-        }
-      ],
-      "description": "Equip to a red Memory slot with a star icon for a chance to get the ‘Alena: Multifeet’ Blessing.",
-      "element": null,
-      "entity_id": 210,
-      "id": 210,
-      "image": {
-        "bytes": 69707,
-        "fallback_url": "../../../assets/current/8b407cd14b2cffc645f98edcb0222a11f875c2fe1e8885034ddc804a03794aed.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2035",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "8b407cd14b2cffc645f98edcb0222a11f875c2fe1e8885034ddc804a03794aed",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "2206e61d69d63c9e71fe2febd5e691c59c744245",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/8b407cd14b2cffc645f98edcb0222a11f875c2fe1e8885034ddc804a03794aed.webp"
-      },
-      "kind": "skill",
-      "level_count": 1,
-      "name": "★Alena: Multifeet",
-      "source_ids": [
-        210
-      ],
-      "subtitle": "Skill",
-      "tags": [],
-      "technical_tags": [],
-      "variant_count": 1,
-      "variants": [
-        {
-          "backlinks": [
-            {
-              "category": "memories",
-              "detail": "S rank",
-              "id": 740008,
-              "name": "Alena",
-              "relation": "Granted by Memory"
-            }
-          ],
-          "description": "Equip to a red Memory slot with a star icon for a chance to get the ‘Alena: Multifeet’ Blessing.",
-          "id": 210,
-          "label": "★Alena: Multifeet",
-          "levels": [
-            {
-              "ability_ids": [],
-              "description": "Equip to a red Memory slot with a star icon for a chance to get the ‘Alena: Multifeet’ Blessing.",
-              "level": 1,
-              "mechanics": {
-                "components": [],
-                "conditions": [],
-                "outputs": []
-              },
-              "params": [
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "source": {
-                "ability_id_list": "[]",
-                "description": "PickSkill/pickskill_friendshipevent309_arena_star_description",
-                "frame_type": 30,
-                "level": 1,
-                "param_1": 0,
-                "param_2": 0,
-                "param_3": 0,
-                "param_4": 0,
-                "param_5": 0,
-                "pick_skill_id": 210
-              }
-            }
-          ],
-          "source": {
-            "activation_type": 1,
-            "effect_type": 86,
-            "element": 99,
-            "enhance_type": null,
-            "id": 210,
-            "ignition_type": 1,
-            "is_auto_pick": 1,
-            "is_enhance_upgrade": 0,
-            "is_metal_hit": 0,
-            "is_replace_action": 0,
-            "is_show_trigger_log": 0,
-            "lot_tag_list": "[]",
-            "name": "PickSkill/pickskill_friendshipevent309_arena_star_name",
-            "special_effect_description": "Status/SpecialEffects/status_specialeffects_800290001_description",
-            "special_effect_name": "Status/SpecialEffects/status_specialeffects_800290001_name",
-            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_2035",
-            "weight": 1
-          }
-        }
-      ]
-    },
-    "211": {
-      "backlinks": [
-        {
-          "category": "memories",
-          "detail": "S rank",
-          "id": 740012,
-          "name": "Kiryl",
-          "relation": "Granted by Memory"
-        }
-      ],
-      "description": "Equip to a green Memory slot with a star icon for a chance to get the ‘Kiryl: Whack’ Blessing.",
-      "element": {
-        "icon_path": "prt_icon_attribute_element_07",
-        "id": 7,
-        "image": null,
-        "name": "Dark"
-      },
-      "entity_id": 211,
-      "id": 211,
-      "image": {
-        "bytes": 51850,
-        "fallback_url": "../../../assets/current/7d39285cf7e7c4482451cbd0d67ff41d3aef0b5a90a8fae5a949b6b5af3c1046.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2036",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "7d39285cf7e7c4482451cbd0d67ff41d3aef0b5a90a8fae5a949b6b5af3c1046",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "1039c72b4e4c802fae9569f5603c90aa8dfa6780",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/7d39285cf7e7c4482451cbd0d67ff41d3aef0b5a90a8fae5a949b6b5af3c1046.webp"
-      },
-      "kind": "skill",
-      "level_count": 1,
-      "name": "★Kiryl: Whack",
-      "source_ids": [
-        211
-      ],
-      "subtitle": "Skill",
-      "tags": [],
-      "technical_tags": [],
-      "variant_count": 1,
-      "variants": [
-        {
-          "backlinks": [
-            {
-              "category": "memories",
-              "detail": "S rank",
-              "id": 740012,
-              "name": "Kiryl",
-              "relation": "Granted by Memory"
-            }
-          ],
-          "description": "Equip to a green Memory slot with a star icon for a chance to get the ‘Kiryl: Whack’ Blessing.",
-          "id": 211,
-          "label": "★Kiryl: Whack",
-          "levels": [
-            {
-              "ability_ids": [],
-              "description": "Equip to a green Memory slot with a star icon for a chance to get the ‘Kiryl: Whack’ Blessing.",
-              "level": 1,
-              "mechanics": {
-                "components": [],
-                "conditions": [],
-                "outputs": []
-              },
-              "params": [
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "source": {
-                "ability_id_list": "[]",
-                "description": "PickSkill/pickskill_friendshipevent309_kurift_star_description",
-                "frame_type": 30,
-                "level": 1,
-                "param_1": 0,
-                "param_2": 0,
-                "param_3": 0,
-                "param_4": 0,
-                "param_5": 0,
-                "pick_skill_id": 211
-              }
-            }
-          ],
-          "source": {
-            "activation_type": 1,
-            "effect_type": 86,
-            "element": 7,
-            "enhance_type": null,
-            "id": 211,
-            "ignition_type": 1,
-            "is_auto_pick": 1,
-            "is_enhance_upgrade": 0,
-            "is_metal_hit": 0,
-            "is_replace_action": 0,
-            "is_show_trigger_log": 0,
-            "lot_tag_list": "[]",
-            "name": "PickSkill/pickskill_friendshipevent309_kurift_star_name",
-            "special_effect_description": "Status/SpecialEffects/status_specialeffects_800300001_description",
-            "special_effect_name": "Status/SpecialEffects/status_specialeffects_800300001_name",
-            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_2036",
-            "weight": 1
-          }
-        }
-      ]
-    },
-    "212": {
-      "backlinks": [
-        {
-          "category": "memories",
-          "detail": "S rank",
-          "id": 740013,
-          "name": "Borya",
-          "relation": "Granted by Memory"
-        }
-      ],
-      "description": "Equip to a purple Memory slot with a star icon for a chance to get the ‘Borya: Crackle Blast’ Blessing",
-      "element": {
-        "icon_path": "prt_icon_attribute_element_02",
-        "id": 2,
-        "image": null,
-        "name": "Ice"
-      },
-      "entity_id": 212,
-      "id": 212,
-      "image": {
-        "bytes": 65318,
-        "fallback_url": "../../../assets/current/dd1ffa8653b3279f6cd52b76ba9464c98ce930684bb6317984607b78928517db.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2041",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "dd1ffa8653b3279f6cd52b76ba9464c98ce930684bb6317984607b78928517db",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "6a53cbdb9052f8333d7daa7444b2f3f1f6c3d0c0",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/dd1ffa8653b3279f6cd52b76ba9464c98ce930684bb6317984607b78928517db.webp"
-      },
-      "kind": "skill",
-      "level_count": 1,
-      "name": "★Borya: Crackle Blast",
-      "source_ids": [
-        212
-      ],
-      "subtitle": "Skill",
-      "tags": [],
-      "technical_tags": [],
-      "variant_count": 1,
-      "variants": [
-        {
-          "backlinks": [
-            {
-              "category": "memories",
-              "detail": "S rank",
-              "id": 740013,
-              "name": "Borya",
-              "relation": "Granted by Memory"
-            }
-          ],
-          "description": "Equip to a purple Memory slot with a star icon for a chance to get the ‘Borya: Crackle Blast’ Blessing",
-          "id": 212,
-          "label": "★Borya: Crackle Blast",
-          "levels": [
-            {
-              "ability_ids": [],
-              "description": "Equip to a purple Memory slot with a star icon for a chance to get the ‘Borya: Crackle Blast’ Blessing",
-              "level": 1,
-              "mechanics": {
-                "components": [],
-                "conditions": [],
-                "outputs": []
-              },
-              "params": [
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "source": {
-                "ability_id_list": "[]",
-                "description": "PickSkill/pickskill_friendshipevent309_burai_star_description",
-                "frame_type": 30,
-                "level": 1,
-                "param_1": 0,
-                "param_2": 0,
-                "param_3": 0,
-                "param_4": 0,
-                "param_5": 0,
-                "pick_skill_id": 212
-              }
-            }
-          ],
-          "source": {
-            "activation_type": 1,
-            "effect_type": 86,
-            "element": 2,
-            "enhance_type": null,
-            "id": 212,
-            "ignition_type": 1,
-            "is_auto_pick": 1,
-            "is_enhance_upgrade": 0,
-            "is_metal_hit": 0,
-            "is_replace_action": 0,
-            "is_show_trigger_log": 0,
-            "lot_tag_list": "[]",
-            "name": "PickSkill/pickskill_friendshipevent309_burai_star_name",
-            "special_effect_description": "Status/SpecialEffects/status_specialeffects_800310001_description",
-            "special_effect_name": "Status/SpecialEffects/status_specialeffects_800310001_name",
-            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_2041",
-            "weight": 1
-          }
-        }
-      ]
-    },
-    "213": {
-      "backlinks": [
-        {
-          "category": "memories",
-          "detail": "S rank",
-          "id": 740014,
-          "name": "Torneko",
-          "relation": "Granted by Memory"
-        }
-      ],
-      "description": "Equip to a blue Memory slot with a star icon for a chance to get the ‘Torneko: Merchant's Stash’ Blessing.",
-      "element": null,
-      "entity_id": 213,
-      "id": 213,
-      "image": {
-        "bytes": 77428,
-        "fallback_url": "../../../assets/current/03daf9c36d695611c364c0c1727cf3277efa7b6c954309a5379e3b3589cb0ce4.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2038",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "03daf9c36d695611c364c0c1727cf3277efa7b6c954309a5379e3b3589cb0ce4",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "c8bf33a93c03b1e8625967fb6696b55f4c6e1dbe",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/03daf9c36d695611c364c0c1727cf3277efa7b6c954309a5379e3b3589cb0ce4.webp"
-      },
-      "kind": "skill",
-      "level_count": 1,
-      "name": "★Torneko: Merchant's Stash",
-      "source_ids": [
-        213
-      ],
-      "subtitle": "Skill",
-      "tags": [],
-      "technical_tags": [],
-      "variant_count": 1,
-      "variants": [
-        {
-          "backlinks": [
-            {
-              "category": "memories",
-              "detail": "S rank",
-              "id": 740014,
-              "name": "Torneko",
-              "relation": "Granted by Memory"
-            }
-          ],
-          "description": "Equip to a blue Memory slot with a star icon for a chance to get the ‘Torneko: Merchant's Stash’ Blessing.",
-          "id": 213,
-          "label": "★Torneko: Merchant's Stash",
-          "levels": [
-            {
-              "ability_ids": [],
-              "description": "Equip to a blue Memory slot with a star icon for a chance to get the ‘Torneko: Merchant's Stash’ Blessing.",
-              "level": 1,
-              "mechanics": {
-                "components": [],
-                "conditions": [],
-                "outputs": []
-              },
-              "params": [
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "source": {
-                "ability_id_list": "[]",
-                "description": "PickSkill/pickskill_friendshipevent309_toruneko_star_description",
-                "frame_type": 30,
-                "level": 1,
-                "param_1": 0,
-                "param_2": 0,
-                "param_3": 0,
-                "param_4": 0,
-                "param_5": 0,
-                "pick_skill_id": 213
-              }
-            }
-          ],
-          "source": {
-            "activation_type": 1,
-            "effect_type": 86,
-            "element": 99,
-            "enhance_type": null,
-            "id": 213,
-            "ignition_type": 1,
-            "is_auto_pick": 1,
-            "is_enhance_upgrade": 0,
-            "is_metal_hit": 0,
-            "is_replace_action": 0,
-            "is_show_trigger_log": 0,
-            "lot_tag_list": "[]",
-            "name": "PickSkill/pickskill_friendshipevent309_toruneko_star_name",
-            "special_effect_description": "Status/SpecialEffects/status_specialeffects_800320001_description",
-            "special_effect_name": "Status/SpecialEffects/status_specialeffects_800320001_name",
-            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_2038",
-            "weight": 1
-          }
-        }
-      ]
-    },
-    "214": {
-      "backlinks": [
-        {
-          "category": "memories",
-          "detail": "S rank",
-          "id": 740015,
-          "name": "Meena",
-          "relation": "Granted by Memory"
-        }
-      ],
-      "description": "Equip to a green Memory slot with a star icon for a chance to get the ‘Meena: Snooze’ Blessing.",
-      "element": null,
-      "entity_id": 214,
-      "id": 214,
-      "image": {
-        "bytes": 63556,
-        "fallback_url": "../../../assets/current/5be80a9fe9eb42015b9c06099853a2a8128f7984f06d1516aa549ecb271c1d9b.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2039",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "5be80a9fe9eb42015b9c06099853a2a8128f7984f06d1516aa549ecb271c1d9b",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "b295d01f1d31677400258ff66795c532e420b27b",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/5be80a9fe9eb42015b9c06099853a2a8128f7984f06d1516aa549ecb271c1d9b.webp"
-      },
-      "kind": "skill",
-      "level_count": 1,
-      "name": "★Meena: Snooze",
-      "source_ids": [
-        214
-      ],
-      "subtitle": "Skill",
-      "tags": [],
-      "technical_tags": [],
-      "variant_count": 1,
-      "variants": [
-        {
-          "backlinks": [
-            {
-              "category": "memories",
-              "detail": "S rank",
-              "id": 740015,
-              "name": "Meena",
-              "relation": "Granted by Memory"
-            }
-          ],
-          "description": "Equip to a green Memory slot with a star icon for a chance to get the ‘Meena: Snooze’ Blessing.",
-          "id": 214,
-          "label": "★Meena: Snooze",
-          "levels": [
-            {
-              "ability_ids": [],
-              "description": "Equip to a green Memory slot with a star icon for a chance to get the ‘Meena: Snooze’ Blessing.",
-              "level": 1,
-              "mechanics": {
-                "components": [],
-                "conditions": [],
-                "outputs": []
-              },
-              "params": [
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "source": {
-                "ability_id_list": "[]",
-                "description": "PickSkill/pickskill_friendshipevent309_minea_star_description",
-                "frame_type": 30,
-                "level": 1,
-                "param_1": 0,
-                "param_2": 0,
-                "param_3": 0,
-                "param_4": 0,
-                "param_5": 0,
-                "pick_skill_id": 214
-              }
-            }
-          ],
-          "source": {
-            "activation_type": 1,
-            "effect_type": 86,
-            "element": 99,
-            "enhance_type": null,
-            "id": 214,
-            "ignition_type": 1,
-            "is_auto_pick": 1,
-            "is_enhance_upgrade": 0,
-            "is_metal_hit": 0,
-            "is_replace_action": 0,
-            "is_show_trigger_log": 0,
-            "lot_tag_list": "[]",
-            "name": "PickSkill/pickskill_friendshipevent309_minea_star_name",
-            "special_effect_description": "Status/SpecialEffects/status_specialeffects_800330001_description",
-            "special_effect_name": "Status/SpecialEffects/status_specialeffects_800330001_name",
-            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_2039",
-            "weight": 1
-          }
-        }
-      ]
-    },
-    "215": {
-      "backlinks": [
-        {
-          "category": "memories",
-          "detail": "S rank",
-          "id": 740009,
-          "name": "Maya",
-          "relation": "Granted by Memory"
-        }
-      ],
-      "description": "Equip to a purple Memory slot with a star icon for a chance to get the ‘Maya: Frizzle’ Blessing.",
-      "element": {
-        "icon_path": "prt_icon_attribute_element_01",
-        "id": 1,
-        "image": null,
-        "name": "Fire"
-      },
-      "entity_id": 215,
-      "id": 215,
-      "image": {
-        "bytes": 59501,
-        "fallback_url": "../../../assets/current/2e77a3eb6fd051b28046b656557c60be162a73903de6872e0801e2b243c2fde1.webp",
-        "locale": "neutral",
-        "logical_path": "UI/Download/productimage/pic/prt_tmb_pic_2040",
-        "match_method": "EXACT_CURRENT_LOGICAL_PATH",
-        "orientation": "AS_STORED",
-        "presentation_transform": "native",
-        "role": "source_asset",
-        "sha256": "2e77a3eb6fd051b28046b656557c60be162a73903de6872e0801e2b243c2fde1",
-        "source": {
-          "converted_kind": "texture_png",
-          "stable_row_id": "7abc147d4c8ca32108604f89498b733a1aea59f3",
-          "table_name": "reconstructed_archive",
-          "vertical_flip_applied": 0
-        },
-        "url": "../../../assets/current/2e77a3eb6fd051b28046b656557c60be162a73903de6872e0801e2b243c2fde1.webp"
-      },
-      "kind": "skill",
-      "level_count": 1,
-      "name": "★Maya: Frizzle",
-      "source_ids": [
-        215
-      ],
-      "subtitle": "Skill",
-      "tags": [],
-      "technical_tags": [],
-      "variant_count": 1,
-      "variants": [
-        {
-          "backlinks": [
-            {
-              "category": "memories",
-              "detail": "S rank",
-              "id": 740009,
-              "name": "Maya",
-              "relation": "Granted by Memory"
-            }
-          ],
-          "description": "Equip to a purple Memory slot with a star icon for a chance to get the ‘Maya: Frizzle’ Blessing.",
-          "id": 215,
-          "label": "★Maya: Frizzle",
-          "levels": [
-            {
-              "ability_ids": [],
-              "description": "Equip to a purple Memory slot with a star icon for a chance to get the ‘Maya: Frizzle’ Blessing.",
-              "level": 1,
-              "mechanics": {
-                "components": [],
-                "conditions": [],
-                "outputs": []
-              },
-              "params": [
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "source": {
-                "ability_id_list": "[]",
-                "description": "PickSkill/pickskill_friendshipevent309_manya_star_description",
-                "frame_type": 30,
-                "level": 1,
-                "param_1": 0,
-                "param_2": 0,
-                "param_3": 0,
-                "param_4": 0,
-                "param_5": 0,
-                "pick_skill_id": 215
-              }
-            }
-          ],
-          "source": {
-            "activation_type": 1,
-            "effect_type": 86,
-            "element": 1,
-            "enhance_type": null,
-            "id": 215,
-            "ignition_type": 1,
-            "is_auto_pick": 1,
-            "is_enhance_upgrade": 0,
-            "is_metal_hit": 0,
-            "is_replace_action": 0,
-            "is_show_trigger_log": 0,
-            "lot_tag_list": "[]",
-            "name": "PickSkill/pickskill_friendshipevent309_manya_star_name",
-            "special_effect_description": "Status/SpecialEffects/status_specialeffects_800340001_description",
-            "special_effect_name": "Status/SpecialEffects/status_specialeffects_800340001_name",
-            "thumbnail_path": "UI/Download/productimage/pic/prt_tmb_pic_2040",
-            "weight": 1
           }
         }
       ]
@@ -38508,6 +38396,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -38547,6 +38436,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_Down_Attack_1",
                       "refresh_projectile_life_time": 0,
@@ -38587,6 +38477,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_Down_Attack_1",
                       "refresh_projectile_life_time": 0,
@@ -38660,6 +38551,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1",
                       "projectile_name": "Group_Double_Edged_Counter_01",
                       "refresh_projectile_life_time": 0,
@@ -38751,6 +38643,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -38790,6 +38683,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_Down_Attack_1",
                       "refresh_projectile_life_time": 0,
@@ -38830,6 +38724,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_Down_Attack_1",
                       "refresh_projectile_life_time": 0,
@@ -38903,6 +38798,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1",
                       "projectile_name": "Group_Double_Edged_Counter_01",
                       "refresh_projectile_life_time": 0,
@@ -38994,6 +38890,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 0,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -39033,6 +38930,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_Down_Attack_1",
                       "refresh_projectile_life_time": 0,
@@ -39073,6 +38971,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1&is_first_hit_on_target==1",
                       "projectile_name": "Group_Down_Attack_1",
                       "refresh_projectile_life_time": 0,
@@ -39146,6 +39045,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "is_force_attack_action==1",
                       "projectile_name": "Group_Double_Edged_Counter_01",
                       "refresh_projectile_life_time": 0,
@@ -39336,6 +39236,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id==27017",
                       "projectile_name": "Group_PickSkill_WatermelonSoda_01_01",
                       "refresh_projectile_life_time": 0,
@@ -39499,6 +39400,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id==27017",
                       "projectile_name": "Group_PickSkill_WatermelonSoda_01_01",
                       "refresh_projectile_life_time": 0,
@@ -39650,6 +39552,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id==27017",
                       "projectile_name": "Group_PickSkill_WatermelonSoda_01_01",
                       "refresh_projectile_life_time": 0,
@@ -39813,6 +39716,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id==27017",
                       "projectile_name": "Group_PickSkill_WatermelonSoda_01_01",
                       "refresh_projectile_life_time": 0,
@@ -39964,6 +39868,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id==27017",
                       "projectile_name": "Group_PickSkill_WatermelonSoda_01_01",
                       "refresh_projectile_life_time": 0,
@@ -40127,6 +40032,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 0,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "attack_data_id==27017",
                       "projectile_name": "Group_PickSkill_WatermelonSoda_01_01",
                       "refresh_projectile_life_time": 0,
@@ -40934,6 +40840,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_1",
                       "refresh_projectile_life_time": 0,
@@ -41015,6 +40922,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_1",
                       "refresh_projectile_life_time": 0,
@@ -41096,6 +41004,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_1",
                       "refresh_projectile_life_time": 0,
@@ -41204,6 +41113,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_2",
                       "refresh_projectile_life_time": 0,
@@ -41285,6 +41195,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_2",
                       "refresh_projectile_life_time": 0,
@@ -41366,6 +41277,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_2",
                       "refresh_projectile_life_time": 0,
@@ -41474,6 +41386,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_3",
                       "refresh_projectile_life_time": 0,
@@ -41555,6 +41468,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_3",
                       "refresh_projectile_life_time": 0,
@@ -41636,6 +41550,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_3",
                       "refresh_projectile_life_time": 0,
@@ -41744,6 +41659,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_4",
                       "refresh_projectile_life_time": 0,
@@ -41825,6 +41741,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_4",
                       "refresh_projectile_life_time": 0,
@@ -41906,6 +41823,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_4",
                       "refresh_projectile_life_time": 0,
@@ -42014,6 +41932,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_5",
                       "refresh_projectile_life_time": 0,
@@ -42095,6 +42014,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_5",
                       "refresh_projectile_life_time": 0,
@@ -42176,6 +42096,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_5",
                       "refresh_projectile_life_time": 0,
@@ -42284,6 +42205,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_6",
                       "refresh_projectile_life_time": 0,
@@ -42365,6 +42287,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_6",
                       "refresh_projectile_life_time": 0,
@@ -42446,6 +42369,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_6",
                       "refresh_projectile_life_time": 0,
@@ -42554,6 +42478,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_7",
                       "refresh_projectile_life_time": 0,
@@ -42635,6 +42560,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_7",
                       "refresh_projectile_life_time": 0,
@@ -42716,6 +42642,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_7",
                       "refresh_projectile_life_time": 0,
@@ -42824,6 +42751,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_8",
                       "refresh_projectile_life_time": 0,
@@ -42905,6 +42833,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_8",
                       "refresh_projectile_life_time": 0,
@@ -42986,6 +42915,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_8",
                       "refresh_projectile_life_time": 0,
@@ -43094,6 +43024,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_9",
                       "refresh_projectile_life_time": 0,
@@ -43175,6 +43106,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_9",
                       "refresh_projectile_life_time": 0,
@@ -43256,6 +43188,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_9",
                       "refresh_projectile_life_time": 0,
@@ -43364,6 +43297,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_10",
                       "refresh_projectile_life_time": 0,
@@ -43445,6 +43379,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_10",
                       "refresh_projectile_life_time": 0,
@@ -43526,6 +43461,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_10",
                       "refresh_projectile_life_time": 0,
@@ -43634,6 +43570,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_11",
                       "refresh_projectile_life_time": 0,
@@ -43715,6 +43652,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_11",
                       "refresh_projectile_life_time": 0,
@@ -43796,6 +43734,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_11",
                       "refresh_projectile_life_time": 0,
@@ -43904,6 +43843,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_12",
                       "refresh_projectile_life_time": 0,
@@ -43985,6 +43925,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_12",
                       "refresh_projectile_life_time": 0,
@@ -44066,6 +44007,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 2000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_Decelerate_Zone_12",
                       "refresh_projectile_life_time": 0,
@@ -45734,6 +45676,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 5,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -45798,6 +45741,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 5,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -45862,6 +45806,7 @@
                       "cycle_milli_seconds": 0,
                       "first_cycle_time_milli_seconds": 0,
                       "hit_count": 5,
+                      "on_bad_status_condition": "",
                       "on_emit_normal_attack_first_collider_condition": "",
                       "on_heal_condition": "",
                       "on_hit_condition": "",
@@ -46021,6 +45966,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 4000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Weaken_CrushShot_Lv1_01",
                       "refresh_projectile_life_time": 0,
@@ -46102,6 +46048,7 @@
                       "emit_count": 0,
                       "exist_limit": 0,
                       "first_cycle_time_milli_seconds": 4000,
+                      "on_bad_status_condition": "",
                       "on_hit_condition": "",
                       "projectile_name": "Group_PickSkill_Weaken_CrushShot_Lv2_01",
                       "refresh_projectile_life_time": 0,
@@ -46171,13 +46118,13 @@
     }
   },
   "source_binding": {
-    "acquisition_seal_sha256": "8fbf4c5e056f160ee3580fb137d55d5b98978ecffd75c009f76eaa1f36474c6a",
-    "asset_a_sha256": "3126b5f82b11723655a51332164d164baa4f2885e26e03462a866661de5a19c7",
-    "asset_snapshot_sha256": "f906817c51f296f1795a2fba56689abdbd004956398dae583e24ddcabdbfaf2e",
-    "dictionary_sha256": "fb0652ae6050b400dfbf857f0ab3d85a595f2d60fd120824511998f275e63980",
-    "masterdata_sha256": "ae3917369af4e85e5c1a31259d73baff042fd5dc17c614f0423af700fdbf89bd",
-    "repository_manifest_sha256": "1e291e1b8f47775cf51ed98995a3252260e2e9628f145b6699bf08ed424ef4e9",
-    "runtime_enums_sha256": "9ef98dadae11b9e817a450de0be7fe56deb454b3bbf14257c6417ba03844b090",
+    "acquisition_seal_sha256": "7e2f89860431080d918690659845d69af5baaf247f68e45f2b002ebf1083dc78",
+    "asset_a_sha256": "d4b7d11cea72fb6ab702667f1a9f7b6f479c7220ed317c147bbc1cc9d68e00ec",
+    "asset_snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe",
+    "dictionary_sha256": "fdd70b341f1b31a8e055d4bd863ddf4be7392a47a66433aee0eac90f453dab0a",
+    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
+    "repository_manifest_sha256": "51747daf558d273fa5a94e717186d6cfe2801e2bbe285ff04744b5ac2817a970",
+    "runtime_enums_sha256": "25176fa9217003b019b5dab8f0f58bd7d3c833f9540425bcc2d678222eafbfd8",
     "s1_id": "SMASHDUMP_S1_SUCCESSOR_CONSTRUCTION_R1"
   }
 }

@@ -1,6 +1,6 @@
 {
   "baseline_package_id": "SMASHDUMP_STAGE3_R5_18_CROSS_CATEGORY_UNRESOLVED_REFERENCE_CLOSURE_R4",
-  "baseline_version": "1.6.1.1",
+  "baseline_version": "1.7.0.1",
   "candidate_only": true,
   "enemy_filters": {
     "expected_option_counts": {
@@ -24,7 +24,7 @@
       "Internal ID"
     ]
   },
-  "game_version": "1.6.1.4",
+  "game_version": "1.7.1.1",
   "generated_utc": null,
   "patch_id": "SMASHDUMP_STAGE3_R5_18_ENEMY_FILTERS_POSE_REWARD_ASSET_AND_SCROLL_CORRECTED_R5",
   "profile_pose_asset": {
@@ -48,8 +48,8 @@
   "profile_pose_reward_assets": {
     "expected_stage_reward_locations": [],
     "expected_stage_reward_model_references": 0,
-    "expected_total_references": 19,
-    "expected_world_references": 19,
+    "expected_total_references": 20,
+    "expected_world_references": 20,
     "policy": "current source"
   },
   "publication_allowed": false,

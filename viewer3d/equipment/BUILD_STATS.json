@@ -1,17 +1,17 @@
 {
   "part_count": 270,
   "part_raw_bytes": 8292258,
-  "part_bytes": 1691030,
+  "part_bytes": 1691031,
   "mesh_count": 294,
   "mesh_raw_bytes": 24210056,
-  "mesh_bytes": 8686255,
-  "animation_count": 312,
-  "animation_raw_bytes": 94847624,
-  "animation_bytes": 20117933,
+  "mesh_bytes": 8686140,
+  "animation_count": 313,
+  "animation_raw_bytes": 94859136,
+  "animation_bytes": 20119086,
   "texture_count": 618,
   "texture_bytes": 88313209,
-  "avatar_bytes": 1360207,
+  "avatar_bytes": 1360428,
   "index_bytes": 330025,
   "entity_count": 189,
-  "package_bytes": 122958653
+  "package_bytes": 122960935
 }

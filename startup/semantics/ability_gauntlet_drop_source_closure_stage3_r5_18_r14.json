@@ -6,7 +6,7 @@
     "values_inside_element": "OR"
   },
   "baseline_package_id": "SMASHDUMP_STAGE3_R5_18_ABILITY_FILTER_AND_TICKET_SOURCE_CLOSURE_CORRECTED_R13",
-  "baseline_version": "1.6.1.1",
+  "baseline_version": "1.7.0.1",
   "candidate_only": true,
   "enemy_gauntlet_difficulty_policy": {
     "and_between_stage_type_and_difficulty": true,
@@ -15,7 +15,7 @@
     "public_label": "source-derived",
     "reason": "current stage context"
   },
-  "game_version": "1.6.1.4",
+  "game_version": "1.7.1.1",
   "generated_utc": null,
   "patch_id": "SMASHDUMP_STAGE3_R5_18_ABILITY_GAUNTLET_AND_DROP_SOURCE_CORRECTED_R14",
   "publication_allowed": false,
@@ -33,8 +33,8 @@
   },
   "stage_drop_source_closure": {
     "aggregate_sources": 0,
-    "item_unique_public_stage_routes": 1769,
-    "items": 28,
+    "item_unique_public_stage_routes": 1913,
+    "items": 29,
     "items_by_key": {
       "m_event_item:230100001": {
         "source_types": {
@@ -7060,7 +7060,7 @@
             "aggregate_source_count": 0,
             "kind": "stage drop",
             "label": "stage drop",
-            "raw_definition_rows": 18,
+            "raw_definition_rows": 16,
             "raw_table": "m_stage_drop_content",
             "stages": [
               {
@@ -7185,34 +7185,6 @@
                   },
                   {
                     "drop_content_group_id": 303443132
-                  }
-                ]
-              },
-              {
-                "amount_max": null,
-                "amount_min": null,
-                "amount_total": null,
-                "id": 30361101,
-                "key": "stages:30361101",
-                "matching_raw_rows": 1,
-                "name": "Co-Op Quest: Killing Machine Horde — Killing Machine Horde (Casual)",
-                "source_identities": [
-                  {
-                    "drop_content_group_id": 303621014
-                  }
-                ]
-              },
-              {
-                "amount_max": null,
-                "amount_min": null,
-                "amount_total": null,
-                "id": 30361102,
-                "key": "stages:30361102",
-                "matching_raw_rows": 1,
-                "name": "Co-Op Quest: Killing Machine Horde — Killing Machine Horde (Nightmare)",
-                "source_identities": [
-                  {
-                    "drop_content_group_id": 303622014
                   }
                 ]
               }
@@ -7342,34 +7314,6 @@
               },
               {
                 "drop_content_group_id": 303443132
-              }
-            ]
-          },
-          {
-            "amount_max": null,
-            "amount_min": null,
-            "amount_total": null,
-            "id": 30361101,
-            "key": "stages:30361101",
-            "matching_raw_rows": 1,
-            "name": "Co-Op Quest: Killing Machine Horde — Killing Machine Horde (Casual)",
-            "source_identities": [
-              {
-                "drop_content_group_id": 303621014
-              }
-            ]
-          },
-          {
-            "amount_max": null,
-            "amount_min": null,
-            "amount_total": null,
-            "id": 30361102,
-            "key": "stages:30361102",
-            "matching_raw_rows": 1,
-            "name": "Co-Op Quest: Killing Machine Horde — Killing Machine Horde (Nightmare)",
-            "source_identities": [
-              {
-                "drop_content_group_id": 303622014
               }
             ]
           }
@@ -17982,7 +17926,7 @@
             "aggregate_source_count": 0,
             "kind": "stage drop",
             "label": "stage drop",
-            "raw_definition_rows": 35,
+            "raw_definition_rows": 34,
             "raw_table": "m_stage_drop_content",
             "stages": [
               {
@@ -18265,20 +18209,6 @@
                   },
                   {
                     "drop_content_group_id": 307458222
-                  }
-                ]
-              },
-              {
-                "amount_max": null,
-                "amount_min": null,
-                "amount_total": null,
-                "id": 30761011,
-                "key": "stages:30761011",
-                "matching_raw_rows": 1,
-                "name": "Co-Op Quest: Gigantes Horde — Gigantes Horde (Casual)",
-                "source_identities": [
-                  {
-                    "drop_content_group_id": 30761014
                   }
                 ]
               },
@@ -18594,20 +18524,6 @@
               },
               {
                 "drop_content_group_id": 307458222
-              }
-            ]
-          },
-          {
-            "amount_max": null,
-            "amount_min": null,
-            "amount_total": null,
-            "id": 30761011,
-            "key": "stages:30761011",
-            "matching_raw_rows": 1,
-            "name": "Co-Op Quest: Gigantes Horde — Gigantes Horde (Casual)",
-            "source_identities": [
-              {
-                "drop_content_group_id": 30761014
               }
             ]
           },
@@ -19421,9 +19337,71 @@
             "aggregate_source_count": 0,
             "kind": "stage drop",
             "label": "stage drop",
-            "raw_definition_rows": 27,
+            "raw_definition_rows": 89,
             "raw_table": "m_stage_drop_content",
             "stages": [
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941011,
+                "key": "stages:30941011",
+                "matching_raw_rows": 2,
+                "name": "Marquis de Léon Shrine — Marquis de Léon (Very Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941408
+                  },
+                  {
+                    "drop_content_group_id": 30941411
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941012,
+                "key": "stages:30941012",
+                "matching_raw_rows": 2,
+                "name": "Marquis de Léon Shrine — Marquis de Léon (Nightmare)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941419
+                  },
+                  {
+                    "drop_content_group_id": 30941422
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941021,
+                "key": "stages:30941021",
+                "matching_raw_rows": 1,
+                "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Very Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941206
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941022,
+                "key": "stages:30941022",
+                "matching_raw_rows": 1,
+                "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Nightmare)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941212
+                  }
+                ]
+              },
               {
                 "amount_max": null,
                 "amount_min": null,
@@ -19589,6 +19567,266 @@
                 "source_identities": [
                   {
                     "drop_content_group_id": 309412104
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942113,
+                "key": "stages:30942113",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423107
+                  },
+                  {
+                    "drop_content_group_id": 309423114
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942114,
+                "key": "stages:30942114",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423207
+                  },
+                  {
+                    "drop_content_group_id": 309423214
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942115,
+                "key": "stages:30942115",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423307
+                  },
+                  {
+                    "drop_content_group_id": 309423314
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942116,
+                "key": "stages:30942116",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423407
+                  },
+                  {
+                    "drop_content_group_id": 309423414
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942117,
+                "key": "stages:30942117",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423507
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942118,
+                "key": "stages:30942118",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 6 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423607
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942119,
+                "key": "stages:30942119",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423707
+                  },
+                  {
+                    "drop_content_group_id": 309423714
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942120,
+                "key": "stages:30942120",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423807
+                  },
+                  {
+                    "drop_content_group_id": 309423814
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942121,
+                "key": "stages:30942121",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423907
+                  },
+                  {
+                    "drop_content_group_id": 309423914
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942122,
+                "key": "stages:30942122",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 4 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424007
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942123,
+                "key": "stages:30942123",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424107
+                  },
+                  {
+                    "drop_content_group_id": 309424114
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942125,
+                "key": "stages:30942125",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425307
+                  },
+                  {
+                    "drop_content_group_id": 309425314
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942126,
+                "key": "stages:30942126",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425407
+                  },
+                  {
+                    "drop_content_group_id": 309425414
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942127,
+                "key": "stages:30942127",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425507
+                  },
+                  {
+                    "drop_content_group_id": 309425514
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942128,
+                "key": "stages:30942128",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425607
+                  },
+                  {
+                    "drop_content_group_id": 309425614
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942129,
+                "key": "stages:30942129",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 5 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425706
                   }
                 ]
               },
@@ -19764,6 +20002,266 @@
                 "amount_max": null,
                 "amount_min": null,
                 "amount_total": null,
+                "id": 30942213,
+                "key": "stages:30942213",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424207
+                  },
+                  {
+                    "drop_content_group_id": 309424214
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942214,
+                "key": "stages:30942214",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424307
+                  },
+                  {
+                    "drop_content_group_id": 309424314
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942215,
+                "key": "stages:30942215",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424407
+                  },
+                  {
+                    "drop_content_group_id": 309424414
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942216,
+                "key": "stages:30942216",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424507
+                  },
+                  {
+                    "drop_content_group_id": 309424514
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942217,
+                "key": "stages:30942217",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424607
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942218,
+                "key": "stages:30942218",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 6 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424707
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942219,
+                "key": "stages:30942219",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424807
+                  },
+                  {
+                    "drop_content_group_id": 309424814
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942220,
+                "key": "stages:30942220",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424907
+                  },
+                  {
+                    "drop_content_group_id": 309424914
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942221,
+                "key": "stages:30942221",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425007
+                  },
+                  {
+                    "drop_content_group_id": 309425014
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942222,
+                "key": "stages:30942222",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 4 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425107
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942223,
+                "key": "stages:30942223",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425207
+                  },
+                  {
+                    "drop_content_group_id": 309425214
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942225,
+                "key": "stages:30942225",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425807
+                  },
+                  {
+                    "drop_content_group_id": 309425814
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942226,
+                "key": "stages:30942226",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425907
+                  },
+                  {
+                    "drop_content_group_id": 309425914
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942227,
+                "key": "stages:30942227",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426007
+                  },
+                  {
+                    "drop_content_group_id": 309426014
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942228,
+                "key": "stages:30942228",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426107
+                  },
+                  {
+                    "drop_content_group_id": 309426114
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942229,
+                "key": "stages:30942229",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 5 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426206
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
                 "id": 30962011,
                 "key": "stages:30962011",
                 "matching_raw_rows": 1,
@@ -19806,6 +20304,68 @@
           }
         },
         "stages": [
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941011,
+            "key": "stages:30941011",
+            "matching_raw_rows": 2,
+            "name": "Marquis de Léon Shrine — Marquis de Léon (Very Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941408
+              },
+              {
+                "drop_content_group_id": 30941411
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941012,
+            "key": "stages:30941012",
+            "matching_raw_rows": 2,
+            "name": "Marquis de Léon Shrine — Marquis de Léon (Nightmare)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941419
+              },
+              {
+                "drop_content_group_id": 30941422
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941021,
+            "key": "stages:30941021",
+            "matching_raw_rows": 1,
+            "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Very Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941206
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941022,
+            "key": "stages:30941022",
+            "matching_raw_rows": 1,
+            "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Nightmare)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941212
+              }
+            ]
+          },
           {
             "amount_max": null,
             "amount_min": null,
@@ -19971,6 +20531,266 @@
             "source_identities": [
               {
                 "drop_content_group_id": 309412104
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942113,
+            "key": "stages:30942113",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423107
+              },
+              {
+                "drop_content_group_id": 309423114
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942114,
+            "key": "stages:30942114",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423207
+              },
+              {
+                "drop_content_group_id": 309423214
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942115,
+            "key": "stages:30942115",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423307
+              },
+              {
+                "drop_content_group_id": 309423314
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942116,
+            "key": "stages:30942116",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423407
+              },
+              {
+                "drop_content_group_id": 309423414
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942117,
+            "key": "stages:30942117",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423507
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942118,
+            "key": "stages:30942118",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 6 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423607
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942119,
+            "key": "stages:30942119",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423707
+              },
+              {
+                "drop_content_group_id": 309423714
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942120,
+            "key": "stages:30942120",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423807
+              },
+              {
+                "drop_content_group_id": 309423814
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942121,
+            "key": "stages:30942121",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423907
+              },
+              {
+                "drop_content_group_id": 309423914
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942122,
+            "key": "stages:30942122",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 4 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424007
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942123,
+            "key": "stages:30942123",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424107
+              },
+              {
+                "drop_content_group_id": 309424114
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942125,
+            "key": "stages:30942125",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425307
+              },
+              {
+                "drop_content_group_id": 309425314
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942126,
+            "key": "stages:30942126",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425407
+              },
+              {
+                "drop_content_group_id": 309425414
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942127,
+            "key": "stages:30942127",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425507
+              },
+              {
+                "drop_content_group_id": 309425514
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942128,
+            "key": "stages:30942128",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425607
+              },
+              {
+                "drop_content_group_id": 309425614
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942129,
+            "key": "stages:30942129",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 5 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425706
               }
             ]
           },
@@ -20146,6 +20966,266 @@
             "amount_max": null,
             "amount_min": null,
             "amount_total": null,
+            "id": 30942213,
+            "key": "stages:30942213",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424207
+              },
+              {
+                "drop_content_group_id": 309424214
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942214,
+            "key": "stages:30942214",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424307
+              },
+              {
+                "drop_content_group_id": 309424314
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942215,
+            "key": "stages:30942215",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424407
+              },
+              {
+                "drop_content_group_id": 309424414
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942216,
+            "key": "stages:30942216",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424507
+              },
+              {
+                "drop_content_group_id": 309424514
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942217,
+            "key": "stages:30942217",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424607
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942218,
+            "key": "stages:30942218",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 6 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424707
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942219,
+            "key": "stages:30942219",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424807
+              },
+              {
+                "drop_content_group_id": 309424814
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942220,
+            "key": "stages:30942220",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424907
+              },
+              {
+                "drop_content_group_id": 309424914
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942221,
+            "key": "stages:30942221",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425007
+              },
+              {
+                "drop_content_group_id": 309425014
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942222,
+            "key": "stages:30942222",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 4 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425107
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942223,
+            "key": "stages:30942223",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425207
+              },
+              {
+                "drop_content_group_id": 309425214
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942225,
+            "key": "stages:30942225",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425807
+              },
+              {
+                "drop_content_group_id": 309425814
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942226,
+            "key": "stages:30942226",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425907
+              },
+              {
+                "drop_content_group_id": 309425914
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942227,
+            "key": "stages:30942227",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426007
+              },
+              {
+                "drop_content_group_id": 309426014
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942228,
+            "key": "stages:30942228",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426107
+              },
+              {
+                "drop_content_group_id": 309426114
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942229,
+            "key": "stages:30942229",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 5 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426206
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
             "id": 30962011,
             "key": "stages:30962011",
             "matching_raw_rows": 1,
@@ -20186,13 +21266,84 @@
           }
         ]
       },
+      "m_event_item:230100025": {
+        "source_types": {
+          "m_stage_drop_content": {
+            "aggregate_source_count": 0,
+            "kind": "stage drop",
+            "label": "stage drop",
+            "raw_definition_rows": 2,
+            "raw_table": "m_stage_drop_content",
+            "stages": [
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30361101,
+                "key": "stages:30361101",
+                "matching_raw_rows": 1,
+                "name": "Co-Op Quest: Killing Machine Horde — Killing Machine Horde (Casual)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 303621014
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30361102,
+                "key": "stages:30361102",
+                "matching_raw_rows": 1,
+                "name": "Co-Op Quest: Killing Machine Horde — Killing Machine Horde (Nightmare)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 303622014
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "stages": [
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30361101,
+            "key": "stages:30361101",
+            "matching_raw_rows": 1,
+            "name": "Co-Op Quest: Killing Machine Horde — Killing Machine Horde (Casual)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 303621014
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30361102,
+            "key": "stages:30361102",
+            "matching_raw_rows": 1,
+            "name": "Co-Op Quest: Killing Machine Horde — Killing Machine Horde (Nightmare)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 303622014
+              }
+            ]
+          }
+        ]
+      },
       "m_event_item:270000002": {
         "source_types": {
           "m_stage_drop_content": {
             "aggregate_source_count": 0,
             "kind": "stage drop",
             "label": "stage drop",
-            "raw_definition_rows": 8,
+            "raw_definition_rows": 12,
             "raw_table": "m_stage_drop_content",
             "stages": [
               {
@@ -20304,6 +21455,62 @@
                 "source_identities": [
                   {
                     "drop_content_group_id": 30541110
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941011,
+                "key": "stages:30941011",
+                "matching_raw_rows": 1,
+                "name": "Marquis de Léon Shrine — Marquis de Léon (Very Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941407
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941012,
+                "key": "stages:30941012",
+                "matching_raw_rows": 1,
+                "name": "Marquis de Léon Shrine — Marquis de Léon (Nightmare)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941418
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941021,
+                "key": "stages:30941021",
+                "matching_raw_rows": 1,
+                "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Very Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941205
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941022,
+                "key": "stages:30941022",
+                "matching_raw_rows": 1,
+                "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Nightmare)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941211
                   }
                 ]
               }
@@ -20422,6 +21629,62 @@
                 "drop_content_group_id": 30541110
               }
             ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941011,
+            "key": "stages:30941011",
+            "matching_raw_rows": 1,
+            "name": "Marquis de Léon Shrine — Marquis de Léon (Very Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941407
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941012,
+            "key": "stages:30941012",
+            "matching_raw_rows": 1,
+            "name": "Marquis de Léon Shrine — Marquis de Léon (Nightmare)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941418
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941021,
+            "key": "stages:30941021",
+            "matching_raw_rows": 1,
+            "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Very Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941205
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941022,
+            "key": "stages:30941022",
+            "matching_raw_rows": 1,
+            "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Nightmare)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941211
+              }
+            ]
           }
         ]
       },
@@ -20431,7 +21694,7 @@
             "aggregate_source_count": 0,
             "kind": "stage drop",
             "label": "stage drop",
-            "raw_definition_rows": 243,
+            "raw_definition_rows": 299,
             "raw_table": "m_stage_drop_content",
             "stages": [
               {
@@ -23672,6 +24935,266 @@
                 "amount_max": null,
                 "amount_min": null,
                 "amount_total": null,
+                "id": 30942113,
+                "key": "stages:30942113",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423103
+                  },
+                  {
+                    "drop_content_group_id": 309423110
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942114,
+                "key": "stages:30942114",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423203
+                  },
+                  {
+                    "drop_content_group_id": 309423210
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942115,
+                "key": "stages:30942115",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423303
+                  },
+                  {
+                    "drop_content_group_id": 309423310
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942116,
+                "key": "stages:30942116",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423403
+                  },
+                  {
+                    "drop_content_group_id": 309423410
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942117,
+                "key": "stages:30942117",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423503
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942118,
+                "key": "stages:30942118",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 6 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423603
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942119,
+                "key": "stages:30942119",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423703
+                  },
+                  {
+                    "drop_content_group_id": 309423710
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942120,
+                "key": "stages:30942120",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423803
+                  },
+                  {
+                    "drop_content_group_id": 309423810
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942121,
+                "key": "stages:30942121",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423903
+                  },
+                  {
+                    "drop_content_group_id": 309423910
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942122,
+                "key": "stages:30942122",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 4 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424003
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942123,
+                "key": "stages:30942123",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424103
+                  },
+                  {
+                    "drop_content_group_id": 309424110
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942125,
+                "key": "stages:30942125",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425303
+                  },
+                  {
+                    "drop_content_group_id": 309425310
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942126,
+                "key": "stages:30942126",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425403
+                  },
+                  {
+                    "drop_content_group_id": 309425410
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942127,
+                "key": "stages:30942127",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425503
+                  },
+                  {
+                    "drop_content_group_id": 309425510
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942128,
+                "key": "stages:30942128",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425603
+                  },
+                  {
+                    "drop_content_group_id": 309425610
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942129,
+                "key": "stages:30942129",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 5 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425703
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
                 "id": 30942201,
                 "key": "stages:30942201",
                 "matching_raw_rows": 1,
@@ -23833,6 +25356,266 @@
                 "source_identities": [
                   {
                     "drop_content_group_id": 309422106
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942213,
+                "key": "stages:30942213",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424203
+                  },
+                  {
+                    "drop_content_group_id": 309424210
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942214,
+                "key": "stages:30942214",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424303
+                  },
+                  {
+                    "drop_content_group_id": 309424310
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942215,
+                "key": "stages:30942215",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424403
+                  },
+                  {
+                    "drop_content_group_id": 309424410
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942216,
+                "key": "stages:30942216",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424503
+                  },
+                  {
+                    "drop_content_group_id": 309424510
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942217,
+                "key": "stages:30942217",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424603
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942218,
+                "key": "stages:30942218",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 6 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424703
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942219,
+                "key": "stages:30942219",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424803
+                  },
+                  {
+                    "drop_content_group_id": 309424810
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942220,
+                "key": "stages:30942220",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424903
+                  },
+                  {
+                    "drop_content_group_id": 309424910
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942221,
+                "key": "stages:30942221",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425003
+                  },
+                  {
+                    "drop_content_group_id": 309425010
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942222,
+                "key": "stages:30942222",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 4 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425103
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942223,
+                "key": "stages:30942223",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425203
+                  },
+                  {
+                    "drop_content_group_id": 309425210
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942225,
+                "key": "stages:30942225",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425803
+                  },
+                  {
+                    "drop_content_group_id": 309425810
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942226,
+                "key": "stages:30942226",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425903
+                  },
+                  {
+                    "drop_content_group_id": 309425910
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942227,
+                "key": "stages:30942227",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426003
+                  },
+                  {
+                    "drop_content_group_id": 309426010
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942228,
+                "key": "stages:30942228",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426103
+                  },
+                  {
+                    "drop_content_group_id": 309426110
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942229,
+                "key": "stages:30942229",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 5 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426203
                   }
                 ]
               }
@@ -27078,6 +28861,266 @@
             "amount_max": null,
             "amount_min": null,
             "amount_total": null,
+            "id": 30942113,
+            "key": "stages:30942113",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423103
+              },
+              {
+                "drop_content_group_id": 309423110
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942114,
+            "key": "stages:30942114",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423203
+              },
+              {
+                "drop_content_group_id": 309423210
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942115,
+            "key": "stages:30942115",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423303
+              },
+              {
+                "drop_content_group_id": 309423310
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942116,
+            "key": "stages:30942116",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423403
+              },
+              {
+                "drop_content_group_id": 309423410
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942117,
+            "key": "stages:30942117",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423503
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942118,
+            "key": "stages:30942118",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 6 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423603
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942119,
+            "key": "stages:30942119",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423703
+              },
+              {
+                "drop_content_group_id": 309423710
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942120,
+            "key": "stages:30942120",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423803
+              },
+              {
+                "drop_content_group_id": 309423810
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942121,
+            "key": "stages:30942121",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423903
+              },
+              {
+                "drop_content_group_id": 309423910
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942122,
+            "key": "stages:30942122",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 4 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424003
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942123,
+            "key": "stages:30942123",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424103
+              },
+              {
+                "drop_content_group_id": 309424110
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942125,
+            "key": "stages:30942125",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425303
+              },
+              {
+                "drop_content_group_id": 309425310
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942126,
+            "key": "stages:30942126",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425403
+              },
+              {
+                "drop_content_group_id": 309425410
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942127,
+            "key": "stages:30942127",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425503
+              },
+              {
+                "drop_content_group_id": 309425510
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942128,
+            "key": "stages:30942128",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425603
+              },
+              {
+                "drop_content_group_id": 309425610
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942129,
+            "key": "stages:30942129",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 5 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425703
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
             "id": 30942201,
             "key": "stages:30942201",
             "matching_raw_rows": 1,
@@ -27241,6 +29284,266 @@
                 "drop_content_group_id": 309422106
               }
             ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942213,
+            "key": "stages:30942213",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424203
+              },
+              {
+                "drop_content_group_id": 309424210
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942214,
+            "key": "stages:30942214",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424303
+              },
+              {
+                "drop_content_group_id": 309424310
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942215,
+            "key": "stages:30942215",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424403
+              },
+              {
+                "drop_content_group_id": 309424410
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942216,
+            "key": "stages:30942216",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424503
+              },
+              {
+                "drop_content_group_id": 309424510
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942217,
+            "key": "stages:30942217",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424603
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942218,
+            "key": "stages:30942218",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 6 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424703
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942219,
+            "key": "stages:30942219",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424803
+              },
+              {
+                "drop_content_group_id": 309424810
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942220,
+            "key": "stages:30942220",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424903
+              },
+              {
+                "drop_content_group_id": 309424910
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942221,
+            "key": "stages:30942221",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425003
+              },
+              {
+                "drop_content_group_id": 309425010
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942222,
+            "key": "stages:30942222",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 4 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425103
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942223,
+            "key": "stages:30942223",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425203
+              },
+              {
+                "drop_content_group_id": 309425210
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942225,
+            "key": "stages:30942225",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425803
+              },
+              {
+                "drop_content_group_id": 309425810
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942226,
+            "key": "stages:30942226",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425903
+              },
+              {
+                "drop_content_group_id": 309425910
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942227,
+            "key": "stages:30942227",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426003
+              },
+              {
+                "drop_content_group_id": 309426010
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942228,
+            "key": "stages:30942228",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426103
+              },
+              {
+                "drop_content_group_id": 309426110
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942229,
+            "key": "stages:30942229",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 5 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426203
+              }
+            ]
           }
         ]
       },
@@ -27250,7 +29553,7 @@
             "aggregate_source_count": 0,
             "kind": "stage drop",
             "label": "stage drop",
-            "raw_definition_rows": 243,
+            "raw_definition_rows": 299,
             "raw_table": "m_stage_drop_content",
             "stages": [
               {
@@ -30491,6 +32794,266 @@
                 "amount_max": null,
                 "amount_min": null,
                 "amount_total": null,
+                "id": 30942113,
+                "key": "stages:30942113",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423104
+                  },
+                  {
+                    "drop_content_group_id": 309423111
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942114,
+                "key": "stages:30942114",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423204
+                  },
+                  {
+                    "drop_content_group_id": 309423211
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942115,
+                "key": "stages:30942115",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423304
+                  },
+                  {
+                    "drop_content_group_id": 309423311
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942116,
+                "key": "stages:30942116",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423404
+                  },
+                  {
+                    "drop_content_group_id": 309423411
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942117,
+                "key": "stages:30942117",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423504
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942118,
+                "key": "stages:30942118",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 6 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423604
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942119,
+                "key": "stages:30942119",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423704
+                  },
+                  {
+                    "drop_content_group_id": 309423711
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942120,
+                "key": "stages:30942120",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423804
+                  },
+                  {
+                    "drop_content_group_id": 309423811
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942121,
+                "key": "stages:30942121",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423904
+                  },
+                  {
+                    "drop_content_group_id": 309423911
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942122,
+                "key": "stages:30942122",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 4 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424004
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942123,
+                "key": "stages:30942123",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424104
+                  },
+                  {
+                    "drop_content_group_id": 309424111
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942125,
+                "key": "stages:30942125",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425304
+                  },
+                  {
+                    "drop_content_group_id": 309425311
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942126,
+                "key": "stages:30942126",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425404
+                  },
+                  {
+                    "drop_content_group_id": 309425411
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942127,
+                "key": "stages:30942127",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425504
+                  },
+                  {
+                    "drop_content_group_id": 309425511
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942128,
+                "key": "stages:30942128",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425604
+                  },
+                  {
+                    "drop_content_group_id": 309425611
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942129,
+                "key": "stages:30942129",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 5 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425704
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
                 "id": 30942201,
                 "key": "stages:30942201",
                 "matching_raw_rows": 1,
@@ -30652,6 +33215,266 @@
                 "source_identities": [
                   {
                     "drop_content_group_id": 309422107
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942213,
+                "key": "stages:30942213",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424204
+                  },
+                  {
+                    "drop_content_group_id": 309424211
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942214,
+                "key": "stages:30942214",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424304
+                  },
+                  {
+                    "drop_content_group_id": 309424311
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942215,
+                "key": "stages:30942215",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424404
+                  },
+                  {
+                    "drop_content_group_id": 309424411
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942216,
+                "key": "stages:30942216",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424504
+                  },
+                  {
+                    "drop_content_group_id": 309424511
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942217,
+                "key": "stages:30942217",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424604
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942218,
+                "key": "stages:30942218",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 6 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424704
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942219,
+                "key": "stages:30942219",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424804
+                  },
+                  {
+                    "drop_content_group_id": 309424811
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942220,
+                "key": "stages:30942220",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424904
+                  },
+                  {
+                    "drop_content_group_id": 309424911
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942221,
+                "key": "stages:30942221",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425004
+                  },
+                  {
+                    "drop_content_group_id": 309425011
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942222,
+                "key": "stages:30942222",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 4 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425104
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942223,
+                "key": "stages:30942223",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425204
+                  },
+                  {
+                    "drop_content_group_id": 309425211
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942225,
+                "key": "stages:30942225",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425804
+                  },
+                  {
+                    "drop_content_group_id": 309425811
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942226,
+                "key": "stages:30942226",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425904
+                  },
+                  {
+                    "drop_content_group_id": 309425911
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942227,
+                "key": "stages:30942227",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426004
+                  },
+                  {
+                    "drop_content_group_id": 309426011
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942228,
+                "key": "stages:30942228",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426104
+                  },
+                  {
+                    "drop_content_group_id": 309426111
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942229,
+                "key": "stages:30942229",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 5 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426204
                   }
                 ]
               }
@@ -33897,6 +36720,266 @@
             "amount_max": null,
             "amount_min": null,
             "amount_total": null,
+            "id": 30942113,
+            "key": "stages:30942113",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423104
+              },
+              {
+                "drop_content_group_id": 309423111
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942114,
+            "key": "stages:30942114",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423204
+              },
+              {
+                "drop_content_group_id": 309423211
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942115,
+            "key": "stages:30942115",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423304
+              },
+              {
+                "drop_content_group_id": 309423311
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942116,
+            "key": "stages:30942116",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423404
+              },
+              {
+                "drop_content_group_id": 309423411
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942117,
+            "key": "stages:30942117",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423504
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942118,
+            "key": "stages:30942118",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 6 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423604
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942119,
+            "key": "stages:30942119",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423704
+              },
+              {
+                "drop_content_group_id": 309423711
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942120,
+            "key": "stages:30942120",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423804
+              },
+              {
+                "drop_content_group_id": 309423811
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942121,
+            "key": "stages:30942121",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423904
+              },
+              {
+                "drop_content_group_id": 309423911
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942122,
+            "key": "stages:30942122",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 4 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424004
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942123,
+            "key": "stages:30942123",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424104
+              },
+              {
+                "drop_content_group_id": 309424111
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942125,
+            "key": "stages:30942125",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425304
+              },
+              {
+                "drop_content_group_id": 309425311
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942126,
+            "key": "stages:30942126",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425404
+              },
+              {
+                "drop_content_group_id": 309425411
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942127,
+            "key": "stages:30942127",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425504
+              },
+              {
+                "drop_content_group_id": 309425511
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942128,
+            "key": "stages:30942128",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425604
+              },
+              {
+                "drop_content_group_id": 309425611
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942129,
+            "key": "stages:30942129",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 5 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425704
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
             "id": 30942201,
             "key": "stages:30942201",
             "matching_raw_rows": 1,
@@ -34058,6 +37141,266 @@
             "source_identities": [
               {
                 "drop_content_group_id": 309422107
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942213,
+            "key": "stages:30942213",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424204
+              },
+              {
+                "drop_content_group_id": 309424211
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942214,
+            "key": "stages:30942214",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424304
+              },
+              {
+                "drop_content_group_id": 309424311
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942215,
+            "key": "stages:30942215",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424404
+              },
+              {
+                "drop_content_group_id": 309424411
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942216,
+            "key": "stages:30942216",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424504
+              },
+              {
+                "drop_content_group_id": 309424511
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942217,
+            "key": "stages:30942217",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424604
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942218,
+            "key": "stages:30942218",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 6 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424704
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942219,
+            "key": "stages:30942219",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424804
+              },
+              {
+                "drop_content_group_id": 309424811
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942220,
+            "key": "stages:30942220",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424904
+              },
+              {
+                "drop_content_group_id": 309424911
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942221,
+            "key": "stages:30942221",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425004
+              },
+              {
+                "drop_content_group_id": 309425011
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942222,
+            "key": "stages:30942222",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 4 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425104
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942223,
+            "key": "stages:30942223",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425204
+              },
+              {
+                "drop_content_group_id": 309425211
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942225,
+            "key": "stages:30942225",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425804
+              },
+              {
+                "drop_content_group_id": 309425811
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942226,
+            "key": "stages:30942226",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425904
+              },
+              {
+                "drop_content_group_id": 309425911
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942227,
+            "key": "stages:30942227",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426004
+              },
+              {
+                "drop_content_group_id": 309426011
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942228,
+            "key": "stages:30942228",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426104
+              },
+              {
+                "drop_content_group_id": 309426111
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942229,
+            "key": "stages:30942229",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 5 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426204
               }
             ]
           }
@@ -51668,7 +55011,7 @@
             "aggregate_source_count": 0,
             "kind": "stage drop",
             "label": "stage drop",
-            "raw_definition_rows": 24,
+            "raw_definition_rows": 80,
             "raw_table": "m_stage_drop_content",
             "stages": [
               {
@@ -51843,6 +55186,266 @@
                 "amount_max": null,
                 "amount_min": null,
                 "amount_total": null,
+                "id": 30942113,
+                "key": "stages:30942113",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423106
+                  },
+                  {
+                    "drop_content_group_id": 309423113
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942114,
+                "key": "stages:30942114",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423206
+                  },
+                  {
+                    "drop_content_group_id": 309423213
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942115,
+                "key": "stages:30942115",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423306
+                  },
+                  {
+                    "drop_content_group_id": 309423313
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942116,
+                "key": "stages:30942116",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423406
+                  },
+                  {
+                    "drop_content_group_id": 309423413
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942117,
+                "key": "stages:30942117",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423506
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942118,
+                "key": "stages:30942118",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 6 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423606
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942119,
+                "key": "stages:30942119",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423706
+                  },
+                  {
+                    "drop_content_group_id": 309423713
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942120,
+                "key": "stages:30942120",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423806
+                  },
+                  {
+                    "drop_content_group_id": 309423813
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942121,
+                "key": "stages:30942121",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309423906
+                  },
+                  {
+                    "drop_content_group_id": 309423913
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942122,
+                "key": "stages:30942122",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 4 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424006
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942123,
+                "key": "stages:30942123",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424106
+                  },
+                  {
+                    "drop_content_group_id": 309424113
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942125,
+                "key": "stages:30942125",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 1 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425306
+                  },
+                  {
+                    "drop_content_group_id": 309425313
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942126,
+                "key": "stages:30942126",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 2 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425406
+                  },
+                  {
+                    "drop_content_group_id": 309425413
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942127,
+                "key": "stages:30942127",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 3 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425506
+                  },
+                  {
+                    "drop_content_group_id": 309425513
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942128,
+                "key": "stages:30942128",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 4 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425606
+                  },
+                  {
+                    "drop_content_group_id": 309425613
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942129,
+                "key": "stages:30942129",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 5 — Stage 5 (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425705
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
                 "id": 30942201,
                 "key": "stages:30942201",
                 "matching_raw_rows": 1,
@@ -52004,6 +55607,266 @@
                 "source_identities": [
                   {
                     "drop_content_group_id": 309422105
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942213,
+                "key": "stages:30942213",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424206
+                  },
+                  {
+                    "drop_content_group_id": 309424213
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942214,
+                "key": "stages:30942214",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424306
+                  },
+                  {
+                    "drop_content_group_id": 309424313
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942215,
+                "key": "stages:30942215",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424406
+                  },
+                  {
+                    "drop_content_group_id": 309424413
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942216,
+                "key": "stages:30942216",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 3 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424506
+                  },
+                  {
+                    "drop_content_group_id": 309424513
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942217,
+                "key": "stages:30942217",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424606
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942218,
+                "key": "stages:30942218",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 3 — Stage 6 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424706
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942219,
+                "key": "stages:30942219",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424806
+                  },
+                  {
+                    "drop_content_group_id": 309424813
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942220,
+                "key": "stages:30942220",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309424906
+                  },
+                  {
+                    "drop_content_group_id": 309424913
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942221,
+                "key": "stages:30942221",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425006
+                  },
+                  {
+                    "drop_content_group_id": 309425013
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942222,
+                "key": "stages:30942222",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 4 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425106
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942223,
+                "key": "stages:30942223",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 4 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425206
+                  },
+                  {
+                    "drop_content_group_id": 309425213
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942225,
+                "key": "stages:30942225",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 1 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425806
+                  },
+                  {
+                    "drop_content_group_id": 309425813
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942226,
+                "key": "stages:30942226",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 2 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309425906
+                  },
+                  {
+                    "drop_content_group_id": 309425913
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942227,
+                "key": "stages:30942227",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 3 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426006
+                  },
+                  {
+                    "drop_content_group_id": 309426013
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942228,
+                "key": "stages:30942228",
+                "matching_raw_rows": 2,
+                "name": "Event Story Chapter 5 — Stage 4 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426106
+                  },
+                  {
+                    "drop_content_group_id": 309426113
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30942229,
+                "key": "stages:30942229",
+                "matching_raw_rows": 1,
+                "name": "Event Story Chapter 5 — Stage 5 (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 309426205
                   }
                 ]
               }
@@ -52183,6 +56046,266 @@
             "amount_max": null,
             "amount_min": null,
             "amount_total": null,
+            "id": 30942113,
+            "key": "stages:30942113",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423106
+              },
+              {
+                "drop_content_group_id": 309423113
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942114,
+            "key": "stages:30942114",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423206
+              },
+              {
+                "drop_content_group_id": 309423213
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942115,
+            "key": "stages:30942115",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423306
+              },
+              {
+                "drop_content_group_id": 309423313
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942116,
+            "key": "stages:30942116",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423406
+              },
+              {
+                "drop_content_group_id": 309423413
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942117,
+            "key": "stages:30942117",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423506
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942118,
+            "key": "stages:30942118",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 6 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423606
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942119,
+            "key": "stages:30942119",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423706
+              },
+              {
+                "drop_content_group_id": 309423713
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942120,
+            "key": "stages:30942120",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423806
+              },
+              {
+                "drop_content_group_id": 309423813
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942121,
+            "key": "stages:30942121",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309423906
+              },
+              {
+                "drop_content_group_id": 309423913
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942122,
+            "key": "stages:30942122",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 4 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424006
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942123,
+            "key": "stages:30942123",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424106
+              },
+              {
+                "drop_content_group_id": 309424113
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942125,
+            "key": "stages:30942125",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 1 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425306
+              },
+              {
+                "drop_content_group_id": 309425313
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942126,
+            "key": "stages:30942126",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 2 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425406
+              },
+              {
+                "drop_content_group_id": 309425413
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942127,
+            "key": "stages:30942127",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 3 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425506
+              },
+              {
+                "drop_content_group_id": 309425513
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942128,
+            "key": "stages:30942128",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 4 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425606
+              },
+              {
+                "drop_content_group_id": 309425613
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942129,
+            "key": "stages:30942129",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 5 — Stage 5 (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425705
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
             "id": 30942201,
             "key": "stages:30942201",
             "matching_raw_rows": 1,
@@ -52346,6 +56469,266 @@
                 "drop_content_group_id": 309422105
               }
             ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942213,
+            "key": "stages:30942213",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424206
+              },
+              {
+                "drop_content_group_id": 309424213
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942214,
+            "key": "stages:30942214",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424306
+              },
+              {
+                "drop_content_group_id": 309424313
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942215,
+            "key": "stages:30942215",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424406
+              },
+              {
+                "drop_content_group_id": 309424413
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942216,
+            "key": "stages:30942216",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 3 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424506
+              },
+              {
+                "drop_content_group_id": 309424513
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942217,
+            "key": "stages:30942217",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424606
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942218,
+            "key": "stages:30942218",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 3 — Stage 6 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424706
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942219,
+            "key": "stages:30942219",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424806
+              },
+              {
+                "drop_content_group_id": 309424813
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942220,
+            "key": "stages:30942220",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309424906
+              },
+              {
+                "drop_content_group_id": 309424913
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942221,
+            "key": "stages:30942221",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425006
+              },
+              {
+                "drop_content_group_id": 309425013
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942222,
+            "key": "stages:30942222",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 4 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425106
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942223,
+            "key": "stages:30942223",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 4 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425206
+              },
+              {
+                "drop_content_group_id": 309425213
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942225,
+            "key": "stages:30942225",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 1 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425806
+              },
+              {
+                "drop_content_group_id": 309425813
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942226,
+            "key": "stages:30942226",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 2 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309425906
+              },
+              {
+                "drop_content_group_id": 309425913
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942227,
+            "key": "stages:30942227",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 3 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426006
+              },
+              {
+                "drop_content_group_id": 309426013
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942228,
+            "key": "stages:30942228",
+            "matching_raw_rows": 2,
+            "name": "Event Story Chapter 5 — Stage 4 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426106
+              },
+              {
+                "drop_content_group_id": 309426113
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30942229,
+            "key": "stages:30942229",
+            "matching_raw_rows": 1,
+            "name": "Event Story Chapter 5 — Stage 5 (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 309426205
+              }
+            ]
           }
         ]
       },
@@ -52355,7 +56738,7 @@
             "aggregate_source_count": 0,
             "kind": "stage drop",
             "label": "stage drop",
-            "raw_definition_rows": 106,
+            "raw_definition_rows": 121,
             "raw_table": "m_stage_drop_content",
             "stages": [
               {
@@ -53662,6 +58045,80 @@
                 "amount_max": null,
                 "amount_min": null,
                 "amount_total": null,
+                "id": 30941011,
+                "key": "stages:30941011",
+                "matching_raw_rows": 3,
+                "name": "Marquis de Léon Shrine — Marquis de Léon (Very Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941402
+                  },
+                  {
+                    "drop_content_group_id": 30941406
+                  },
+                  {
+                    "drop_content_group_id": 30941410
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941012,
+                "key": "stages:30941012",
+                "matching_raw_rows": 3,
+                "name": "Marquis de Léon Shrine — Marquis de Léon (Nightmare)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941413
+                  },
+                  {
+                    "drop_content_group_id": 30941417
+                  },
+                  {
+                    "drop_content_group_id": 30941421
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941021,
+                "key": "stages:30941021",
+                "matching_raw_rows": 2,
+                "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Very Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941202
+                  },
+                  {
+                    "drop_content_group_id": 30941204
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30941022,
+                "key": "stages:30941022",
+                "matching_raw_rows": 2,
+                "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Nightmare)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30941208
+                  },
+                  {
+                    "drop_content_group_id": 30941210
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
                 "id": 30943011,
                 "key": "stages:30943011",
                 "matching_raw_rows": 1,
@@ -53795,6 +58252,76 @@
                 "source_identities": [
                   {
                     "drop_content_group_id": 30943045
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30943031,
+                "key": "stages:30943031",
+                "matching_raw_rows": 1,
+                "name": "Fearsome Foe: Baalzack — Baalzack (Easy)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30943057
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30943032,
+                "key": "stages:30943032",
+                "matching_raw_rows": 1,
+                "name": "Fearsome Foe: Baalzack — Baalzack (Normal)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30943059
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30943033,
+                "key": "stages:30943033",
+                "matching_raw_rows": 1,
+                "name": "Fearsome Foe: Baalzack — Baalzack (Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30943061
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30943034,
+                "key": "stages:30943034",
+                "matching_raw_rows": 1,
+                "name": "Fearsome Foe: Baalzack — Baalzack (Very Hard)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30943063
+                  }
+                ]
+              },
+              {
+                "amount_max": null,
+                "amount_min": null,
+                "amount_total": null,
+                "id": 30943035,
+                "key": "stages:30943035",
+                "matching_raw_rows": 1,
+                "name": "Fearsome Foe: Baalzack — Baalzack (Nightmare)",
+                "source_identities": [
+                  {
+                    "drop_content_group_id": 30943065
                   }
                 ]
               }
@@ -55106,6 +59633,80 @@
             "amount_max": null,
             "amount_min": null,
             "amount_total": null,
+            "id": 30941011,
+            "key": "stages:30941011",
+            "matching_raw_rows": 3,
+            "name": "Marquis de Léon Shrine — Marquis de Léon (Very Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941402
+              },
+              {
+                "drop_content_group_id": 30941406
+              },
+              {
+                "drop_content_group_id": 30941410
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941012,
+            "key": "stages:30941012",
+            "matching_raw_rows": 3,
+            "name": "Marquis de Léon Shrine — Marquis de Léon (Nightmare)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941413
+              },
+              {
+                "drop_content_group_id": 30941417
+              },
+              {
+                "drop_content_group_id": 30941421
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941021,
+            "key": "stages:30941021",
+            "matching_raw_rows": 2,
+            "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Very Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941202
+              },
+              {
+                "drop_content_group_id": 30941204
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30941022,
+            "key": "stages:30941022",
+            "matching_raw_rows": 2,
+            "name": "Psaro the Manslayer Shrine — Psaro the Manslayer (Nightmare)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30941208
+              },
+              {
+                "drop_content_group_id": 30941210
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
             "id": 30943011,
             "key": "stages:30943011",
             "matching_raw_rows": 1,
@@ -55241,12 +59842,82 @@
                 "drop_content_group_id": 30943045
               }
             ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30943031,
+            "key": "stages:30943031",
+            "matching_raw_rows": 1,
+            "name": "Fearsome Foe: Baalzack — Baalzack (Easy)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30943057
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30943032,
+            "key": "stages:30943032",
+            "matching_raw_rows": 1,
+            "name": "Fearsome Foe: Baalzack — Baalzack (Normal)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30943059
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30943033,
+            "key": "stages:30943033",
+            "matching_raw_rows": 1,
+            "name": "Fearsome Foe: Baalzack — Baalzack (Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30943061
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30943034,
+            "key": "stages:30943034",
+            "matching_raw_rows": 1,
+            "name": "Fearsome Foe: Baalzack — Baalzack (Very Hard)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30943063
+              }
+            ]
+          },
+          {
+            "amount_max": null,
+            "amount_min": null,
+            "amount_total": null,
+            "id": 30943035,
+            "key": "stages:30943035",
+            "matching_raw_rows": 1,
+            "name": "Fearsome Foe: Baalzack — Baalzack (Nightmare)",
+            "source_identities": [
+              {
+                "drop_content_group_id": 30943065
+              }
+            ]
           }
         ]
       }
     },
     "policy": "every current item stage-drop route expanded to stable stage source",
-    "raw_definition_rows": 1845,
+    "raw_definition_rows": 2093,
     "raw_rows_and_public_routes_may_differ": true
   }
 }

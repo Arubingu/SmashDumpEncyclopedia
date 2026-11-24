@@ -1,6 +1,6 @@
 {
   "baseline_package_id": "SMASHDUMP_STAGE3_R5_18_PRELAB_REFERENCE_IDENTITY_AND_ASSET_CLOSURE_R1",
-  "baseline_version": "1.6.1.1",
+  "baseline_version": "1.7.0.1",
   "candidate_only": true,
   "chapter_1_binding": {
     "asset_key": "main_story_chapter_1_map",
@@ -10,7 +10,7 @@
     "stacking_contract": "none"
   },
   "correction_note": "S1 current-source regeneration",
-  "game_version": "1.6.1.4",
+  "game_version": "1.7.1.1",
   "generated_utc": null,
   "identity_state_buckets": {
     "technical": [],
@@ -24,10 +24,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 158,
+        "released": 155,
         "technical": 0,
         "technical_keys": [],
-        "total": 158,
+        "total": 155,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -37,10 +37,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 26,
+        "released": 28,
         "technical": 0,
         "technical_keys": [],
-        "total": 26,
+        "total": 28,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -76,10 +76,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 539,
+        "released": 581,
         "technical": 0,
         "technical_keys": [],
-        "total": 539,
+        "total": 581,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -93,10 +93,10 @@
         "hidden": 3,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 121,
+        "released": 125,
         "technical": 0,
         "technical_keys": [],
-        "total": 124,
+        "total": 128,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -106,10 +106,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 138,
+        "released": 144,
         "technical": 0,
         "technical_keys": [],
-        "total": 138,
+        "total": 144,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -132,10 +132,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 40,
+        "released": 48,
         "technical": 0,
         "technical_keys": [],
-        "total": 40,
+        "total": 48,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -149,10 +149,10 @@
           "reference:2:0",
           "reference:7000:0"
         ],
-        "released": 409,
+        "released": 423,
         "technical": 0,
         "technical_keys": [],
-        "total": 412,
+        "total": 426,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -175,10 +175,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 124,
+        "released": 129,
         "technical": 0,
         "technical_keys": [],
-        "total": 124,
+        "total": 129,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -201,10 +201,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 20,
+        "released": 21,
         "technical": 0,
         "technical_keys": [],
-        "total": 20,
+        "total": 21,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -214,10 +214,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 540,
+        "released": 581,
         "technical": 0,
         "technical_keys": [],
-        "total": 540,
+        "total": 581,
         "upcoming": 0,
         "upcoming_keys": []
       },
@@ -240,10 +240,10 @@
         "hidden": 0,
         "incomplete": 0,
         "incomplete_keys": [],
-        "released": 51,
+        "released": 53,
         "technical": 0,
         "technical_keys": [],
-        "total": 51,
+        "total": 53,
         "upcoming": 0,
         "upcoming_keys": []
       }
@@ -257,7 +257,7 @@
   },
   "patch_id": "SMASHDUMP_STAGE3_R5_18_PRELAB_REFERENCE_IDENTITY_ASSET_CLOSURE_CORRECTED_R2",
   "profile_pose_reference_closure": {
-    "compiled_count": 19,
+    "compiled_count": 20,
     "compiled_ids": [
       430400009,
       430400010,
@@ -277,13 +277,14 @@
       430400026,
       430400027,
       430400028,
+      430400029,
       430400030
     ],
-    "exact_individual_art_count": 19,
+    "exact_individual_art_count": 20,
     "generic_class_fallback_count": 0,
     "missing_referenced_ids": [],
     "orphan_compiled_ids": [],
-    "referenced_count": 19,
+    "referenced_count": 20,
     "referenced_ids": [
       430400009,
       430400010,
@@ -303,6 +304,7 @@
       430400026,
       430400027,
       430400028,
+      430400029,
       430400030
     ],
     "scope_note": "derived from current World entities; no captured identity list",

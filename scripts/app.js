@@ -1,6 +1,6 @@
 /* SMASHDUMP_CANDIDATE_ONLY_STARTUP_LAB_R11 - projected runtime + lazy authoritative detail hydration; generated from accepted R13 structure. */
 (()=>{'use strict';
- const url=new URL('startup/runtime.json',location.href),sourceKey="f15efc81b8cd13f7fa569ea46d5064b56e7c4aecd30f2b8a6c7d6df648b42ac1",version="1.6.1.4";url.searchParams.set('source',sourceKey);
+ const url=new URL('startup/runtime.json',location.href),sourceKey="9a0e421a0bb0421fc47f179fd6e9579cabab06d6bfb6e54f4c60c4bed8918239",version="1.7.1.1";url.searchParams.set('source',sourceKey);
  const state=globalThis.__SMASHDUMP_STARTUP_LAB_R3__={candidate:`${version}_startup_build9`,source:'generated BUILD9 current candidate',mode:'candidate-only',revision:'r13-build9'};
  const rawByKey=new Map(),assetByKey=new Map(),pending=new Map();
  const keyOfRow=(category,row)=>`${category}:${row?.id}`;
@@ -16,7 +16,7 @@
 
 /* SMASHDUMP_CANDIDATE_ONLY_STARTUP_SEMANTIC_SPLIT_R12 - accepted first-paint gate + idle serialized parsing. */
 (()=>{'use strict';
- const appRoot=new URL('.',location.href),prior=globalThis.fetch.bind(globalThis),sourceKey="f15efc81b8cd13f7fa569ea46d5064b56e7c4aecd30f2b8a6c7d6df648b42ac1",version="1.6.1.4",lab=globalThis.__SMASHDUMP_STARTUP_LAB_R3__||(globalThis.__SMASHDUMP_STARTUP_LAB_R3__={});
+ const appRoot=new URL('.',location.href),prior=globalThis.fetch.bind(globalThis),sourceKey="9a0e421a0bb0421fc47f179fd6e9579cabab06d6bfb6e54f4c60c4bed8918239",version="1.7.1.1",lab=globalThis.__SMASHDUMP_STARTUP_LAB_R3__||(globalThis.__SMASHDUMP_STARTUP_LAB_R3__={});
  const immutableUrl=relative=>{const value=new URL(relative,appRoot);value.searchParams.set('source',sourceKey);return value};
  const manifestPromise=(async()=>{const started=performance.now(),response=await prior(immutableUrl('startup/semantics/manifest.json'),{cache:'force-cache'});if(!response.ok)throw Error('Startup semantic split manifest HTTP '+response.status);const value=await response.json();if(value?.schema!=='smashdump.encyclopedia.startup-semantic-split.v1'||!value.models||typeof value.models!=='object')throw Error('Unexpected startup semantic split manifest');if(String(value.source_sha256||'').toLowerCase()!==sourceKey.toLowerCase())throw Error('Startup semantic split identity mismatch');lab.semantic_split={revision:'r12-build9',model_count:Number(value.model_count||Object.keys(value.models).length),manifest_ms:Number((performance.now()-started).toFixed(1)),prefetched:0,parsed:0,parse_ms:0,hit_names:{}};return value})();
  const firstPaintGate=new Promise((resolve,reject)=>{const started=performance.now();const tick=()=>{if(document.getElementById('categoryNav')?.childElementCount&&document.getElementById('entityList')?.childElementCount){requestAnimationFrame(()=>requestAnimationFrame(()=>{lab.semantic_split_first_paint_ms=Number((performance.now()-started).toFixed(1));resolve()}));return}if(performance.now()-started>10000){reject(Error('Semantic split first-paint gate timeout'));return}setTimeout(tick,4)};tick()});
@@ -64,7 +64,7 @@
 /* SMASHDUMP_ENCYCLOPEDIA_SOURCE_CONTRACT_REPAIR_R8_1_LOADER */
 (async()=>{'use strict';
  const appRoot=new URL('.',location.href),report=(message,error)=>console.error('SMASHDUMP_ENCYCLOPEDIA_SOURCE_CONTRACT_REPAIR_R8_1',message,error||'');
- const add=(name,done)=>{const script=document.createElement('script');script.src=new URL(name.includes('/')?name:'scripts/'+name,appRoot).href+'?release=00b59751098542bc';script.async=false;script.onload=done||null;script.onerror=e=>report(`Could not load ${name}`,e);document.head.appendChild(script);return script};
+ const add=(name,done)=>{const script=document.createElement('script');script.src=new URL(name.includes('/')?name:'scripts/'+name,appRoot).href+'?release=22f5c1546e3ecca9';script.async=false;script.onload=done||null;script.onerror=e=>report(`Could not load ${name}`,e);document.head.appendChild(script);return script};
  const stable=()=>{const label=document.getElementById('versionLabel'),nav=document.getElementById('categoryNav'),list=document.getElementById('entityList'),text=String(document.body?.textContent||'');return Boolean(label&&nav&&list&&String(label.textContent||'').trim()&&!/^Loading(?:…|\.\.\.)?$/i.test(String(label.textContent||'').trim())&&nav.childElementCount>0&&!/Could not load Encyclopedia data|Encyclopedia failed to load/.test(text))};
  const selector=()=>{let loaded=false;const start=()=>{if(loaded||!stable())return false;loaded=true;observer.disconnect();clearTimeout(timer);add('scripts/snapshot_ui_source_contract_r8_1.js');return true},observer=new MutationObserver(()=>queueMicrotask(start)),timer=setTimeout(()=>{observer.disconnect();if(!loaded)report('Renderer did not reach a stable shell; selector was not injected.')},180000);observer.observe(document.documentElement,{childList:true,subtree:true,characterData:true});start()};
  try{

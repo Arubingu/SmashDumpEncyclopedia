@@ -1,17 +1,17 @@
 {
   "capture": {
-    "baseline_version": "1.6.1.1",
-    "current_version": "1.6.1.4",
+    "baseline_version": "1.7.0.1",
+    "current_version": "1.7.1.1",
     "source": "S1 certified current producer chain"
   },
   "combat_model": {
-    "aliases": 467,
+    "aliases": 468,
     "authority_state": "CURRENT_GENERATED",
-    "coup_de_grace": 46,
-    "entities": 158,
+    "coup_de_grace": 48,
+    "entities": 155,
     "path": "data/combat_semantic_stage3_r4_latest.json",
     "schema": "smashdump.semantic_model.stage3.r4.5.combat_graph.v1",
-    "skills": 112,
+    "skills": 107,
     "source_patch_id": "SMASHDUMP_STAGE3_R4_5_FRIENDSHIP_AND_RUNTIME_INTEGRATION_REPAIR"
   },
   "generated_utc": null,

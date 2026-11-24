@@ -6,7 +6,7 @@
     "jobs": "source derived"
   },
   "baseline_package_id": "SMASHDUMP_STAGE3_R5_18_RUNTIME_CONVERGENCE_AND_INTERACTION_STABILITY_CORRECTED_R9",
-  "baseline_version": "1.6.1.1",
+  "baseline_version": "1.7.0.1",
   "candidate_only": true,
   "corrections": {
     "enemy_difficulty_options": [
@@ -40,23 +40,23 @@
       "weapons": 0
     },
     "identity_counts": {
-      "abilities": 158,
-      "accessories": 26,
+      "abilities": 155,
+      "accessories": 28,
       "boons": 46,
       "drony": 3,
-      "drops": 539,
-      "enemies": 124,
-      "equipment": 138,
+      "drops": 581,
+      "enemies": 128,
+      "equipment": 144,
       "events": 6,
-      "gacha": 40,
-      "items": 412,
+      "gacha": 48,
+      "items": 426,
       "jobs": 9,
-      "memories": 124,
+      "memories": 129,
       "memory_effects": 217,
-      "shops": 20,
-      "stages": 540,
+      "shops": 21,
+      "stages": 581,
       "status_effects": 11,
-      "weapons": 51
+      "weapons": 53
     },
     "item_policy": "field unresolved remains visible"
   },
@@ -69,7 +69,7 @@
   "evidence": {
     "source": "S1 current models"
   },
-  "game_version": "1.6.1.4",
+  "game_version": "1.7.1.1",
   "generated_utc": null,
   "patch_id": "SMASHDUMP_STAGE3_R5_18_RUNTIME_READINESS_AND_VISIBLE_INCOMPLETE_ITEMS_CORRECTED_R10",
   "protected_scope": {

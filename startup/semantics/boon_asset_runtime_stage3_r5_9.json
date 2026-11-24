@@ -738,16 +738,16 @@
       "provenance": {
         "snapshot_match": {
           "converted_kind": "texture_png",
-          "stable_row_id": "1ce77c0d944f4604cc1e8260d8572c9907072979",
+          "stable_row_id": "fc09f938497db7c53b17451d8cefe3e735745ce7",
           "table_name": "reconstructed_archive",
           "vertical_flip_applied": 0
         },
         "source_identity": "1030901005",
         "source_table": "m_event_special_effect"
       },
-      "sha256": "e9002289f1d3e829ed3165c9efcf7b485984dc197e8bb34b3384c1490f9af4e3",
+      "sha256": "52e31557d7691642a83a4429c885825226efaa5cef5dd5578fec5f71bf729d3f",
       "status": "RESOLVED",
-      "url": "../../../assets/current/e9002289f1d3e829ed3165c9efcf7b485984dc197e8bb34b3384c1490f9af4e3.webp"
+      "url": "../../../assets/current/52e31557d7691642a83a4429c885825226efaa5cef5dd5578fec5f71bf729d3f.webp"
     },
     "1030901006": {
       "classification": "RESOLVED_CURRENT_SOURCE",
@@ -760,16 +760,16 @@
       "provenance": {
         "snapshot_match": {
           "converted_kind": "texture_png",
-          "stable_row_id": "8590888e125f521928c41345cb07c4716726c1d9",
+          "stable_row_id": "6c174921167b205d72a239a4d189a478c8ea7987",
           "table_name": "reconstructed_archive",
           "vertical_flip_applied": 0
         },
         "source_identity": "1030901006",
         "source_table": "m_event_special_effect"
       },
-      "sha256": "0140373aa8463498b6b90b1fb70db9fe14c081e17b87d8a25a0a02ae0fb0e5f6",
+      "sha256": "7c59049455e53e6357999d3e91d910a82f79aece2e45a790b79bc206ccae8370",
       "status": "RESOLVED",
-      "url": "../../../assets/current/0140373aa8463498b6b90b1fb70db9fe14c081e17b87d8a25a0a02ae0fb0e5f6.webp"
+      "url": "../../../assets/current/7c59049455e53e6357999d3e91d910a82f79aece2e45a790b79bc206ccae8370.webp"
     },
     "1030901007": {
       "classification": "RESOLVED_CURRENT_SOURCE",
@@ -1015,8 +1015,8 @@
     }
   },
   "generated_from": {
-    "masterdata_sha256": "ae3917369af4e85e5c1a31259d73baff042fd5dc17c614f0423af700fdbf89bd",
-    "snapshot_sha256": "f906817c51f296f1795a2fba56689abdbd004956398dae583e24ddcabdbfaf2e"
+    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
+    "snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe"
   },
   "generated_utc": null,
   "orientation_summary": {

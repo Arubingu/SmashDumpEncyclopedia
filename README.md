@@ -6,11 +6,11 @@ This repository contains the latest privacy-sanitized static export of the accep
 
 ## Current release
 
-- Content: `1.6.1.4`
-- Encyclopedia: `0.1.28`
-- Release date: `2026-10-28`
-- Added entities: `75`
-- Modified entities: `3`
+- Content: `1.7.1.1`
+- Encyclopedia: `0.1.31`
+- Release date: `2026-11-22`
+- Added entities: `105`
+- Modified entities: `5`
 
 ## Encyclopedia changes
 

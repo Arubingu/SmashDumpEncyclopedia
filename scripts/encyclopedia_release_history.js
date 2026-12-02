@@ -1,7 +1,14 @@
 /* SmashDump Encyclopedia release history: release dates, run history and badges. */
+/* Loaded by index.html before scripts/app.js (scripts/app.js changes <base>), so it carries no relative
+   dependency: it waits for the Encyclopedia renderer, then wraps the list, card and detail
+   renderers with the BUILD 9 release dates (data/encyclopedia_release_dates.js). */
 (()=>{'use strict';
+ const HISTORY_MARKER='SMASHDUMP_ENCYCLOPEDIA_RELEASE_HISTORY';
+ if(globalThis.__SMASHDUMP_ENCYCLOPEDIA_RELEASE_HISTORY__)return;
+ const install=()=>{
  const MARKER='SMASHDUMP_BUILD9_RELEASE_EVIDENCE_R1',data=globalThis.__SMASHDUMP_FEEDBACK_PREVIEW_R1__;
- if(!data||globalThis.__SMASHDUMP_BUILD9_RELEASE_EVIDENCE_R1__)return;
+ if(!data)throw new Error('Release dates are missing (data/encyclopedia_release_dates.js did not load)');
+ if(globalThis.__SMASHDUMP_BUILD9_RELEASE_EVIDENCE_R1__)return globalThis.__SMASHDUMP_BUILD9_RELEASE_EVIDENCE_R1__;
  const categories=new Set(['weapons','equipment','accessories','gacha','jobs','memories','stages','events','shops']),releaseOnly=new Set(['weapons','equipment','accessories','jobs','memories']),serviceStart=Number(data.known_service_start_at||0);
  const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
  const dateValue=value=>{const parsed=Date.parse(String(value||''));return Number.isFinite(parsed)?parsed:0};
@@ -23,4 +30,9 @@
  const priorRenderDetail=renderDetail;renderDetail=function(entity,...args){const result=priorRenderDetail.call(this,entity,...args),release=releaseFor(entity);if(release)document.querySelector('#detailPanel .detail-body .section .section-content')?.insertAdjacentHTML('afterbegin',`<div class="notice neutral feedback-release-detail">${detailHtml(entity,release)}</div>`);return result};
  new MutationObserver(()=>queueMicrotask(decorate)).observe(document.getElementById('entityList'),{childList:true,subtree:true});
  queueMicrotask(decorate);globalThis.__SMASHDUMP_BUILD9_RELEASE_EVIDENCE_R1__={marker:MARKER,releaseFor,rawReleaseFor,releaseLabel,groupLabel,directGroupLabel};
+ return globalThis.__SMASHDUMP_BUILD9_RELEASE_EVIDENCE_R1__;
+ };
+ const ready=(async()=>{const limit=Date.now()+180000;while(!globalThis.__SMASHDUMP_STAGE3_R3_1__){if(Date.now()>limit)throw new Error('Encyclopedia renderer did not become ready for the release history');await new Promise(resolve=>setTimeout(resolve,25))}return install()})();
+ ready.catch(error=>console.error(HISTORY_MARKER,error));
+ globalThis.__SMASHDUMP_ENCYCLOPEDIA_RELEASE_HISTORY__={marker:HISTORY_MARKER,ready};
 })();

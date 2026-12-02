@@ -1,6 +1,6 @@
 {
   "baseline_package_id": "SMASHDUMP_STAGE3_R5_18_PRELAB_REFERENCE_IDENTITY_ASSET_CLOSURE_CORRECTED_R3",
-  "baseline_version": "1.7.0.1",
+  "baseline_version": "1.7.1.1",
   "candidate_only": true,
   "category_visibility": {
     "abilities": {
@@ -9,10 +9,10 @@
       "hidden": 0,
       "incomplete": 0,
       "incomplete_keys": [],
-      "released": 155,
+      "released": 157,
       "technical": 0,
       "technical_keys": [],
-      "total": 155,
+      "total": 157,
       "upcoming": 0,
       "upcoming_keys": []
     },
@@ -61,10 +61,10 @@
       "hidden": 0,
       "incomplete": 0,
       "incomplete_keys": [],
-      "released": 581,
+      "released": 625,
       "technical": 0,
       "technical_keys": [],
-      "total": 581,
+      "total": 625,
       "upcoming": 0,
       "upcoming_keys": []
     },
@@ -75,13 +75,15 @@
         "kind:208",
         "kind:238"
       ],
-      "hidden": 3,
-      "incomplete": 0,
-      "incomplete_keys": [],
-      "released": 125,
+      "hidden": 4,
+      "incomplete": 1,
+      "incomplete_keys": [
+        "kind:267"
+      ],
+      "released": 132,
       "technical": 0,
       "technical_keys": [],
-      "total": 128,
+      "total": 136,
       "upcoming": 0,
       "upcoming_keys": []
     },
@@ -91,10 +93,10 @@
       "hidden": 0,
       "incomplete": 0,
       "incomplete_keys": [],
-      "released": 144,
+      "released": 147,
       "technical": 0,
       "technical_keys": [],
-      "total": 144,
+      "total": 147,
       "upcoming": 0,
       "upcoming_keys": []
     },
@@ -117,27 +119,26 @@
       "hidden": 0,
       "incomplete": 0,
       "incomplete_keys": [],
-      "released": 48,
+      "released": 50,
       "technical": 0,
       "technical_keys": [],
-      "total": 48,
+      "total": 50,
       "upcoming": 0,
       "upcoming_keys": []
     },
     "items": {
       "dormant": 0,
       "dormant_keys": [],
-      "hidden": 3,
-      "incomplete": 3,
+      "hidden": 2,
+      "incomplete": 2,
       "incomplete_keys": [
         "reference:1:0",
-        "reference:2:0",
-        "reference:7000:0"
+        "reference:2:0"
       ],
-      "released": 423,
+      "released": 439,
       "technical": 0,
       "technical_keys": [],
-      "total": 426,
+      "total": 441,
       "upcoming": 0,
       "upcoming_keys": []
     },
@@ -160,10 +161,10 @@
       "hidden": 0,
       "incomplete": 0,
       "incomplete_keys": [],
-      "released": 129,
+      "released": 139,
       "technical": 0,
       "technical_keys": [],
-      "total": 129,
+      "total": 139,
       "upcoming": 0,
       "upcoming_keys": []
     },
@@ -186,10 +187,10 @@
       "hidden": 0,
       "incomplete": 0,
       "incomplete_keys": [],
-      "released": 21,
+      "released": 22,
       "technical": 0,
       "technical_keys": [],
-      "total": 21,
+      "total": 22,
       "upcoming": 0,
       "upcoming_keys": []
     },
@@ -199,10 +200,10 @@
       "hidden": 0,
       "incomplete": 0,
       "incomplete_keys": [],
-      "released": 581,
+      "released": 625,
       "technical": 0,
       "technical_keys": [],
-      "total": 581,
+      "total": 625,
       "upcoming": 0,
       "upcoming_keys": []
     },
@@ -225,10 +226,10 @@
       "hidden": 0,
       "incomplete": 0,
       "incomplete_keys": [],
-      "released": 53,
+      "released": 54,
       "technical": 0,
       "technical_keys": [],
-      "total": 53,
+      "total": 54,
       "upcoming": 0,
       "upcoming_keys": []
     }
@@ -274,11 +275,11 @@
     "boons": 0,
     "drony": 0,
     "drops": 0,
-    "enemies": 3,
+    "enemies": 4,
     "equipment": 0,
     "events": 0,
     "gacha": 0,
-    "items": 3,
+    "items": 2,
     "jobs": 0,
     "memories": 0,
     "memory_effects": 0,
@@ -287,7 +288,7 @@
     "status_effects": 0,
     "weapons": 0
   },
-  "game_version": "1.7.1.1",
+  "game_version": "1.8.0.1",
   "generated_utc": null,
   "patch_id": "SMASHDUMP_STAGE3_R5_18_CROSS_CATEGORY_UNRESOLVED_REFERENCE_CLOSURE_R4",
   "profile_collectibles": {
@@ -468,6 +469,7 @@
       "profile:13010:430600191",
       "profile:13010:430600192",
       "profile:13010:430600193",
+      "profile:13010:430600243",
       "profile:13020:430100002",
       "profile:13020:430100003",
       "profile:13020:430100004",
@@ -491,6 +493,8 @@
       "profile:13020:430100027",
       "profile:13020:430100028",
       "profile:13020:430100029",
+      "profile:13020:430100030",
+      "profile:13020:430100031",
       "profile:13020:430100032",
       "profile:13020:430100033",
       "profile:13020:430100034",
@@ -504,6 +508,7 @@
       "profile:13020:430100042",
       "profile:13020:430100043",
       "profile:13020:430100044",
+      "profile:13020:430100045",
       "profile:13020:430100046",
       "profile:13020:430100047",
       "profile:13020:430100048",
@@ -543,11 +548,11 @@
       "profile:13050:430200022",
       "profile:13050:430200023"
     ],
-    "context_named_visible_total": 249,
+    "context_named_visible_total": 253,
     "generic_by_family": {},
     "generic_hidden_ids": [],
     "generic_hidden_total": 0,
-    "source_backed_total": 249
+    "source_backed_total": 253
   },
   "publication_allowed": false,
   "release_transition_contract": {
@@ -564,6 +569,7 @@
       "reference:20:120050307",
       "reference:20:120050308",
       "reference:20:120050309",
+      "reference:20:120050310",
       "reference:20:120100001",
       "reference:20:120100002",
       "reference:20:120100003"

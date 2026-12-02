@@ -1,16 +1,16 @@
 {
   "authority": {
     "compiler_is_source_of_model": true,
-    "complete_snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe",
-    "dictionary_sha256": "fdd70b341f1b31a8e055d4bd863ddf4be7392a47a66433aee0eac90f453dab0a",
+    "complete_snapshot_sha256": "1057916c82ff950f192bf5b67a9e42eb7b30848fb2232b0d46bad3670738eb44",
+    "dictionary_sha256": "f083bca3bffee22370c4d1d38849658ead7a93e4cddff62cae9d2009129931c7",
     "generated": true,
-    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
+    "masterdata_sha256": "cf516ea08221ec7c18120963eb774c5bbe888760d42da2e626d811441a8291e5",
     "numeric_values_manual": false,
-    "runtime_enums_sha256": "25176fa9217003b019b5dab8f0f58bd7d3c833f9540425bcc2d678222eafbfd8",
+    "runtime_enums_sha256": "0656a71f76df3e96642728649ed6bbe7e6a68cf05d44a3f1a1d97ad3b79f7ebf",
     "semantic_rules_manual": true,
-    "vocation_catalogue_sha256": "fae7f0ee443b2238f1e89c1472fbe8fc983e38624feef27a7974218194fe4cd2"
+    "vocation_catalogue_sha256": "3102e41ea506472d2079f018fd9f9e941dfe21bca12c8a062accb5fe5e8237c0"
   },
-  "baseline_version": "1.7.0.1",
+  "baseline_version": "1.7.1.1",
   "bindings": {
     "panel_memory_node": {
       "10110131": "memory_node.10110131",
@@ -257,292 +257,292 @@
   },
   "candidate_only": true,
   "coverage": {
-    "candidate_evaluations": 10320,
+    "candidate_evaluations": 11120,
     "canonical_memory_nodes": 80,
     "condition_rows": 188,
-    "eligible_evaluation_digest_sha256": "c47481ad3732678d03f050e0571eadef89115dea2ee43ae51c5f9052a2f78edc",
+    "eligible_evaluation_digest_sha256": "dbb2b9612d6654178d7a18a2356c6c154cafb6dd457fe14e87cb5fe84b08c168",
     "matcher_rank": 50,
-    "memory_entities": 129,
+    "memory_entities": 139,
     "memory_panel_variants": 240,
-    "memory_rank_rows": 645,
+    "memory_rank_rows": 695,
     "rank_coverage": {
       "memory_node.10110131": {
+        "50": {
+          "eligible": 31,
+          "full_matches": 31,
+          "maximum_matches": 1
+        }
+      },
+      "memory_node.10110141": {
         "50": {
           "eligible": 29,
           "full_matches": 29,
           "maximum_matches": 1
         }
       },
-      "memory_node.10110141": {
-        "50": {
-          "eligible": 27,
-          "full_matches": 27,
-          "maximum_matches": 1
-        }
-      },
       "memory_node.10110151": {
         "50": {
-          "eligible": 24,
-          "full_matches": 24,
+          "eligible": 26,
+          "full_matches": 26,
           "maximum_matches": 1
         }
       },
       "memory_node.10110181": {
         "50": {
-          "eligible": 28,
-          "full_matches": 6,
+          "eligible": 30,
+          "full_matches": 7,
           "maximum_matches": 2
         }
       },
       "memory_node.10110191": {
         "50": {
-          "eligible": 29,
-          "full_matches": 5,
+          "eligible": 31,
+          "full_matches": 6,
           "maximum_matches": 2
         }
       },
       "memory_node.10110251": {
         "50": {
-          "eligible": 21,
-          "full_matches": 21,
+          "eligible": 23,
+          "full_matches": 23,
           "maximum_matches": 1
         }
       },
       "memory_node.10110261": {
         "50": {
-          "eligible": 13,
+          "eligible": 15,
           "full_matches": 3,
           "maximum_matches": 2
         }
       },
       "memory_node.10110271": {
         "50": {
-          "eligible": 7,
+          "eligible": 8,
           "full_matches": 1,
           "maximum_matches": 2
         }
       },
       "memory_node.10210131": {
         "50": {
-          "eligible": 23,
-          "full_matches": 23,
+          "eligible": 25,
+          "full_matches": 25,
           "maximum_matches": 1
         }
       },
       "memory_node.10210141": {
-        "50": {
-          "eligible": 23,
-          "full_matches": 23,
-          "maximum_matches": 1
-        }
-      },
-      "memory_node.10210151": {
-        "50": {
-          "eligible": 20,
-          "full_matches": 20,
-          "maximum_matches": 1
-        }
-      },
-      "memory_node.10210181": {
-        "50": {
-          "eligible": 23,
-          "full_matches": 7,
-          "maximum_matches": 2
-        }
-      },
-      "memory_node.10210191": {
-        "50": {
-          "eligible": 23,
-          "full_matches": 4,
-          "maximum_matches": 2
-        }
-      },
-      "memory_node.10210251": {
-        "50": {
-          "eligible": 18,
-          "full_matches": 18,
-          "maximum_matches": 1
-        }
-      },
-      "memory_node.10210261": {
-        "50": {
-          "eligible": 16,
-          "full_matches": 3,
-          "maximum_matches": 2
-        }
-      },
-      "memory_node.10210271": {
-        "50": {
-          "eligible": 8,
-          "full_matches": 1,
-          "maximum_matches": 2
-        }
-      },
-      "memory_node.10310131": {
-        "50": {
-          "eligible": 30,
-          "full_matches": 30,
-          "maximum_matches": 1
-        }
-      },
-      "memory_node.10310141": {
-        "50": {
-          "eligible": 30,
-          "full_matches": 30,
-          "maximum_matches": 1
-        }
-      },
-      "memory_node.10310151": {
         "50": {
           "eligible": 25,
           "full_matches": 25,
           "maximum_matches": 1
         }
       },
-      "memory_node.10310181": {
+      "memory_node.10210151": {
         "50": {
-          "eligible": 30,
-          "full_matches": 8,
-          "maximum_matches": 2
-        }
-      },
-      "memory_node.10310191": {
-        "50": {
-          "eligible": 27,
-          "full_matches": 4,
-          "maximum_matches": 2
-        }
-      },
-      "memory_node.10310251": {
-        "50": {
-          "eligible": 24,
-          "full_matches": 24,
+          "eligible": 22,
+          "full_matches": 22,
           "maximum_matches": 1
         }
       },
-      "memory_node.10310261": {
+      "memory_node.10210181": {
         "50": {
-          "eligible": 17,
-          "full_matches": 1,
+          "eligible": 25,
+          "full_matches": 7,
           "maximum_matches": 2
         }
       },
-      "memory_node.10310271": {
+      "memory_node.10210191": {
         "50": {
-          "eligible": 11,
-          "full_matches": 2,
+          "eligible": 25,
+          "full_matches": 5,
           "maximum_matches": 2
         }
       },
-      "memory_node.10410131": {
-        "50": {
-          "eligible": 26,
-          "full_matches": 26,
-          "maximum_matches": 1
-        }
-      },
-      "memory_node.10410141": {
-        "50": {
-          "eligible": 26,
-          "full_matches": 26,
-          "maximum_matches": 1
-        }
-      },
-      "memory_node.10410151": {
-        "50": {
-          "eligible": 21,
-          "full_matches": 21,
-          "maximum_matches": 1
-        }
-      },
-      "memory_node.10410181": {
-        "50": {
-          "eligible": 26,
-          "full_matches": 6,
-          "maximum_matches": 2
-        }
-      },
-      "memory_node.10410191": {
-        "50": {
-          "eligible": 26,
-          "full_matches": 2,
-          "maximum_matches": 2
-        }
-      },
-      "memory_node.10410251": {
+      "memory_node.10210251": {
         "50": {
           "eligible": 20,
           "full_matches": 20,
           "maximum_matches": 1
         }
       },
+      "memory_node.10210261": {
+        "50": {
+          "eligible": 18,
+          "full_matches": 3,
+          "maximum_matches": 2
+        }
+      },
+      "memory_node.10210271": {
+        "50": {
+          "eligible": 10,
+          "full_matches": 1,
+          "maximum_matches": 2
+        }
+      },
+      "memory_node.10310131": {
+        "50": {
+          "eligible": 31,
+          "full_matches": 31,
+          "maximum_matches": 1
+        }
+      },
+      "memory_node.10310141": {
+        "50": {
+          "eligible": 31,
+          "full_matches": 31,
+          "maximum_matches": 1
+        }
+      },
+      "memory_node.10310151": {
+        "50": {
+          "eligible": 26,
+          "full_matches": 26,
+          "maximum_matches": 1
+        }
+      },
+      "memory_node.10310181": {
+        "50": {
+          "eligible": 31,
+          "full_matches": 8,
+          "maximum_matches": 2
+        }
+      },
+      "memory_node.10310191": {
+        "50": {
+          "eligible": 28,
+          "full_matches": 4,
+          "maximum_matches": 2
+        }
+      },
+      "memory_node.10310251": {
+        "50": {
+          "eligible": 25,
+          "full_matches": 25,
+          "maximum_matches": 1
+        }
+      },
+      "memory_node.10310261": {
+        "50": {
+          "eligible": 18,
+          "full_matches": 1,
+          "maximum_matches": 2
+        }
+      },
+      "memory_node.10310271": {
+        "50": {
+          "eligible": 12,
+          "full_matches": 2,
+          "maximum_matches": 2
+        }
+      },
+      "memory_node.10410131": {
+        "50": {
+          "eligible": 29,
+          "full_matches": 29,
+          "maximum_matches": 1
+        }
+      },
+      "memory_node.10410141": {
+        "50": {
+          "eligible": 29,
+          "full_matches": 29,
+          "maximum_matches": 1
+        }
+      },
+      "memory_node.10410151": {
+        "50": {
+          "eligible": 24,
+          "full_matches": 24,
+          "maximum_matches": 1
+        }
+      },
+      "memory_node.10410181": {
+        "50": {
+          "eligible": 29,
+          "full_matches": 6,
+          "maximum_matches": 2
+        }
+      },
+      "memory_node.10410191": {
+        "50": {
+          "eligible": 29,
+          "full_matches": 2,
+          "maximum_matches": 2
+        }
+      },
+      "memory_node.10410251": {
+        "50": {
+          "eligible": 23,
+          "full_matches": 23,
+          "maximum_matches": 1
+        }
+      },
       "memory_node.10410261": {
         "50": {
-          "eligible": 9,
+          "eligible": 11,
           "full_matches": 1,
           "maximum_matches": 2
         }
       },
       "memory_node.10410271": {
         "50": {
-          "eligible": 14,
+          "eligible": 17,
           "full_matches": 2,
           "maximum_matches": 2
         }
       },
       "memory_node.10510131": {
         "50": {
-          "eligible": 21,
-          "full_matches": 21,
+          "eligible": 23,
+          "full_matches": 23,
           "maximum_matches": 1
         }
       },
       "memory_node.10510141": {
         "50": {
-          "eligible": 21,
-          "full_matches": 21,
+          "eligible": 23,
+          "full_matches": 23,
           "maximum_matches": 1
         }
       },
       "memory_node.10510151": {
         "50": {
-          "eligible": 18,
-          "full_matches": 18,
+          "eligible": 20,
+          "full_matches": 20,
           "maximum_matches": 1
         }
       },
       "memory_node.10510181": {
         "50": {
-          "eligible": 21,
+          "eligible": 23,
           "full_matches": 5,
           "maximum_matches": 2
         }
       },
       "memory_node.10510191": {
         "50": {
-          "eligible": 21,
-          "full_matches": 2,
+          "eligible": 23,
+          "full_matches": 3,
           "maximum_matches": 2
         }
       },
       "memory_node.10510251": {
         "50": {
-          "eligible": 16,
-          "full_matches": 16,
+          "eligible": 18,
+          "full_matches": 18,
           "maximum_matches": 1
         }
       },
       "memory_node.10510261": {
         "50": {
-          "eligible": 15,
+          "eligible": 17,
           "full_matches": 2,
           "maximum_matches": 2
         }
       },
       "memory_node.10510271": {
         "50": {
-          "eligible": 10,
-          "full_matches": 1,
+          "eligible": 12,
+          "full_matches": 2,
           "maximum_matches": 2
         }
       },
@@ -562,63 +562,63 @@
       },
       "memory_node.20110350": {
         "50": {
-          "eligible": 30,
+          "eligible": 31,
           "full_matches": 2,
           "maximum_matches": 3
         }
       },
       "memory_node.20110360": {
         "50": {
-          "eligible": 23,
+          "eligible": 25,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20110370": {
         "50": {
-          "eligible": 30,
+          "eligible": 31,
           "full_matches": 2,
           "maximum_matches": 3
         }
       },
       "memory_node.20110380": {
         "50": {
-          "eligible": 15,
+          "eligible": 17,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20110390": {
         "50": {
-          "eligible": 30,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 4
         }
       },
       "memory_node.20110400": {
         "50": {
-          "eligible": 23,
+          "eligible": 25,
           "full_matches": 1,
           "maximum_matches": 4
         }
       },
       "memory_node.20110410": {
         "50": {
-          "eligible": 30,
-          "full_matches": 10,
+          "eligible": 31,
+          "full_matches": 11,
           "maximum_matches": 4
         }
       },
       "memory_node.20110420": {
         "50": {
-          "eligible": 23,
-          "full_matches": 6,
+          "eligible": 25,
+          "full_matches": 7,
           "maximum_matches": 4
         }
       },
       "memory_node.20210330": {
         "50": {
-          "eligible": 8,
+          "eligible": 9,
           "full_matches": 2,
           "maximum_matches": 2
         }
@@ -632,57 +632,57 @@
       },
       "memory_node.20210350": {
         "50": {
-          "eligible": 30,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20210360": {
         "50": {
-          "eligible": 29,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20210370": {
         "50": {
-          "eligible": 29,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20210380": {
         "50": {
-          "eligible": 26,
+          "eligible": 27,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20210390": {
         "50": {
-          "eligible": 29,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 4
         }
       },
       "memory_node.20210400": {
         "50": {
-          "eligible": 30,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 4
         }
       },
       "memory_node.20210410": {
         "50": {
-          "eligible": 27,
-          "full_matches": 7,
+          "eligible": 29,
+          "full_matches": 8,
           "maximum_matches": 4
         }
       },
       "memory_node.20210420": {
         "50": {
-          "eligible": 30,
-          "full_matches": 10,
+          "eligible": 31,
+          "full_matches": 11,
           "maximum_matches": 4
         }
       },
@@ -702,63 +702,63 @@
       },
       "memory_node.20310350": {
         "50": {
-          "eligible": 26,
+          "eligible": 29,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20310360": {
         "50": {
-          "eligible": 21,
+          "eligible": 23,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20310370": {
         "50": {
-          "eligible": 26,
+          "eligible": 29,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20310380": {
         "50": {
-          "eligible": 21,
+          "eligible": 23,
           "full_matches": 2,
           "maximum_matches": 3
         }
       },
       "memory_node.20310390": {
         "50": {
-          "eligible": 26,
+          "eligible": 29,
           "full_matches": 1,
           "maximum_matches": 4
         }
       },
       "memory_node.20310400": {
         "50": {
-          "eligible": 21,
+          "eligible": 23,
           "full_matches": 1,
           "maximum_matches": 4
         }
       },
       "memory_node.20310410": {
         "50": {
-          "eligible": 26,
-          "full_matches": 7,
+          "eligible": 29,
+          "full_matches": 9,
           "maximum_matches": 4
         }
       },
       "memory_node.20310420": {
         "50": {
-          "eligible": 21,
-          "full_matches": 6,
+          "eligible": 23,
+          "full_matches": 7,
           "maximum_matches": 4
         }
       },
       "memory_node.20410330": {
         "50": {
-          "eligible": 8,
+          "eligible": 9,
           "full_matches": 2,
           "maximum_matches": 2
         }
@@ -772,57 +772,57 @@
       },
       "memory_node.20410350": {
         "50": {
-          "eligible": 29,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20410360": {
         "50": {
-          "eligible": 26,
+          "eligible": 29,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20410370": {
         "50": {
-          "eligible": 29,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20410380": {
         "50": {
-          "eligible": 26,
+          "eligible": 29,
           "full_matches": 1,
           "maximum_matches": 3
         }
       },
       "memory_node.20410390": {
         "50": {
-          "eligible": 29,
+          "eligible": 31,
           "full_matches": 1,
           "maximum_matches": 4
         }
       },
       "memory_node.20410400": {
         "50": {
-          "eligible": 24,
+          "eligible": 27,
           "full_matches": 1,
           "maximum_matches": 4
         }
       },
       "memory_node.20410410": {
         "50": {
-          "eligible": 27,
-          "full_matches": 7,
+          "eligible": 29,
+          "full_matches": 8,
           "maximum_matches": 4
         }
       },
       "memory_node.20410420": {
         "50": {
-          "eligible": 26,
-          "full_matches": 7,
+          "eligible": 29,
+          "full_matches": 9,
           "maximum_matches": 4
         }
       }
@@ -831,7 +831,7 @@
     "unresolved_nodes": [],
     "vocations": 9
   },
-  "game_version": "1.7.1.1",
+  "game_version": "1.8.0.1",
   "memories": {
     "100001": {
       "album_number": 4,
@@ -20533,6 +20533,203 @@
       "unit_family": 4,
       "unit_family_name": "Demon"
     },
+    "640006": {
+      "album_number": 64,
+      "color_name": "Purple",
+      "color_type": 2,
+      "cost": 90,
+      "entity_ref": {
+        "category": "memories",
+        "id": 640006
+      },
+      "full_name": "Knight of the White Rose Memory",
+      "id": 640006,
+      "image": {
+        "fallback_url": "../../../assets/current/e3741b497f373188c74d928e356ff6a02ac8d72fe525232ec3374a4eb4736db6.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0022_04",
+        "orientation": "AS_STORED",
+        "sha256": "e3741b497f373188c74d928e356ff6a02ac8d72fe525232ec3374a4eb4736db6",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0022_04",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "e3741b497f373188c74d928e356ff6a02ac8d72fe525232ec3374a4eb4736db6",
+          "stable_row_id": "7726cd249ceab237d5289b19dc97610b46aba95c",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/e3741b497f373188c74d928e356ff6a02ac8d72fe525232ec3374a4eb4736db6.webp"
+      },
+      "name": "Knight of the White Rose",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 44,
+            "critical": 39,
+            "defense": 42,
+            "hp": 78,
+            "id": 1064000610,
+            "magic_attack": 62,
+            "magical_defense": 46,
+            "magical_mending": 60,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 640006,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 44,
+            "defense": 42,
+            "deftness": 39,
+            "hp": 78,
+            "magic_might": 62,
+            "magical_defense": 46,
+            "magical_mending": 60
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 48,
+            "critical": 43,
+            "defense": 46,
+            "hp": 86,
+            "id": 1064000620,
+            "magic_attack": 68,
+            "magical_defense": 51,
+            "magical_mending": 66,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 640006,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 48,
+            "defense": 46,
+            "deftness": 43,
+            "hp": 86,
+            "magic_might": 68,
+            "magical_defense": 51,
+            "magical_mending": 66
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 54,
+            "critical": 48,
+            "defense": 52,
+            "hp": 95,
+            "id": 1064000630,
+            "magic_attack": 76,
+            "magical_defense": 57,
+            "magical_mending": 74,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 640006,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 54,
+            "defense": 52,
+            "deftness": 48,
+            "hp": 95,
+            "magic_might": 76,
+            "magical_defense": 57,
+            "magical_mending": 74
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 61,
+            "critical": 55,
+            "defense": 58,
+            "hp": 108,
+            "id": 1064000640,
+            "magic_attack": 86,
+            "magical_defense": 64,
+            "magical_mending": 83,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 640006,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 61,
+            "defense": 58,
+            "deftness": 55,
+            "hp": 108,
+            "magic_might": 86,
+            "magical_defense": 64,
+            "magical_mending": 83
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 70,
+            "critical": 63,
+            "defense": 67,
+            "hp": 124,
+            "id": 1064000650,
+            "magic_attack": 99,
+            "magical_defense": 74,
+            "magical_mending": 96,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 640006,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 70,
+            "defense": 67,
+            "deftness": 63,
+            "hp": 124,
+            "magic_might": 99,
+            "magical_defense": 74,
+            "magical_mending": 96
+          }
+        }
+      },
+      "rarity": 30,
+      "source": {
+        "row": {
+          "album_number": 64,
+          "color_type": 2,
+          "cost": 90,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 640006,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_02",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0022_04",
+          "orb_album_type": 1,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_640006_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_640006_name",
+          "orb_rarity": 30,
+          "pearl_point_amount": 15,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_640006_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_640006_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0022_04",
+          "unit_family": 4,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 4,
+      "unit_family_name": "Demon"
+    },
     "650001": {
       "album_number": 56,
       "color_name": "Yellow",
@@ -20722,6 +20919,400 @@
           "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_650001_fullname_plural",
           "plural_orb_name": "MemoryOrbData/MemoryOrbData_650001_name_plural",
           "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0020_05",
+          "unit_family": 5,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 5,
+      "unit_family_name": "Material"
+    },
+    "650002": {
+      "album_number": 74,
+      "color_name": "Green",
+      "color_type": 4,
+      "cost": 99,
+      "entity_ref": {
+        "category": "memories",
+        "id": 650002
+      },
+      "full_name": "Hellbound Heretic Memory",
+      "id": 650002,
+      "image": {
+        "fallback_url": "../../../assets/current/c8ebfb36c08e1ddd6f55e4ce60875f7b6d7667360e761d7a96868f325d178f3b.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0140_02",
+        "orientation": "AS_STORED",
+        "sha256": "c8ebfb36c08e1ddd6f55e4ce60875f7b6d7667360e761d7a96868f325d178f3b",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0140_02",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "c8ebfb36c08e1ddd6f55e4ce60875f7b6d7667360e761d7a96868f325d178f3b",
+          "stable_row_id": "e416d5771a7946a35b7eb8cab8b729bdb9fbf4f8",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/c8ebfb36c08e1ddd6f55e4ce60875f7b6d7667360e761d7a96868f325d178f3b.webp"
+      },
+      "name": "Hellbound Heretic",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 36,
+            "critical": 39,
+            "defense": 47,
+            "hp": 98,
+            "id": 1065000210,
+            "magic_attack": 83,
+            "magical_defense": 57,
+            "magical_mending": 77,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 650002,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 36,
+            "defense": 47,
+            "deftness": 39,
+            "hp": 98,
+            "magic_might": 83,
+            "magical_defense": 57,
+            "magical_mending": 77
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 40,
+            "critical": 43,
+            "defense": 52,
+            "hp": 108,
+            "id": 1065000220,
+            "magic_attack": 91,
+            "magical_defense": 63,
+            "magical_mending": 85,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 650002,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 40,
+            "defense": 52,
+            "deftness": 43,
+            "hp": 108,
+            "magic_might": 91,
+            "magical_defense": 63,
+            "magical_mending": 85
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 45,
+            "critical": 48,
+            "defense": 58,
+            "hp": 120,
+            "id": 1065000230,
+            "magic_attack": 102,
+            "magical_defense": 70,
+            "magical_mending": 95,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 650002,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 45,
+            "defense": 58,
+            "deftness": 48,
+            "hp": 120,
+            "magic_might": 102,
+            "magical_defense": 70,
+            "magical_mending": 95
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 50,
+            "critical": 55,
+            "defense": 65,
+            "hp": 136,
+            "id": 1065000240,
+            "magic_attack": 115,
+            "magical_defense": 79,
+            "magical_mending": 107,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 650002,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 50,
+            "defense": 65,
+            "deftness": 55,
+            "hp": 136,
+            "magic_might": 115,
+            "magical_defense": 79,
+            "magical_mending": 107
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 58,
+            "critical": 63,
+            "defense": 75,
+            "hp": 156,
+            "id": 1065000250,
+            "magic_attack": 132,
+            "magical_defense": 91,
+            "magical_mending": 123,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 650002,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 58,
+            "defense": 75,
+            "deftness": 63,
+            "hp": 156,
+            "magic_might": 132,
+            "magical_defense": 91,
+            "magical_mending": 123
+          }
+        }
+      },
+      "rarity": 10,
+      "source": {
+        "row": {
+          "album_number": 74,
+          "color_type": 4,
+          "cost": 99,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 650002,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_05",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0140_02",
+          "orb_album_type": 2,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_650002_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_650002_name",
+          "orb_rarity": 10,
+          "pearl_point_amount": 10,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_650002_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_650002_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0140_02",
+          "unit_family": 5,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 5,
+      "unit_family_name": "Material"
+    },
+    "650003": {
+      "album_number": 58,
+      "color_name": "Yellow",
+      "color_type": 1,
+      "cost": 66,
+      "entity_ref": {
+        "category": "memories",
+        "id": 650003
+      },
+      "full_name": "Rockbomb Memory",
+      "id": 650003,
+      "image": {
+        "fallback_url": "../../../assets/current/9dbb3fe61c50f194615feaa4d9a05e88ec34ae71c0ff0f6d94b8d6c539fd6eb8.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0027_01",
+        "orientation": "AS_STORED",
+        "sha256": "9dbb3fe61c50f194615feaa4d9a05e88ec34ae71c0ff0f6d94b8d6c539fd6eb8",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0027_01",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "9dbb3fe61c50f194615feaa4d9a05e88ec34ae71c0ff0f6d94b8d6c539fd6eb8",
+          "stable_row_id": "7c2a37cfbd5912de9d90e9035d9a01c05da878f4",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/9dbb3fe61c50f194615feaa4d9a05e88ec34ae71c0ff0f6d94b8d6c539fd6eb8.webp"
+      },
+      "name": "Rockbomb",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 23,
+            "critical": 11,
+            "defense": 27,
+            "hp": 48,
+            "id": 1065000310,
+            "magic_attack": 9,
+            "magical_defense": 18,
+            "magical_mending": 6,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 650003,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 23,
+            "defense": 27,
+            "deftness": 11,
+            "hp": 48,
+            "magic_might": 9,
+            "magical_defense": 18,
+            "magical_mending": 6
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 26,
+            "critical": 12,
+            "defense": 30,
+            "hp": 53,
+            "id": 1065000320,
+            "magic_attack": 10,
+            "magical_defense": 20,
+            "magical_mending": 7,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 650003,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 26,
+            "defense": 30,
+            "deftness": 12,
+            "hp": 53,
+            "magic_might": 10,
+            "magical_defense": 20,
+            "magical_mending": 7
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 28,
+            "critical": 14,
+            "defense": 33,
+            "hp": 59,
+            "id": 1065000330,
+            "magic_attack": 12,
+            "magical_defense": 22,
+            "magical_mending": 8,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 650003,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 28,
+            "defense": 33,
+            "deftness": 14,
+            "hp": 59,
+            "magic_might": 12,
+            "magical_defense": 22,
+            "magical_mending": 8
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 32,
+            "critical": 16,
+            "defense": 37,
+            "hp": 67,
+            "id": 1065000340,
+            "magic_attack": 13,
+            "magical_defense": 25,
+            "magical_mending": 9,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 650003,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 32,
+            "defense": 37,
+            "deftness": 16,
+            "hp": 67,
+            "magic_might": 13,
+            "magical_defense": 25,
+            "magical_mending": 9
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 37,
+            "critical": 18,
+            "defense": 43,
+            "hp": 77,
+            "id": 1065000350,
+            "magic_attack": 15,
+            "magical_defense": 29,
+            "magical_mending": 10,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 650003,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 37,
+            "defense": 43,
+            "deftness": 18,
+            "hp": 77,
+            "magic_might": 15,
+            "magical_defense": 29,
+            "magical_mending": 10
+          }
+        }
+      },
+      "rarity": 10,
+      "source": {
+        "row": {
+          "album_number": 58,
+          "color_type": 1,
+          "cost": 66,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 650003,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_01",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0027_01",
+          "orb_album_type": 1,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_650003_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_650003_name",
+          "orb_rarity": 10,
+          "pearl_point_amount": 5,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_650003_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_650003_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0027_01",
           "unit_family": 5,
           "unit_id": 0
         },
@@ -21321,6 +21912,794 @@
       "unit_family": 6,
       "unit_family_name": "Undead"
     },
+    "660004": {
+      "album_number": 59,
+      "color_name": "Blue",
+      "color_type": 16,
+      "cost": 68,
+      "entity_ref": {
+        "category": "memories",
+        "id": 660004
+      },
+      "full_name": "Bloody Hand Memory",
+      "id": 660004,
+      "image": {
+        "fallback_url": "../../../assets/current/6e53393c837059ad6d2795b71a4d1a6bb0c74795bcf5e6a716133a54ca23bb43.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0010_02",
+        "orientation": "AS_STORED",
+        "sha256": "6e53393c837059ad6d2795b71a4d1a6bb0c74795bcf5e6a716133a54ca23bb43",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0010_02",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "6e53393c837059ad6d2795b71a4d1a6bb0c74795bcf5e6a716133a54ca23bb43",
+          "stable_row_id": "c5c31c764cf94c7f91130ada5c862da81f00f18e",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/6e53393c837059ad6d2795b71a4d1a6bb0c74795bcf5e6a716133a54ca23bb43.webp"
+      },
+      "name": "Bloody Hand",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 21,
+            "critical": 23,
+            "defense": 21,
+            "hp": 41,
+            "id": 1066000410,
+            "magic_attack": 29,
+            "magical_defense": 23,
+            "magical_mending": 21,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 660004,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 21,
+            "defense": 21,
+            "deftness": 23,
+            "hp": 41,
+            "magic_might": 29,
+            "magical_defense": 23,
+            "magical_mending": 21
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 23,
+            "critical": 25,
+            "defense": 23,
+            "hp": 46,
+            "id": 1066000420,
+            "magic_attack": 32,
+            "magical_defense": 25,
+            "magical_mending": 23,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 660004,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 23,
+            "defense": 23,
+            "deftness": 25,
+            "hp": 46,
+            "magic_might": 32,
+            "magical_defense": 25,
+            "magical_mending": 23
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 26,
+            "critical": 28,
+            "defense": 26,
+            "hp": 51,
+            "id": 1066000430,
+            "magic_attack": 36,
+            "magical_defense": 28,
+            "magical_mending": 26,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 660004,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 26,
+            "defense": 26,
+            "deftness": 28,
+            "hp": 51,
+            "magic_might": 36,
+            "magical_defense": 28,
+            "magical_mending": 26
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 30,
+            "critical": 31,
+            "defense": 30,
+            "hp": 57,
+            "id": 1066000440,
+            "magic_attack": 41,
+            "magical_defense": 31,
+            "magical_mending": 30,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 660004,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 30,
+            "defense": 30,
+            "deftness": 31,
+            "hp": 57,
+            "magic_might": 41,
+            "magical_defense": 31,
+            "magical_mending": 30
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 34,
+            "critical": 36,
+            "defense": 34,
+            "hp": 66,
+            "id": 1066000450,
+            "magic_attack": 47,
+            "magical_defense": 36,
+            "magical_mending": 34,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 660004,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 34,
+            "defense": 34,
+            "deftness": 36,
+            "hp": 66,
+            "magic_might": 47,
+            "magical_defense": 36,
+            "magical_mending": 34
+          }
+        }
+      },
+      "rarity": 10,
+      "source": {
+        "row": {
+          "album_number": 59,
+          "color_type": 16,
+          "cost": 68,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 660004,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_05",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0010_02",
+          "orb_album_type": 1,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_660004_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_660004_name",
+          "orb_rarity": 10,
+          "pearl_point_amount": 5,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_660004_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_660004_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0010_02",
+          "unit_family": 6,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 6,
+      "unit_family_name": "Undead"
+    },
+    "660005": {
+      "album_number": 60,
+      "color_name": "Red",
+      "color_type": 8,
+      "cost": 67,
+      "entity_ref": {
+        "category": "memories",
+        "id": 660005
+      },
+      "full_name": "Skeleton Soldier Memory",
+      "id": 660005,
+      "image": {
+        "fallback_url": "../../../assets/current/a80ecd524ccf4cb443d8c5eaeb0bbf4c62abbf26f5e78c134a12a5225e5e4955.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0025_02",
+        "orientation": "AS_STORED",
+        "sha256": "a80ecd524ccf4cb443d8c5eaeb0bbf4c62abbf26f5e78c134a12a5225e5e4955",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0025_02",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "a80ecd524ccf4cb443d8c5eaeb0bbf4c62abbf26f5e78c134a12a5225e5e4955",
+          "stable_row_id": "d7ba093d38c1eb4b3e2c0e019f7a67cb5c51416a",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/a80ecd524ccf4cb443d8c5eaeb0bbf4c62abbf26f5e78c134a12a5225e5e4955.webp"
+      },
+      "name": "Skeleton Soldier",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 31,
+            "critical": 20,
+            "defense": 19,
+            "hp": 36,
+            "id": 1066000510,
+            "magic_attack": 15,
+            "magical_defense": 18,
+            "magical_mending": 13,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 660005,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 31,
+            "defense": 19,
+            "deftness": 20,
+            "hp": 36,
+            "magic_might": 15,
+            "magical_defense": 18,
+            "magical_mending": 13
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 34,
+            "critical": 22,
+            "defense": 21,
+            "hp": 39,
+            "id": 1066000520,
+            "magic_attack": 17,
+            "magical_defense": 19,
+            "magical_mending": 14,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 660005,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 34,
+            "defense": 21,
+            "deftness": 22,
+            "hp": 39,
+            "magic_might": 17,
+            "magical_defense": 19,
+            "magical_mending": 14
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 38,
+            "critical": 25,
+            "defense": 24,
+            "hp": 44,
+            "id": 1066000530,
+            "magic_attack": 18,
+            "magical_defense": 22,
+            "magical_mending": 16,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 660005,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 38,
+            "defense": 24,
+            "deftness": 25,
+            "hp": 44,
+            "magic_might": 18,
+            "magical_defense": 22,
+            "magical_mending": 16
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 43,
+            "critical": 28,
+            "defense": 27,
+            "hp": 50,
+            "id": 1066000540,
+            "magic_attack": 21,
+            "magical_defense": 24,
+            "magical_mending": 18,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 660005,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 43,
+            "defense": 27,
+            "deftness": 28,
+            "hp": 50,
+            "magic_might": 21,
+            "magical_defense": 24,
+            "magical_mending": 18
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 50,
+            "critical": 32,
+            "defense": 31,
+            "hp": 57,
+            "id": 1066000550,
+            "magic_attack": 24,
+            "magical_defense": 28,
+            "magical_mending": 21,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 660005,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 50,
+            "defense": 31,
+            "deftness": 32,
+            "hp": 57,
+            "magic_might": 24,
+            "magical_defense": 28,
+            "magical_mending": 21
+          }
+        }
+      },
+      "rarity": 10,
+      "source": {
+        "row": {
+          "album_number": 60,
+          "color_type": 8,
+          "cost": 67,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 660005,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_04",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0025_02",
+          "orb_album_type": 1,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_660005_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_660005_name",
+          "orb_rarity": 10,
+          "pearl_point_amount": 5,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_660005_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_660005_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0025_02",
+          "unit_family": 6,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 6,
+      "unit_family_name": "Undead"
+    },
+    "660006": {
+      "album_number": 62,
+      "color_name": "Purple",
+      "color_type": 2,
+      "cost": 69,
+      "entity_ref": {
+        "category": "memories",
+        "id": 660006
+      },
+      "full_name": "Tortured Soul Memory",
+      "id": 660006,
+      "image": {
+        "fallback_url": "../../../assets/current/3dd0272a54ef8636665e8dda79c5dd1b3408734d51ac27c6cda974f8d0a7eaaa.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0047_02",
+        "orientation": "AS_STORED",
+        "sha256": "3dd0272a54ef8636665e8dda79c5dd1b3408734d51ac27c6cda974f8d0a7eaaa",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0047_02",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "3dd0272a54ef8636665e8dda79c5dd1b3408734d51ac27c6cda974f8d0a7eaaa",
+          "stable_row_id": "c5cbf603677cd44382379b76043457564537061a",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/3dd0272a54ef8636665e8dda79c5dd1b3408734d51ac27c6cda974f8d0a7eaaa.webp"
+      },
+      "name": "Tortured Soul",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 21,
+            "critical": 19,
+            "defense": 23,
+            "hp": 38,
+            "id": 1066000610,
+            "magic_attack": 33,
+            "magical_defense": 23,
+            "magical_mending": 29,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 660006,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 21,
+            "defense": 23,
+            "deftness": 19,
+            "hp": 38,
+            "magic_might": 33,
+            "magical_defense": 23,
+            "magical_mending": 29
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 23,
+            "critical": 21,
+            "defense": 25,
+            "hp": 41,
+            "id": 1066000620,
+            "magic_attack": 36,
+            "magical_defense": 25,
+            "magical_mending": 32,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 660006,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 23,
+            "defense": 25,
+            "deftness": 21,
+            "hp": 41,
+            "magic_might": 36,
+            "magical_defense": 25,
+            "magical_mending": 32
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 26,
+            "critical": 24,
+            "defense": 28,
+            "hp": 46,
+            "id": 1066000630,
+            "magic_attack": 40,
+            "magical_defense": 28,
+            "magical_mending": 35,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 660006,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 26,
+            "defense": 28,
+            "deftness": 24,
+            "hp": 46,
+            "magic_might": 40,
+            "magical_defense": 28,
+            "magical_mending": 35
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 30,
+            "critical": 27,
+            "defense": 31,
+            "hp": 52,
+            "id": 1066000640,
+            "magic_attack": 45,
+            "magical_defense": 31,
+            "magical_mending": 40,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 660006,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 30,
+            "defense": 31,
+            "deftness": 27,
+            "hp": 52,
+            "magic_might": 45,
+            "magical_defense": 31,
+            "magical_mending": 40
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 34,
+            "critical": 31,
+            "defense": 36,
+            "hp": 60,
+            "id": 1066000650,
+            "magic_attack": 52,
+            "magical_defense": 36,
+            "magical_mending": 46,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 660006,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 34,
+            "defense": 36,
+            "deftness": 31,
+            "hp": 60,
+            "magic_might": 52,
+            "magical_defense": 36,
+            "magical_mending": 46
+          }
+        }
+      },
+      "rarity": 10,
+      "source": {
+        "row": {
+          "album_number": 62,
+          "color_type": 2,
+          "cost": 69,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 660006,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_02",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0047_02",
+          "orb_album_type": 1,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_660006_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_660006_name",
+          "orb_rarity": 10,
+          "pearl_point_amount": 5,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_660006_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_660006_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0047_02",
+          "unit_family": 6,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 6,
+      "unit_family_name": "Undead"
+    },
+    "660007": {
+      "album_number": 65,
+      "color_name": "Red",
+      "color_type": 8,
+      "cost": 70,
+      "entity_ref": {
+        "category": "memories",
+        "id": 660007
+      },
+      "full_name": "Grim Rider Memory",
+      "id": 660007,
+      "image": {
+        "fallback_url": "../../../assets/current/00d2d6af15ec3d1a4c155bbb7dd96efd9b74d3a5167b9abdc3590e27173f9861.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0050_02",
+        "orientation": "AS_STORED",
+        "sha256": "00d2d6af15ec3d1a4c155bbb7dd96efd9b74d3a5167b9abdc3590e27173f9861",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0050_02",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "00d2d6af15ec3d1a4c155bbb7dd96efd9b74d3a5167b9abdc3590e27173f9861",
+          "stable_row_id": "8a3ab14d38a47a16fd193d1d186f1298972d9f13",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/00d2d6af15ec3d1a4c155bbb7dd96efd9b74d3a5167b9abdc3590e27173f9861.webp"
+      },
+      "name": "Grim Rider",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 45,
+            "critical": 36,
+            "defense": 37,
+            "hp": 66,
+            "id": 1066000710,
+            "magic_attack": 31,
+            "magical_defense": 33,
+            "magical_mending": 25,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 660007,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 45,
+            "defense": 37,
+            "deftness": 36,
+            "hp": 66,
+            "magic_might": 31,
+            "magical_defense": 33,
+            "magical_mending": 25
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 50,
+            "critical": 39,
+            "defense": 41,
+            "hp": 73,
+            "id": 1066000720,
+            "magic_attack": 34,
+            "magical_defense": 37,
+            "magical_mending": 28,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 660007,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 50,
+            "defense": 41,
+            "deftness": 39,
+            "hp": 73,
+            "magic_might": 34,
+            "magical_defense": 37,
+            "magical_mending": 28
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 55,
+            "critical": 44,
+            "defense": 45,
+            "hp": 82,
+            "id": 1066000730,
+            "magic_attack": 38,
+            "magical_defense": 41,
+            "magical_mending": 31,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 660007,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 55,
+            "defense": 45,
+            "deftness": 44,
+            "hp": 82,
+            "magic_might": 38,
+            "magical_defense": 41,
+            "magical_mending": 31
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 63,
+            "critical": 50,
+            "defense": 51,
+            "hp": 92,
+            "id": 1066000740,
+            "magic_attack": 43,
+            "magical_defense": 46,
+            "magical_mending": 35,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 660007,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 63,
+            "defense": 51,
+            "deftness": 50,
+            "hp": 92,
+            "magic_might": 43,
+            "magical_defense": 46,
+            "magical_mending": 35
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 72,
+            "critical": 57,
+            "defense": 59,
+            "hp": 106,
+            "id": 1066000750,
+            "magic_attack": 49,
+            "magical_defense": 53,
+            "magical_mending": 40,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 660007,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 72,
+            "defense": 59,
+            "deftness": 57,
+            "hp": 106,
+            "magic_might": 49,
+            "magical_defense": 53,
+            "magical_mending": 40
+          }
+        }
+      },
+      "rarity": 10,
+      "source": {
+        "row": {
+          "album_number": 65,
+          "color_type": 8,
+          "cost": 70,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 660007,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_04",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0050_02",
+          "orb_album_type": 1,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_660007_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_660007_name",
+          "orb_rarity": 10,
+          "pearl_point_amount": 5,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_660007_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_660007_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0050_02",
+          "unit_family": 6,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 6,
+      "unit_family_name": "Undead"
+    },
     "670001": {
       "album_number": 49,
       "color_name": "Red",
@@ -21510,6 +22889,203 @@
           "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_670001_fullname_plural",
           "plural_orb_name": "MemoryOrbData/MemoryOrbData_670001_name_plural",
           "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0046_01",
+          "unit_family": 7,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 7,
+      "unit_family_name": "Elemental"
+    },
+    "670002": {
+      "album_number": 63,
+      "color_name": "Blue",
+      "color_type": 16,
+      "cost": 80,
+      "entity_ref": {
+        "category": "memories",
+        "id": 670002
+      },
+      "full_name": "Old Flame Memory",
+      "id": 670002,
+      "image": {
+        "fallback_url": "../../../assets/current/d97fafea342a0d024ce00f5af005eb53223f46c28f70ec5d01ba15824b40f009.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0029_03",
+        "orientation": "AS_STORED",
+        "sha256": "d97fafea342a0d024ce00f5af005eb53223f46c28f70ec5d01ba15824b40f009",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0029_03",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "d97fafea342a0d024ce00f5af005eb53223f46c28f70ec5d01ba15824b40f009",
+          "stable_row_id": "d289a91acaf5297642c6390755e371c5a0337835",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/d97fafea342a0d024ce00f5af005eb53223f46c28f70ec5d01ba15824b40f009.webp"
+      },
+      "name": "Old Flame",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 31,
+            "critical": 33,
+            "defense": 31,
+            "hp": 60,
+            "id": 1067000210,
+            "magic_attack": 43,
+            "magical_defense": 33,
+            "magical_mending": 31,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 670002,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 31,
+            "defense": 31,
+            "deftness": 33,
+            "hp": 60,
+            "magic_might": 43,
+            "magical_defense": 33,
+            "magical_mending": 31
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 34,
+            "critical": 36,
+            "defense": 34,
+            "hp": 66,
+            "id": 1067000220,
+            "magic_attack": 47,
+            "magical_defense": 37,
+            "magical_mending": 34,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 670002,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 34,
+            "defense": 34,
+            "deftness": 36,
+            "hp": 66,
+            "magic_might": 47,
+            "magical_defense": 37,
+            "magical_mending": 34
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 38,
+            "critical": 40,
+            "defense": 38,
+            "hp": 74,
+            "id": 1067000230,
+            "magic_attack": 52,
+            "magical_defense": 41,
+            "magical_mending": 38,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 670002,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 38,
+            "defense": 38,
+            "deftness": 40,
+            "hp": 74,
+            "magic_might": 52,
+            "magical_defense": 41,
+            "magical_mending": 38
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 43,
+            "critical": 45,
+            "defense": 43,
+            "hp": 83,
+            "id": 1067000240,
+            "magic_attack": 59,
+            "magical_defense": 46,
+            "magical_mending": 43,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 670002,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 43,
+            "defense": 43,
+            "deftness": 45,
+            "hp": 83,
+            "magic_might": 59,
+            "magical_defense": 46,
+            "magical_mending": 43
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 50,
+            "critical": 52,
+            "defense": 50,
+            "hp": 96,
+            "id": 1067000250,
+            "magic_attack": 68,
+            "magical_defense": 53,
+            "magical_mending": 49,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 670002,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 50,
+            "defense": 50,
+            "deftness": 52,
+            "hp": 96,
+            "magic_might": 68,
+            "magical_defense": 53,
+            "magical_mending": 49
+          }
+        }
+      },
+      "rarity": 20,
+      "source": {
+        "row": {
+          "album_number": 63,
+          "color_type": 16,
+          "cost": 80,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 670002,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_05",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0029_03",
+          "orb_album_type": 1,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_670002_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_670002_name",
+          "orb_rarity": 20,
+          "pearl_point_amount": 10,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_670002_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_670002_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0029_03",
           "unit_family": 7,
           "unit_id": 0
         },
@@ -22699,6 +24275,203 @@
       },
       "unit_family": 9,
       "unit_family_name": "Bird"
+    },
+    "720001": {
+      "album_number": 61,
+      "color_name": "Red",
+      "color_type": 8,
+      "cost": 70,
+      "entity_ref": {
+        "category": "memories",
+        "id": 720001
+      },
+      "full_name": "Scrapper Memory",
+      "id": 720001,
+      "image": {
+        "fallback_url": "../../../assets/current/5a9e93d6c26c35aa3d1a16ec314383794ccacf06371a37816f07ccb75dc63c18.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0105_02",
+        "orientation": "AS_STORED",
+        "sha256": "5a9e93d6c26c35aa3d1a16ec314383794ccacf06371a37816f07ccb75dc63c18",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0105_02",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "5a9e93d6c26c35aa3d1a16ec314383794ccacf06371a37816f07ccb75dc63c18",
+          "stable_row_id": "345755cb52e5330679635e9b53120faf446910b8",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/5a9e93d6c26c35aa3d1a16ec314383794ccacf06371a37816f07ccb75dc63c18.webp"
+      },
+      "name": "Scrapper",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 28,
+            "critical": 20,
+            "defense": 32,
+            "hp": 58,
+            "id": 1072000110,
+            "magic_attack": 16,
+            "magical_defense": 17,
+            "magical_mending": 12,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 720001,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 28,
+            "defense": 32,
+            "deftness": 20,
+            "hp": 58,
+            "magic_might": 16,
+            "magical_defense": 17,
+            "magical_mending": 12
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 30,
+            "critical": 22,
+            "defense": 35,
+            "hp": 63,
+            "id": 1072000120,
+            "magic_attack": 18,
+            "magical_defense": 19,
+            "magical_mending": 13,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 720001,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 30,
+            "defense": 35,
+            "deftness": 22,
+            "hp": 63,
+            "magic_might": 18,
+            "magical_defense": 19,
+            "magical_mending": 13
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 34,
+            "critical": 25,
+            "defense": 39,
+            "hp": 71,
+            "id": 1072000130,
+            "magic_attack": 20,
+            "magical_defense": 21,
+            "magical_mending": 15,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 720001,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 34,
+            "defense": 39,
+            "deftness": 25,
+            "hp": 71,
+            "magic_might": 20,
+            "magical_defense": 21,
+            "magical_mending": 15
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 38,
+            "critical": 28,
+            "defense": 44,
+            "hp": 80,
+            "id": 1072000140,
+            "magic_attack": 23,
+            "magical_defense": 23,
+            "magical_mending": 17,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 720001,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 38,
+            "defense": 44,
+            "deftness": 28,
+            "hp": 80,
+            "magic_might": 23,
+            "magical_defense": 23,
+            "magical_mending": 17
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 44,
+            "critical": 32,
+            "defense": 51,
+            "hp": 92,
+            "id": 1072000150,
+            "magic_attack": 26,
+            "magical_defense": 27,
+            "magical_mending": 19,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 720001,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 44,
+            "defense": 51,
+            "deftness": 32,
+            "hp": 92,
+            "magic_might": 26,
+            "magical_defense": 27,
+            "magical_mending": 19
+          }
+        }
+      },
+      "rarity": 10,
+      "source": {
+        "row": {
+          "album_number": 61,
+          "color_type": 8,
+          "cost": 70,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 720001,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_04",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns0105_02",
+          "orb_album_type": 1,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_720001_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_720001_name",
+          "orb_rarity": 10,
+          "pearl_point_amount": 5,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_720001_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_720001_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns0105_02",
+          "unit_family": 10,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 10,
+      "unit_family_name": "Machine"
     },
     "730001": {
       "album_number": 44,
@@ -25852,6 +27625,203 @@
       "unit_family": 13,
       "unit_family_name": "Unknown"
     },
+    "740016": {
+      "album_number": 63,
+      "color_name": "Yellow",
+      "color_type": 1,
+      "cost": 85,
+      "entity_ref": {
+        "category": "memories",
+        "id": 740016
+      },
+      "full_name": "Psaro the Manslayer Horde Memory",
+      "id": 740016,
+      "image": {
+        "fallback_url": "../../../assets/current/549f6bd881946120283cb1a3a2bac058c5d6d5075aa26faef022957b104709e8.webp",
+        "logical_path": "UI/Download/productimage/orb/prt_tmb_meo_mns8022_01",
+        "orientation": "AS_STORED",
+        "sha256": "549f6bd881946120283cb1a3a2bac058c5d6d5075aa26faef022957b104709e8",
+        "source": {
+          "asset_path": "UI/Download/productimage/orb/prt_tmb_meo_mns8022_01",
+          "converted_cas_path": "calocal://redacted",
+          "converted_kind": "texture_png",
+          "converted_sha256": "549f6bd881946120283cb1a3a2bac058c5d6d5075aa26faef022957b104709e8",
+          "stable_row_id": "ccb4a1b12957e6190d76488ab40e9acf230d246b",
+          "table_name": "reconstructed_archive",
+          "vertical_flip_applied": 0
+        },
+        "source_observation_count": 1,
+        "url": "../../../assets/current/549f6bd881946120283cb1a3a2bac058c5d6d5075aa26faef022957b104709e8.webp"
+      },
+      "name": "Psaro the Manslayer Horde",
+      "ranks": {
+        "10": {
+          "label": "D",
+          "rank": 10,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 66,
+            "critical": 24,
+            "defense": 46,
+            "hp": 85,
+            "id": 1074001610,
+            "magic_attack": 30,
+            "magical_defense": 38,
+            "magical_mending": 17,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 2,
+            "orb_id": 740016,
+            "rank": 10
+          },
+          "stats": {
+            "attack": 66,
+            "defense": 46,
+            "deftness": 24,
+            "hp": 85,
+            "magic_might": 30,
+            "magical_defense": 38,
+            "magical_mending": 17
+          }
+        },
+        "20": {
+          "label": "C",
+          "rank": 20,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 72,
+            "critical": 26,
+            "defense": 50,
+            "hp": 94,
+            "id": 1074001620,
+            "magic_attack": 33,
+            "magical_defense": 42,
+            "magical_mending": 19,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 3,
+            "orb_id": 740016,
+            "rank": 20
+          },
+          "stats": {
+            "attack": 72,
+            "defense": 50,
+            "deftness": 26,
+            "hp": 94,
+            "magic_might": 33,
+            "magical_defense": 42,
+            "magical_mending": 19
+          }
+        },
+        "30": {
+          "label": "B",
+          "rank": 30,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 81,
+            "critical": 29,
+            "defense": 56,
+            "hp": 105,
+            "id": 1074001630,
+            "magic_attack": 37,
+            "magical_defense": 47,
+            "magical_mending": 21,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 740016,
+            "rank": 30
+          },
+          "stats": {
+            "attack": 81,
+            "defense": 56,
+            "deftness": 29,
+            "hp": 105,
+            "magic_might": 37,
+            "magical_defense": 47,
+            "magical_mending": 21
+          }
+        },
+        "40": {
+          "label": "A",
+          "rank": 40,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 91,
+            "critical": 33,
+            "defense": 63,
+            "hp": 118,
+            "id": 1074001640,
+            "magic_attack": 42,
+            "magical_defense": 53,
+            "magical_mending": 23,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 4,
+            "orb_id": 740016,
+            "rank": 40
+          },
+          "stats": {
+            "attack": 91,
+            "defense": 63,
+            "deftness": 33,
+            "hp": 118,
+            "magic_might": 42,
+            "magical_defense": 53,
+            "magical_mending": 23
+          }
+        },
+        "50": {
+          "label": "S",
+          "rank": 50,
+          "source": {
+            "add_orb_cost": 0,
+            "attack": 105,
+            "critical": 38,
+            "defense": 73,
+            "hp": 136,
+            "id": 1074001650,
+            "magic_attack": 48,
+            "magical_defense": 61,
+            "magical_mending": 27,
+            "need_rank_up_gold_amount": 0,
+            "need_rank_up_point": 0,
+            "orb_id": 740016,
+            "rank": 50
+          },
+          "stats": {
+            "attack": 105,
+            "defense": 73,
+            "deftness": 38,
+            "hp": 136,
+            "magic_might": 48,
+            "magical_defense": 61,
+            "magical_mending": 27
+          }
+        }
+      },
+      "rarity": 10,
+      "source": {
+        "row": {
+          "album_number": 63,
+          "color_type": 1,
+          "cost": 85,
+          "description": "Dev/DeleteKey/delete_key",
+          "id": 740016,
+          "model_path": "Effects/OutGames/out_itm0001/Prefabs/fx_out_itm0001_01_05",
+          "monster_image_path": "UI/Download/productimage/orb/prt_detail_meo_mns8022_01",
+          "orb_album_type": 2,
+          "orb_full_name": "MemoryOrbData/MemoryOrbData_740016_fullname",
+          "orb_name": "MemoryOrbData/MemoryOrbData_740016_name",
+          "orb_rarity": 10,
+          "pearl_point_amount": 5,
+          "plural_orb_full_name": "MemoryOrbData/MemoryOrbData_740016_fullname_plural",
+          "plural_orb_name": "MemoryOrbData/MemoryOrbData_740016_name_plural",
+          "thumbnail_image_path": "UI/Download/productimage/orb/prt_tmb_meo_mns8022_01",
+          "unit_family": 13,
+          "unit_id": 0
+        },
+        "table": "m_memory_orb"
+      },
+      "unit_family": 13,
+      "unit_family_name": "Unknown"
+    },
     "740017": {
       "album_number": 72,
       "color_name": "Red",
@@ -28573,7 +30543,9 @@
       },
       "rewards": [
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Magic-seal resistance remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases resistance to spell lock.",
           "id": "reward_1",
@@ -28581,17 +30553,17 @@
           "name": "Spell Lock Resistance",
           "outputs": [
             {
+              "caveat": "The additive unit for Magic-seal resistance is not proven by the static schema.",
               "label": "Magic-seal resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "MagicSealResistance",
                 "parameter_type": 106,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             }
           ],
           "source": {
@@ -28599,8 +30571,8 @@
               {
                 "row": {
                   "ability_id": 300940030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 106
                 },
                 "table": "m_ability_correct_parameter"
@@ -33785,7 +35757,9 @@
       },
       "rewards": [
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases the character's normal attack speed.",
           "id": "reward_1",
@@ -33793,16 +35767,17 @@
           "name": "Normal Attack Speed",
           "outputs": [
             {
+              "caveat": "The additive unit for Attack speed is not proven by the static schema.",
               "label": "Attack speed",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(raw/10000 - 1) × 100",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "AttackSpeed",
                 "parameter_type": 4,
-                "raw": 10300,
+                "raw": 300,
                 "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "300 raw additive units"
             }
           ],
           "source": {
@@ -33810,8 +35785,8 @@
               {
                 "row": {
                   "ability_id": 302220030,
-                  "add_value": 0,
-                  "multiply_value": 10300,
+                  "add_value": 300,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -34058,7 +36033,9 @@
       },
       "rewards": [
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases the character's normal attack speed.",
           "id": "reward_1",
@@ -34066,16 +36043,17 @@
           "name": "Normal Attack Speed",
           "outputs": [
             {
+              "caveat": "The additive unit for Attack speed is not proven by the static schema.",
               "label": "Attack speed",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(raw/10000 - 1) × 100",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "AttackSpeed",
                 "parameter_type": 4,
-                "raw": 10300,
+                "raw": 300,
                 "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "300 raw additive units"
             }
           ],
           "source": {
@@ -34083,8 +36061,8 @@
               {
                 "row": {
                   "ability_id": 302220030,
-                  "add_value": 0,
-                  "multiply_value": 10300,
+                  "add_value": 300,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -34636,6 +36614,18 @@
                 "table": "m_ability_correct_parameter"
               },
               "value": "+3%"
+            },
+            {
+              "label": "Heal Seal Frequency",
+              "provenance": {
+                "field": "multiply_value",
+                "formula": "(raw/10000 - 1) × 100",
+                "parameter_name": "HealSealFrequency",
+                "parameter_type": 218,
+                "raw": 10300,
+                "table": "m_ability_correct_parameter"
+              },
+              "value": "+3%"
             }
           ],
           "source": {
@@ -34745,6 +36735,15 @@
                   "add_value": 0,
                   "multiply_value": 10300,
                   "parameter_type": 217
+                },
+                "table": "m_ability_correct_parameter"
+              },
+              {
+                "row": {
+                  "ability_id": 307940030,
+                  "add_value": 0,
+                  "multiply_value": 10300,
+                  "parameter_type": 218
                 },
                 "table": "m_ability_correct_parameter"
               }
@@ -45148,7 +47147,9 @@
           }
         },
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases the character's normal attack speed.",
           "id": "reward_2",
@@ -45156,16 +47157,17 @@
           "name": "Normal Attack Speed",
           "outputs": [
             {
+              "caveat": "The additive unit for Attack speed is not proven by the static schema.",
               "label": "Attack speed",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(raw/10000 - 1) × 100",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "AttackSpeed",
                 "parameter_type": 4,
-                "raw": 10200,
+                "raw": 200,
                 "table": "m_ability_correct_parameter"
               },
-              "value": "+2%"
+              "value": "200 raw additive units"
             }
           ],
           "source": {
@@ -45173,8 +47175,8 @@
               {
                 "row": {
                   "ability_id": 302220020,
-                  "add_value": 0,
-                  "multiply_value": 10200,
+                  "add_value": 200,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -45555,7 +47557,21 @@
           }
         },
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Paralysis resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Freeze resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Burn resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Bedazzlement resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Bleeding resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Magic-seal resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Sleep resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Poison resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Charm resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Frailty Resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Weaken Resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Bind Resistance remains unresolved; the raw value is retained instead of being guessed.",
+            "The additive unit for Heal Seal Resistance remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases resistance to all status ailments.",
           "id": "reward_2",
@@ -45563,160 +47579,173 @@
           "name": "Hale and Hearty",
           "outputs": [
             {
+              "caveat": "The additive unit for Paralysis resistance is not proven by the static schema.",
               "label": "Paralysis resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "ParalysisResistance",
                 "parameter_type": 100,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Freeze resistance is not proven by the static schema.",
               "label": "Freeze resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "FreezeResistance",
                 "parameter_type": 101,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Burn resistance is not proven by the static schema.",
               "label": "Burn resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "BurnResistance",
                 "parameter_type": 102,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Bedazzlement resistance is not proven by the static schema.",
               "label": "Bedazzlement resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "DazzleResistance",
                 "parameter_type": 103,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Bleeding resistance is not proven by the static schema.",
               "label": "Bleeding resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "BleedingResistance",
                 "parameter_type": 104,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Magic-seal resistance is not proven by the static schema.",
               "label": "Magic-seal resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "MagicSealResistance",
                 "parameter_type": 106,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Sleep resistance is not proven by the static schema.",
               "label": "Sleep resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "SleepResistance",
                 "parameter_type": 110,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Poison resistance is not proven by the static schema.",
               "label": "Poison resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "PoisonResistance",
                 "parameter_type": 112,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Charm resistance is not proven by the static schema.",
               "label": "Charm resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "BeguileResistance",
                 "parameter_type": 111,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Frailty Resistance is not proven by the static schema.",
               "label": "Frailty Resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "FrailtyResistance",
                 "parameter_type": 109,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Weaken Resistance is not proven by the static schema.",
               "label": "Weaken Resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "WeakenResistance",
                 "parameter_type": 117,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
             },
             {
+              "caveat": "The additive unit for Bind Resistance is not proven by the static schema.",
               "label": "Bind Resistance",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(1 - raw/10000) × 100 resistance bonus",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "BindResistance",
                 "parameter_type": 116,
-                "raw": 9700,
-                "table": "m_ability_correct_parameter",
-                "underlying_susceptibility_multiplier": 0.97
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "-300 raw additive units"
+            },
+            {
+              "caveat": "The additive unit for Heal Seal Resistance is not proven by the static schema.",
+              "label": "Heal Seal Resistance",
+              "provenance": {
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
+                "parameter_name": "HealSealResistance",
+                "parameter_type": 118,
+                "raw": -300,
+                "table": "m_ability_correct_parameter"
+              },
+              "value": "-300 raw additive units"
             }
           ],
           "source": {
@@ -45724,8 +47753,8 @@
               {
                 "row": {
                   "ability_id": 303560030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 100
                 },
                 "table": "m_ability_correct_parameter"
@@ -45733,8 +47762,8 @@
               {
                 "row": {
                   "ability_id": 302310030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 101
                 },
                 "table": "m_ability_correct_parameter"
@@ -45742,8 +47771,8 @@
               {
                 "row": {
                   "ability_id": 300990030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 102
                 },
                 "table": "m_ability_correct_parameter"
@@ -45751,8 +47780,8 @@
               {
                 "row": {
                   "ability_id": 301360030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 103
                 },
                 "table": "m_ability_correct_parameter"
@@ -45760,8 +47789,8 @@
               {
                 "row": {
                   "ability_id": 303700030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 104
                 },
                 "table": "m_ability_correct_parameter"
@@ -45769,8 +47798,8 @@
               {
                 "row": {
                   "ability_id": 300940030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 106
                 },
                 "table": "m_ability_correct_parameter"
@@ -45778,8 +47807,8 @@
               {
                 "row": {
                   "ability_id": 303600030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 110
                 },
                 "table": "m_ability_correct_parameter"
@@ -45787,8 +47816,8 @@
               {
                 "row": {
                   "ability_id": 301340030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 112
                 },
                 "table": "m_ability_correct_parameter"
@@ -45796,8 +47825,8 @@
               {
                 "row": {
                   "ability_id": 303580030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 111
                 },
                 "table": "m_ability_correct_parameter"
@@ -45805,8 +47834,8 @@
               {
                 "row": {
                   "ability_id": 301370030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 109
                 },
                 "table": "m_ability_correct_parameter"
@@ -45814,8 +47843,8 @@
               {
                 "row": {
                   "ability_id": 310011030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 117
                 },
                 "table": "m_ability_correct_parameter"
@@ -45823,9 +47852,18 @@
               {
                 "row": {
                   "ability_id": 310020030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 116
+                },
+                "table": "m_ability_correct_parameter"
+              },
+              {
+                "row": {
+                  "ability_id": 310030030,
+                  "add_value": -300,
+                  "multiply_value": 10000,
+                  "parameter_type": 118
                 },
                 "table": "m_ability_correct_parameter"
               }
@@ -46286,7 +48324,9 @@
           }
         },
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases the character's normal attack speed.",
           "id": "reward_2",
@@ -46294,16 +48334,17 @@
           "name": "Normal Attack Speed",
           "outputs": [
             {
+              "caveat": "The additive unit for Attack speed is not proven by the static schema.",
               "label": "Attack speed",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(raw/10000 - 1) × 100",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "AttackSpeed",
                 "parameter_type": 4,
-                "raw": 10300,
+                "raw": 300,
                 "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "300 raw additive units"
             }
           ],
           "source": {
@@ -46311,8 +48352,8 @@
               {
                 "row": {
                   "ability_id": 302220030,
-                  "add_value": 0,
-                  "multiply_value": 10300,
+                  "add_value": 300,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -51540,7 +53581,7 @@
     "condition_representation": "STRUCTURED_EVALUATOR_PLUS_SOURCE_PROVENANCE",
     "confidence_representation": "PROVEN_OR_EXPLICITLY_UNRESOLVED",
     "fixed_point_scale": 10000,
-    "fixed_point_scale_inference_occurrences": 1762,
+    "fixed_point_scale_inference_occurrences": 1859,
     "memory_rank_field_mapping": {
       "Attack": "m_memory_orb_rank.attack",
       "Defence": "m_memory_orb_rank.defense",
@@ -51555,13 +53596,13 @@
     "unknown_value_policy": "RETAIN_RAW_WITH_CAVEAT_OR_FAIL_COMPILE"
   },
   "source_binding": {
-    "acquisition_seal_sha256": "7e2f89860431080d918690659845d69af5baaf247f68e45f2b002ebf1083dc78",
-    "asset_a_sha256": "d4b7d11cea72fb6ab702667f1a9f7b6f479c7220ed317c147bbc1cc9d68e00ec",
-    "asset_snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe",
-    "dictionary_sha256": "fdd70b341f1b31a8e055d4bd863ddf4be7392a47a66433aee0eac90f453dab0a",
-    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
-    "repository_manifest_sha256": "51747daf558d273fa5a94e717186d6cfe2801e2bbe285ff04744b5ac2817a970",
-    "runtime_enums_sha256": "25176fa9217003b019b5dab8f0f58bd7d3c833f9540425bcc2d678222eafbfd8",
+    "acquisition_seal_sha256": "8b4cea2970b84cba06dd8f81ac8e09aa3c2e8fa292cbad9f4dd6b6e3596d5888",
+    "asset_a_sha256": "b0b52316f52249fdf7fabed7e69526fab7b080511043a76a2f848d8cc5ac9038",
+    "asset_snapshot_sha256": "1057916c82ff950f192bf5b67a9e42eb7b30848fb2232b0d46bad3670738eb44",
+    "dictionary_sha256": "f083bca3bffee22370c4d1d38849658ead7a93e4cddff62cae9d2009129931c7",
+    "masterdata_sha256": "cf516ea08221ec7c18120963eb774c5bbe888760d42da2e626d811441a8291e5",
+    "repository_manifest_sha256": "162479a4c838315bd8c822e47ef62fcb2f29023b0f8d14437ac6080c0c91b515",
+    "runtime_enums_sha256": "0656a71f76df3e96642728649ed6bbe7e6a68cf05d44a3f1a1d97ad3b79f7ebf",
     "s1_id": "SMASHDUMP_S1_SUCCESSOR_CONSTRUCTION_R1"
   }
 }

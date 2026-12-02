@@ -2,11 +2,11 @@
   'use strict';
   const runtimeBase=new URL('./',location.href);
   const route=path=>new URL(path,runtimeBase).href;
-  const MONSTER_INDEX=route('viewer3d/monsters/index.json?release=22f5c1546e3ecca9');
+  const MONSTER_INDEX=route('viewer3d/monsters/index.json?release=20f463ca9b200850');
   const MONSTER_VIEWER=route('viewer3d/monsters/index.html');
-  const EQUIPMENT_INDEX=route('viewer3d/equipment/index.json?release=22f5c1546e3ecca9');
+  const EQUIPMENT_INDEX=route('viewer3d/equipment/index.json?release=20f463ca9b200850');
   const EQUIPMENT_VIEWER=route('viewer3d/equipment/index.html');
-  const EQUIPMENT_REVISION='22f5c1546e3ecca9';
+  const EQUIPMENT_REVISION='20f463ca9b200850';
   const panel=document.getElementById('detailPanel');
   if(!panel)return;
 
@@ -22,7 +22,7 @@
     if(category==='Enemies'){
       const match=/^enemies:(?:kind:)?(.+)$/.exec(key);if(!match)return null;
       const model=(await monsterIndex()).enemy_id_index?.[String(match[1])];
-      return model?{key:`monster:${model}`,url:`${MONSTER_VIEWER}?release=22f5c1546e3ecca9&model=${encodeURIComponent(model)}`,kind:'Monster'}:null;
+      return model?{key:`monster:${model}`,url:`${MONSTER_VIEWER}?release=20f463ca9b200850&model=${encodeURIComponent(model)}`,kind:'Monster'}:null;
     }
     if(category==='Weapons'){
       const match=/^weapons:(.+)$/.exec(key);if(!match)return null;const id=String(match[1]);

@@ -6,7 +6,7 @@
     "jobs": "source derived"
   },
   "baseline_package_id": "SMASHDUMP_STAGE3_R5_18_RUNTIME_CONVERGENCE_AND_INTERACTION_STABILITY_CORRECTED_R9",
-  "baseline_version": "1.7.0.1",
+  "baseline_version": "1.7.1.1",
   "candidate_only": true,
   "corrections": {
     "enemy_difficulty_options": [
@@ -26,11 +26,11 @@
       "boons": 0,
       "drony": 0,
       "drops": 0,
-      "enemies": 3,
+      "enemies": 4,
       "equipment": 0,
       "events": 0,
       "gacha": 0,
-      "items": 3,
+      "items": 2,
       "jobs": 0,
       "memories": 0,
       "memory_effects": 0,
@@ -40,23 +40,23 @@
       "weapons": 0
     },
     "identity_counts": {
-      "abilities": 155,
+      "abilities": 157,
       "accessories": 28,
       "boons": 46,
       "drony": 3,
-      "drops": 581,
-      "enemies": 128,
-      "equipment": 144,
+      "drops": 625,
+      "enemies": 136,
+      "equipment": 147,
       "events": 6,
-      "gacha": 48,
-      "items": 426,
+      "gacha": 50,
+      "items": 441,
       "jobs": 9,
-      "memories": 129,
+      "memories": 139,
       "memory_effects": 217,
-      "shops": 21,
-      "stages": 581,
+      "shops": 22,
+      "stages": 625,
       "status_effects": 11,
-      "weapons": 53
+      "weapons": 54
     },
     "item_policy": "field unresolved remains visible"
   },
@@ -69,7 +69,7 @@
   "evidence": {
     "source": "S1 current models"
   },
-  "game_version": "1.7.1.1",
+  "game_version": "1.8.0.1",
   "generated_utc": null,
   "patch_id": "SMASHDUMP_STAGE3_R5_18_RUNTIME_READINESS_AND_VISIBLE_INCOMPLETE_ITEMS_CORRECTED_R10",
   "protected_scope": {

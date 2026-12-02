@@ -15021,6 +15021,303 @@
       "prefab_sha256": "9bd11dbdd143ba90ade12cb6ad98d632fb29351fd8938f11d8fec6b54c33d4db",
       "source_logical_path": "Weapons/spr/spr0010/Prefabs/spr0010_01",
       "weapon_type": 7
+    },
+    "armor:32522": {
+      "body_presentations": {
+        "1": {
+          "model": "hed0050_01_g0",
+          "prefab_sha256": "68d3fd5fb4f307dddaa8876e68ca4fca89a77580fff4c0e76a69046088541621",
+          "source_logical_path": "Avatars/avt/avt0050/Prefabs/hed0050_01_g0"
+        },
+        "2": {
+          "model": "hed0050_01_g0",
+          "prefab_sha256": "68d3fd5fb4f307dddaa8876e68ca4fca89a77580fff4c0e76a69046088541621",
+          "source_logical_path": "Avatars/avt/avt0050/Prefabs/hed0050_01_g0"
+        }
+      },
+      "format": "smashdump-equipment-presentation-v1",
+      "item_id": 32522,
+      "kind": "armor",
+      "label": "Nocturne Hat",
+      "slot": "head"
+    },
+    "armor:33522": {
+      "body_presentations": {
+        "1": {
+          "model": "upp0050_01_g1",
+          "prefab_sha256": "016c535c95d3c9dc0b0209b15ebecadb68b1cc01904c3abdd765ae57f7a88b71",
+          "source_logical_path": "Avatars/avt/avt0050/Prefabs/upp0050_01_g1"
+        },
+        "2": {
+          "model": "upp0050_01_g2",
+          "prefab_sha256": "d4361f7e4af05c70651faae2b87a892af847e3bd6ce1cd4e222f07ae0b05fa15",
+          "source_logical_path": "Avatars/avt/avt0050/Prefabs/upp0050_01_g2"
+        }
+      },
+      "format": "smashdump-equipment-presentation-v1",
+      "item_id": 33522,
+      "kind": "armor",
+      "label": "Nocturne Ensemble (Top)",
+      "slot": "upper"
+    },
+    "armor:34522": {
+      "body_presentations": {
+        "1": {
+          "model": "low0050_01_g1",
+          "prefab_sha256": "6419934b4a8a19a037bf7f58808c3097b4da32c941950fdaac8425b901e48694",
+          "source_logical_path": "Avatars/avt/avt0050/Prefabs/low0050_01_g1"
+        },
+        "2": {
+          "model": "low0050_01_g2",
+          "prefab_sha256": "746a190bd3018b6c3dc2921200a868edb5ff93d2101f2c3ca2bb2251b03eecd2",
+          "source_logical_path": "Avatars/avt/avt0050/Prefabs/low0050_01_g2"
+        }
+      },
+      "format": "smashdump-equipment-presentation-v1",
+      "item_id": 34522,
+      "kind": "armor",
+      "label": "Nocturne Ensemble (Bottom)",
+      "slot": "lower"
+    },
+    "weapon:302005": {
+      "body_presentations": {
+        "1": [
+          {
+            "duration": 4.0,
+            "id": "rod0014_specialEX_M_g0_01_2",
+            "label": "Nocturne Staff — Special EX · 01-2",
+            "loop": false,
+            "technical_name": "rod0014_specialEX_M_g0_01_2"
+          },
+          {
+            "duration": 0.1666666716337204,
+            "id": "rod0014_special_M_g0_01_1",
+            "label": "Nocturne Staff — Special · 01-1",
+            "loop": false,
+            "technical_name": "rod0014_special_M_g0_01_1"
+          },
+          {
+            "duration": 0.6666666865348816,
+            "id": "rod0014_special_M_g0_01_2",
+            "label": "Nocturne Staff — Special · 01-2",
+            "loop": false,
+            "technical_name": "rod0014_special_M_g0_01_2"
+          },
+          {
+            "duration": 1.500000238418579,
+            "id": "rod0014_special_M_g0_01_3",
+            "label": "Nocturne Staff — Special · 01-3",
+            "loop": false,
+            "technical_name": "rod0014_special_M_g0_01_3"
+          },
+          {
+            "duration": 0.8333333730697632,
+            "id": "rod_attack_M_g0_01_c1",
+            "label": "Staff — Attack · 01-c1",
+            "loop": false,
+            "technical_name": "rod_attack_M_g0_01_c1"
+          },
+          {
+            "duration": 1.0,
+            "id": "rod_attack_M_g0_01_c2",
+            "label": "Staff — Attack · 01-c2",
+            "loop": false,
+            "technical_name": "rod_attack_M_g0_01_c2"
+          },
+          {
+            "duration": 0.9166666865348816,
+            "id": "rod_attack_M_g0_01_c3",
+            "label": "Staff — Attack · 01-c3",
+            "loop": false,
+            "technical_name": "rod_attack_M_g0_01_c3"
+          },
+          {
+            "duration": 1.9166667461395264,
+            "id": "rod_clear_M_g1_01_1",
+            "label": "Staff — Victory · 01-1",
+            "loop": false,
+            "technical_name": "rod_clear_M_g1_01_1"
+          },
+          {
+            "duration": 1.5000001192092896,
+            "id": "rod_clear_M_g1_01_2_lp",
+            "label": "Staff — Victory · 01-2 · loop",
+            "loop": true,
+            "technical_name": "rod_clear_M_g1_01_2_lp"
+          },
+          {
+            "duration": 1.0,
+            "id": "rod_idle_M_g1_01_lp",
+            "label": "Staff — Idle · loop",
+            "loop": true,
+            "technical_name": "rod_idle_M_g1_01_lp"
+          },
+          {
+            "duration": 1.5000001192092896,
+            "id": "rod_outgameIdle_M_g1_01_lp",
+            "label": "Staff — Out-of-battle idle · loop",
+            "loop": true,
+            "technical_name": "rod_outgameIdle_M_g1_01_lp"
+          },
+          {
+            "duration": 0.01666666753590107,
+            "id": "rod_profilePose_M_g0_01_lp",
+            "label": "Staff — Profile pose · loop",
+            "loop": true,
+            "technical_name": "rod_profilePose_M_g0_01_lp"
+          },
+          {
+            "duration": 0.01666666753590107,
+            "id": "rod_profilePose_M_g0_02_lp",
+            "label": "Staff — Profile pose · 02 · loop",
+            "loop": true,
+            "technical_name": "rod_profilePose_M_g0_02_lp"
+          },
+          {
+            "duration": 0.6333333849906921,
+            "id": "rod_run_M_g1_01_1_lp",
+            "label": "Staff — Run · 01-1 · loop",
+            "loop": true,
+            "technical_name": "rod_run_M_g1_01_1_lp"
+          },
+          {
+            "duration": 0.16666674613952637,
+            "id": "rod_run_M_g1_01_2",
+            "label": "Staff — Run · 01-2",
+            "loop": false,
+            "technical_name": "rod_run_M_g1_01_2"
+          },
+          {
+            "duration": 0.01666666753590107,
+            "id": "rod_thumbnail_M_g1_01_lp",
+            "label": "Staff — Thumbnail pose · loop",
+            "loop": true,
+            "technical_name": "rod_thumbnail_M_g1_01_lp"
+          }
+        ],
+        "2": [
+          {
+            "duration": 4.0,
+            "id": "rod0014_specialEX_M_g0_01_2",
+            "label": "Nocturne Staff — Special EX · 01-2",
+            "loop": false,
+            "technical_name": "rod0014_specialEX_M_g0_01_2"
+          },
+          {
+            "duration": 0.1666666716337204,
+            "id": "rod0014_special_M_g0_01_1",
+            "label": "Nocturne Staff — Special · 01-1",
+            "loop": false,
+            "technical_name": "rod0014_special_M_g0_01_1"
+          },
+          {
+            "duration": 0.6666666865348816,
+            "id": "rod0014_special_M_g0_01_2",
+            "label": "Nocturne Staff — Special · 01-2",
+            "loop": false,
+            "technical_name": "rod0014_special_M_g0_01_2"
+          },
+          {
+            "duration": 1.500000238418579,
+            "id": "rod0014_special_M_g0_01_3",
+            "label": "Nocturne Staff — Special · 01-3",
+            "loop": false,
+            "technical_name": "rod0014_special_M_g0_01_3"
+          },
+          {
+            "duration": 0.8333333730697632,
+            "id": "rod_attack_M_g0_01_c1",
+            "label": "Staff — Attack · 01-c1",
+            "loop": false,
+            "technical_name": "rod_attack_M_g0_01_c1"
+          },
+          {
+            "duration": 1.0,
+            "id": "rod_attack_M_g0_01_c2",
+            "label": "Staff — Attack · 01-c2",
+            "loop": false,
+            "technical_name": "rod_attack_M_g0_01_c2"
+          },
+          {
+            "duration": 0.9166666865348816,
+            "id": "rod_attack_M_g0_01_c3",
+            "label": "Staff — Attack · 01-c3",
+            "loop": false,
+            "technical_name": "rod_attack_M_g0_01_c3"
+          },
+          {
+            "duration": 2.4166667461395264,
+            "id": "rod_clear_M_g2_01_1",
+            "label": "Staff — Victory · 01-1",
+            "loop": false,
+            "technical_name": "rod_clear_M_g2_01_1"
+          },
+          {
+            "duration": 1.5333335399627686,
+            "id": "rod_clear_M_g2_01_2_lp",
+            "label": "Staff — Victory · 01-2 · loop",
+            "loop": true,
+            "technical_name": "rod_clear_M_g2_01_2_lp"
+          },
+          {
+            "duration": 1.0833333730697632,
+            "id": "rod_idle_M_g2_01_lp",
+            "label": "Staff — Idle · loop",
+            "loop": true,
+            "technical_name": "rod_idle_M_g2_01_lp"
+          },
+          {
+            "duration": 1.6666667461395264,
+            "id": "rod_outgameIdle_M_g2_01_lp",
+            "label": "Staff — Out-of-battle idle · loop",
+            "loop": true,
+            "technical_name": "rod_outgameIdle_M_g2_01_lp"
+          },
+          {
+            "duration": 0.01666666753590107,
+            "id": "rod_profilePose_M_g0_01_lp",
+            "label": "Staff — Profile pose · loop",
+            "loop": true,
+            "technical_name": "rod_profilePose_M_g0_01_lp"
+          },
+          {
+            "duration": 0.01666666753590107,
+            "id": "rod_profilePose_M_g0_02_lp",
+            "label": "Staff — Profile pose · 02 · loop",
+            "loop": true,
+            "technical_name": "rod_profilePose_M_g0_02_lp"
+          },
+          {
+            "duration": 0.6333333849906921,
+            "id": "rod_run_M_g2_01_1_lp",
+            "label": "Staff — Run · 01-1 · loop",
+            "loop": true,
+            "technical_name": "rod_run_M_g2_01_1_lp"
+          },
+          {
+            "duration": 0.16666674613952637,
+            "id": "rod_run_M_g2_01_2",
+            "label": "Staff — Run · 01-2",
+            "loop": false,
+            "technical_name": "rod_run_M_g2_01_2"
+          },
+          {
+            "duration": 0.01666666753590107,
+            "id": "rod_thumbnail_M_g2_01_lp",
+            "label": "Staff — Thumbnail pose · loop",
+            "loop": true,
+            "technical_name": "rod_thumbnail_M_g2_01_lp"
+          }
+        ]
+      },
+      "format": "smashdump-equipment-presentation-v1",
+      "item_id": 302005,
+      "kind": "weapon",
+      "label": "Nocturne Staff",
+      "model": "rod0014_01",
+      "prefab_sha256": "5130563d90e6f3b23a6bb8fa7a0b797eb610c58d08e6d4dc4484808a7c0a814f",
+      "source_logical_path": "Weapons/rod/rod0014/Prefabs/rod0014_01",
+      "weapon_type": 5
     }
   },
   "format": "smashdump-compact-equipment-index-v1"

@@ -126,7 +126,15 @@
     "260": "mns0135_02",
     "258": "mns0137_02",
     "265": "mns0020_05",
-    "256": "mns0134_01"
+    "256": "mns0134_01",
+    "213": "mns0022_04",
+    "212": "mns0029_03",
+    "211": "mns0047_02",
+    "214": "mns0050_02",
+    "209": "mns0105_02",
+    "271": "mns0140_01",
+    "270": "mns0140_02",
+    "267": "mns0142_01"
   },
   "format": "smashdump-3d-compact-monster-index-v1",
   "models": {
@@ -755,7 +763,7 @@
       "model": "mns0021_02"
     },
     "mns0022_01": {
-      "actions": 17,
+      "actions": 18,
       "aliases": [
         "Knight Aberrant"
       ],
@@ -923,7 +931,7 @@
       "model": "mns0028_05"
     },
     "mns0029_01": {
-      "actions": 11,
+      "actions": 12,
       "aliases": [
         "Dancing Flame"
       ],
@@ -1415,7 +1423,7 @@
       "model": "mns0101_02"
     },
     "mns0105_01": {
-      "actions": 20,
+      "actions": 23,
       "aliases": [
         "Stainless Scrapper"
       ],
@@ -1427,7 +1435,7 @@
       "model": "mns0105_01"
     },
     "mns0105_03": {
-      "actions": 20,
+      "actions": 23,
       "aliases": [
         "Metal Scrapper"
       ],
@@ -1653,6 +1661,102 @@
       ],
       "manifest": "manifests/mns0134_01.json.gz",
       "model": "mns0134_01"
+    },
+    "mns0022_04": {
+      "actions": 18,
+      "aliases": [
+        "Knight of the White Rose"
+      ],
+      "display_name": "Knight of the White Rose",
+      "enemy_ids": [
+        213
+      ],
+      "manifest": "manifests/mns0022_04.json.gz",
+      "model": "mns0022_04"
+    },
+    "mns0029_03": {
+      "actions": 12,
+      "aliases": [
+        "Old Flame"
+      ],
+      "display_name": "Old Flame",
+      "enemy_ids": [
+        212
+      ],
+      "manifest": "manifests/mns0029_03.json.gz",
+      "model": "mns0029_03"
+    },
+    "mns0047_02": {
+      "actions": 13,
+      "aliases": [
+        "Tortured Soul"
+      ],
+      "display_name": "Tortured Soul",
+      "enemy_ids": [
+        211
+      ],
+      "manifest": "manifests/mns0047_02.json.gz",
+      "model": "mns0047_02"
+    },
+    "mns0050_02": {
+      "actions": 12,
+      "aliases": [
+        "Grim Rider"
+      ],
+      "display_name": "Grim Rider",
+      "enemy_ids": [
+        214
+      ],
+      "manifest": "manifests/mns0050_02.json.gz",
+      "model": "mns0050_02"
+    },
+    "mns0105_02": {
+      "actions": 23,
+      "aliases": [
+        "Scrapper"
+      ],
+      "display_name": "Scrapper",
+      "enemy_ids": [
+        209
+      ],
+      "manifest": "manifests/mns0105_02.json.gz",
+      "model": "mns0105_02"
+    },
+    "mns0140_01": {
+      "actions": 14,
+      "aliases": [
+        "Hellbound Horror"
+      ],
+      "display_name": "Hellbound Horror",
+      "enemy_ids": [
+        271
+      ],
+      "manifest": "manifests/mns0140_01.json.gz",
+      "model": "mns0140_01"
+    },
+    "mns0140_02": {
+      "actions": 14,
+      "aliases": [
+        "Hellbound Heretic"
+      ],
+      "display_name": "Hellbound Heretic",
+      "enemy_ids": [
+        270
+      ],
+      "manifest": "manifests/mns0140_02.json.gz",
+      "model": "mns0140_02"
+    },
+    "mns0142_01": {
+      "actions": 16,
+      "aliases": [
+        "Ewwnicorn"
+      ],
+      "display_name": "Ewwnicorn",
+      "enemy_ids": [
+        267
+      ],
+      "manifest": "manifests/mns0142_01.json.gz",
+      "model": "mns0142_01"
     }
   },
   "name_index": {
@@ -2159,6 +2263,38 @@
     "Psaro the Manslayer": [
       "mns0134_01",
       "mns0134_01"
+    ],
+    "Knight of the White Rose": [
+      "mns0022_04",
+      "mns0022_04"
+    ],
+    "Old Flame": [
+      "mns0029_03",
+      "mns0029_03"
+    ],
+    "Tortured Soul": [
+      "mns0047_02",
+      "mns0047_02"
+    ],
+    "Grim Rider": [
+      "mns0050_02",
+      "mns0050_02"
+    ],
+    "Scrapper": [
+      "mns0105_02",
+      "mns0105_02"
+    ],
+    "Hellbound Horror": [
+      "mns0140_01",
+      "mns0140_01"
+    ],
+    "Hellbound Heretic": [
+      "mns0140_02",
+      "mns0140_02"
+    ],
+    "Ewwnicorn": [
+      "mns0142_01",
+      "mns0142_01"
     ]
   }
 }

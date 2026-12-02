@@ -1,14 +1,14 @@
 {
   "authority": {
     "compiler_is_source_of_catalogue": true,
-    "complete_snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe",
-    "dictionary_sha256": "fdd70b341f1b31a8e055d4bd863ddf4be7392a47a66433aee0eac90f453dab0a",
+    "complete_snapshot_sha256": "1057916c82ff950f192bf5b67a9e42eb7b30848fb2232b0d46bad3670738eb44",
+    "dictionary_sha256": "f083bca3bffee22370c4d1d38849658ead7a93e4cddff62cae9d2009129931c7",
     "generated": true,
-    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
+    "masterdata_sha256": "cf516ea08221ec7c18120963eb774c5bbe888760d42da2e626d811441a8291e5",
     "numeric_values_manual": false,
-    "runtime_enums_sha256": "25176fa9217003b019b5dab8f0f58bd7d3c833f9540425bcc2d678222eafbfd8"
+    "runtime_enums_sha256": "0656a71f76df3e96642728649ed6bbe7e6a68cf05d44a3f1a1d97ad3b79f7ebf"
   },
-  "baseline_version": "1.7.0.1",
+  "baseline_version": "1.7.1.1",
   "bindings": {
     "panel_profile": {
       "10110020": "panel.10110020",
@@ -1809,7 +1809,7 @@
     "cost_asset_policy": "RESOLVE_THUMBNAIL_LOGICAL_PATH_TO_CERTIFIED_CONVERTED_PNG_SHA256",
     "critical_additive_rate_formula": "add_value/10000 percentage points",
     "fixed_point_scale": 10000,
-    "fixed_point_scale_inference_occurrences": 1762,
+    "fixed_point_scale_inference_occurrences": 1859,
     "healing_interpolation_policy": "DISPLAY_ENDPOINTS_AND_MARK_FORMULA_UNRESOLVED",
     "last_on_hit_condition_policy": "RAW_THRESHOLD_RUNTIME_SEMANTICS_UNRESOLVED",
     "lottery_scale": 10000,
@@ -2040,7 +2040,7 @@
     },
     "vocations": 9
   },
-  "game_version": "1.7.1.1",
+  "game_version": "1.8.0.1",
   "panel_costs": {
     "10110010": {
       "cumulative_by_state": {
@@ -178705,7 +178705,9 @@
         "note": "This slot has one compiled effect state; there is no artificial level selector.",
         "states": [
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Magic Seal Resistance remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "Compatible Memory requirement: Cost 10+.",
               "Compatible Memory requirement: ??? family.",
@@ -178717,16 +178719,17 @@
             "label": "Active effect",
             "outputs": [
               {
+                "caveat": "The additive unit for Magic Seal Resistance is not proven by the static schema.",
                 "label": "Magic Seal Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "MagicSealResistance",
                   "parameter_type": 106,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
                 "label": "Magical Coup de Grâce damage",
@@ -178747,7 +178750,9 @@
       },
       "base_panel_id": 10210181,
       "canonical_panel_id": 10210181,
-      "caveats": [],
+      "caveats": [
+        "The additive unit for Magic Seal Resistance remains unresolved; the raw value is retained instead of being guessed."
+      ],
       "conditions": [
         "Compatible Memory requirement: Cost 10+.",
         "Compatible Memory requirement: ??? family.",
@@ -178772,8 +178777,8 @@
               {
                 "row": {
                   "ability_id": 300940030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 106
                 },
                 "table": "m_ability_correct_parameter"
@@ -182153,6 +182158,18 @@
                 "value": "+3%"
               },
               {
+                "label": "Heal Seal Frequency",
+                "provenance": {
+                  "field": "multiply_value",
+                  "formula": "(raw/10000 - 1) × 100",
+                  "parameter_name": "HealSealFrequency",
+                  "parameter_type": 218,
+                  "raw": 10300,
+                  "table": "m_ability_correct_parameter"
+                },
+                "value": "+3%"
+              },
+              {
                 "label": "Physical damage",
                 "provenance": {
                   "ability_id": 303450050,
@@ -182297,6 +182314,15 @@
                   "add_value": 0,
                   "multiply_value": 10300,
                   "parameter_type": 217
+                },
+                "table": "m_ability_correct_parameter"
+              },
+              {
+                "row": {
+                  "ability_id": 307940030,
+                  "add_value": 0,
+                  "multiply_value": 10300,
+                  "parameter_type": 218
                 },
                 "table": "m_ability_correct_parameter"
               }
@@ -182613,7 +182639,9 @@
         "note": "This slot has one compiled effect state; there is no artificial level selector.",
         "states": [
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "Compatible Memory requirement: Cost 10+.",
               "Compatible Memory requirement: ??? family.",
@@ -182625,16 +182653,17 @@
             "label": "Active effect",
             "outputs": [
               {
+                "caveat": "The additive unit for Attack speed is not proven by the static schema.",
                 "label": "Attack speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "AttackSpeed",
                   "parameter_type": 4,
-                  "raw": 10300,
+                  "raw": 300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+3%"
+                "value": "300 raw additive units"
               },
               {
                 "label": "Physical Coup de Grâce damage",
@@ -182655,7 +182684,9 @@
       },
       "base_panel_id": 10510181,
       "canonical_panel_id": 10510181,
-      "caveats": [],
+      "caveats": [
+        "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+      ],
       "conditions": [
         "Compatible Memory requirement: Cost 10+.",
         "Compatible Memory requirement: ??? family.",
@@ -182680,8 +182711,8 @@
               {
                 "row": {
                   "ability_id": 302220030,
-                  "add_value": 0,
-                  "multiply_value": 10300,
+                  "add_value": 300,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -182801,7 +182832,9 @@
         "note": "This slot has one compiled effect state; there is no artificial level selector.",
         "states": [
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "Compatible Memory requirement: Cost 80+.",
               "Compatible Memory requirement: Deftness 65 or less.",
@@ -182812,16 +182845,17 @@
             "label": "Active effect",
             "outputs": [
               {
+                "caveat": "The additive unit for Attack speed is not proven by the static schema.",
                 "label": "Attack speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "AttackSpeed",
                   "parameter_type": 4,
-                  "raw": 10300,
+                  "raw": 300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+3%"
+                "value": "300 raw additive units"
               },
               {
                 "label": "Physical damage",
@@ -182842,7 +182876,9 @@
       },
       "base_panel_id": 10510191,
       "canonical_panel_id": 10510191,
-      "caveats": [],
+      "caveats": [
+        "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+      ],
       "conditions": [
         "Compatible Memory requirement: Cost 80+.",
         "Compatible Memory requirement: Deftness 65 or less.",
@@ -182866,8 +182902,8 @@
               {
                 "row": {
                   "ability_id": 302220030,
-                  "add_value": 0,
-                  "multiply_value": 10300,
+                  "add_value": 300,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -187180,7 +187216,9 @@
         "note": "This slot has one compiled effect state; there is no artificial level selector.",
         "states": [
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "Compatible Memory requirement: Attack 40+.",
               "Compatible Memory requirement: Cost 70 or less.",
@@ -187205,16 +187243,17 @@
                 "value": "+9"
               },
               {
+                "caveat": "The additive unit for Attack speed is not proven by the static schema.",
                 "label": "Attack speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "AttackSpeed",
                   "parameter_type": 4,
-                  "raw": 10200,
+                  "raw": 200,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+2%"
+                "value": "200 raw additive units"
               },
               {
                 "label": "Magical Coup de Grâce damage",
@@ -187235,7 +187274,9 @@
       },
       "base_panel_id": 20310380,
       "canonical_panel_id": 20310380,
-      "caveats": [],
+      "caveats": [
+        "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+      ],
       "conditions": [
         "Compatible Memory requirement: Attack 40+.",
         "Compatible Memory requirement: Cost 70 or less.",
@@ -187297,8 +187338,8 @@
               {
                 "row": {
                   "ability_id": 302220020,
-                  "add_value": 0,
-                  "multiply_value": 10200,
+                  "add_value": 200,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -187679,7 +187720,9 @@
         "note": "This slot has one compiled effect state; there is no artificial level selector.",
         "states": [
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "Compatible Memory requirement: Deftness 12+.",
               "Compatible Memory requirement: ??? family.",
@@ -187705,16 +187748,17 @@
                 "value": "+9"
               },
               {
+                "caveat": "The additive unit for Attack speed is not proven by the static schema.",
                 "label": "Attack speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "AttackSpeed",
                   "parameter_type": 4,
-                  "raw": 10300,
+                  "raw": 300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+3%"
+                "value": "300 raw additive units"
               },
               {
                 "label": "Magical damage",
@@ -187747,7 +187791,9 @@
       },
       "base_panel_id": 20310400,
       "canonical_panel_id": 20310400,
-      "caveats": [],
+      "caveats": [
+        "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+      ],
       "conditions": [
         "Compatible Memory requirement: Deftness 12+.",
         "Compatible Memory requirement: ??? family.",
@@ -187810,8 +187856,8 @@
               {
                 "row": {
                   "ability_id": 302220030,
-                  "add_value": 0,
-                  "multiply_value": 10300,
+                  "add_value": 300,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -188001,7 +188047,21 @@
         "note": "This slot has one compiled effect state; there is no artificial level selector.",
         "states": [
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Paralysis Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Freeze Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Burn Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Dazzle Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Bleeding Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Magic Seal Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Sleep Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Poison Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Beguile Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Frailty Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Weaken Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Bind Resistance remains unresolved; the raw value is retained instead of being guessed.",
+              "The additive unit for Heal Seal Resistance remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "Compatible Memory requirement: Attack 12+.",
               "Compatible Memory requirement: ??? family.",
@@ -188027,148 +188087,173 @@
                 "value": "+9"
               },
               {
+                "caveat": "The additive unit for Paralysis Resistance is not proven by the static schema.",
                 "label": "Paralysis Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "ParalysisResistance",
                   "parameter_type": 100,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Freeze Resistance is not proven by the static schema.",
                 "label": "Freeze Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "FreezeResistance",
                   "parameter_type": 101,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Burn Resistance is not proven by the static schema.",
                 "label": "Burn Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "BurnResistance",
                   "parameter_type": 102,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Dazzle Resistance is not proven by the static schema.",
                 "label": "Dazzle Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "DazzleResistance",
                   "parameter_type": 103,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Bleeding Resistance is not proven by the static schema.",
                 "label": "Bleeding Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "BleedingResistance",
                   "parameter_type": 104,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Magic Seal Resistance is not proven by the static schema.",
                 "label": "Magic Seal Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "MagicSealResistance",
                   "parameter_type": 106,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Sleep Resistance is not proven by the static schema.",
                 "label": "Sleep Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "SleepResistance",
                   "parameter_type": 110,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Poison Resistance is not proven by the static schema.",
                 "label": "Poison Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "PoisonResistance",
                   "parameter_type": 112,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Beguile Resistance is not proven by the static schema.",
                 "label": "Beguile Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "BeguileResistance",
                   "parameter_type": 111,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Frailty Resistance is not proven by the static schema.",
                 "label": "Frailty Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "FrailtyResistance",
                   "parameter_type": 109,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Weaken Resistance is not proven by the static schema.",
                 "label": "Weaken Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "WeakenResistance",
                   "parameter_type": 117,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
               },
               {
+                "caveat": "The additive unit for Bind Resistance is not proven by the static schema.",
                 "label": "Bind Resistance",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "BindResistance",
                   "parameter_type": 116,
-                  "raw": 9700,
+                  "raw": -300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "-3%"
+                "value": "-300 raw additive units"
+              },
+              {
+                "caveat": "The additive unit for Heal Seal Resistance is not proven by the static schema.",
+                "label": "Heal Seal Resistance",
+                "provenance": {
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
+                  "parameter_name": "HealSealResistance",
+                  "parameter_type": 118,
+                  "raw": -300,
+                  "table": "m_ability_correct_parameter"
+                },
+                "value": "-300 raw additive units"
               },
               {
                 "label": "Physical damage",
@@ -188201,7 +188286,21 @@
       },
       "base_panel_id": 20310390,
       "canonical_panel_id": 20310390,
-      "caveats": [],
+      "caveats": [
+        "The additive unit for Paralysis Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Freeze Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Burn Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Dazzle Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Bleeding Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Magic Seal Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Sleep Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Poison Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Beguile Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Frailty Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Weaken Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Bind Resistance remains unresolved; the raw value is retained instead of being guessed.",
+        "The additive unit for Heal Seal Resistance remains unresolved; the raw value is retained instead of being guessed."
+      ],
       "conditions": [
         "Compatible Memory requirement: Attack 12+.",
         "Compatible Memory requirement: ??? family.",
@@ -188264,8 +188363,8 @@
               {
                 "row": {
                   "ability_id": 303560030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 100
                 },
                 "table": "m_ability_correct_parameter"
@@ -188273,8 +188372,8 @@
               {
                 "row": {
                   "ability_id": 302310030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 101
                 },
                 "table": "m_ability_correct_parameter"
@@ -188282,8 +188381,8 @@
               {
                 "row": {
                   "ability_id": 300990030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 102
                 },
                 "table": "m_ability_correct_parameter"
@@ -188291,8 +188390,8 @@
               {
                 "row": {
                   "ability_id": 301360030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 103
                 },
                 "table": "m_ability_correct_parameter"
@@ -188300,8 +188399,8 @@
               {
                 "row": {
                   "ability_id": 303700030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 104
                 },
                 "table": "m_ability_correct_parameter"
@@ -188309,8 +188408,8 @@
               {
                 "row": {
                   "ability_id": 300940030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 106
                 },
                 "table": "m_ability_correct_parameter"
@@ -188318,8 +188417,8 @@
               {
                 "row": {
                   "ability_id": 303600030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 110
                 },
                 "table": "m_ability_correct_parameter"
@@ -188327,8 +188426,8 @@
               {
                 "row": {
                   "ability_id": 301340030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 112
                 },
                 "table": "m_ability_correct_parameter"
@@ -188336,8 +188435,8 @@
               {
                 "row": {
                   "ability_id": 303580030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 111
                 },
                 "table": "m_ability_correct_parameter"
@@ -188345,8 +188444,8 @@
               {
                 "row": {
                   "ability_id": 301370030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 109
                 },
                 "table": "m_ability_correct_parameter"
@@ -188354,8 +188453,8 @@
               {
                 "row": {
                   "ability_id": 310011030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 117
                 },
                 "table": "m_ability_correct_parameter"
@@ -188363,9 +188462,18 @@
               {
                 "row": {
                   "ability_id": 310020030,
-                  "add_value": 0,
-                  "multiply_value": 9700,
+                  "add_value": -300,
+                  "multiply_value": 10000,
                   "parameter_type": 116
+                },
+                "table": "m_ability_correct_parameter"
+              },
+              {
+                "row": {
+                  "ability_id": 310030030,
+                  "add_value": -300,
+                  "multiply_value": 10000,
+                  "parameter_type": 118
                 },
                 "table": "m_ability_correct_parameter"
               }
@@ -200594,8 +200702,10 @@
               "is_follow_dispose_expression": 0,
               "is_follow_parent_until_emit": 1,
               "is_ignore_hit_stop": 0,
+              "is_suppress_on_max_concurrent": 0,
               "is_visible_in_multi": 0,
               "life_time_frame": 5,
+              "max_concurrent_count": null,
               "name": "Effect_ShadowBind_01",
               "next_projectile_emit_chance": 10000,
               "next_projectile_name": "",
@@ -200690,8 +200800,10 @@
               "is_follow_dispose_expression": 0,
               "is_follow_parent_until_emit": 1,
               "is_ignore_hit_stop": 0,
+              "is_suppress_on_max_concurrent": 0,
               "is_visible_in_multi": 0,
               "life_time_frame": 5,
+              "max_concurrent_count": null,
               "name": "Effect_ShadowBind_02",
               "next_projectile_emit_chance": 10000,
               "next_projectile_name": "",
@@ -200853,8 +200965,10 @@
               "is_follow_dispose_expression": 0,
               "is_follow_parent_until_emit": 1,
               "is_ignore_hit_stop": 0,
+              "is_suppress_on_max_concurrent": 0,
               "is_visible_in_multi": 0,
               "life_time_frame": 5,
+              "max_concurrent_count": null,
               "name": "Effect_ShadowBind_03",
               "next_projectile_emit_chance": 10000,
               "next_projectile_name": "",
@@ -201627,8 +201741,10 @@
               "is_follow_dispose_expression": 0,
               "is_follow_parent_until_emit": 0,
               "is_ignore_hit_stop": 0,
+              "is_suppress_on_max_concurrent": 0,
               "is_visible_in_multi": 0,
               "life_time_frame": 90,
+              "max_concurrent_count": null,
               "name": "Effect_PickSkill_HolyKnight'sJudgment_01",
               "next_projectile_emit_chance": 10000,
               "next_projectile_name": "",
@@ -201763,8 +201879,10 @@
               "is_follow_dispose_expression": 0,
               "is_follow_parent_until_emit": 0,
               "is_ignore_hit_stop": 0,
+              "is_suppress_on_max_concurrent": 0,
               "is_visible_in_multi": 0,
               "life_time_frame": 90,
+              "max_concurrent_count": null,
               "name": "Effect_PickSkill_HolyKnight'sJudgment_02",
               "next_projectile_emit_chance": 10000,
               "next_projectile_name": "",
@@ -201899,8 +202017,10 @@
               "is_follow_dispose_expression": 0,
               "is_follow_parent_until_emit": 0,
               "is_ignore_hit_stop": 0,
+              "is_suppress_on_max_concurrent": 0,
               "is_visible_in_multi": 0,
               "life_time_frame": 90,
+              "max_concurrent_count": null,
               "name": "Effect_PickSkill_HolyKnight'sJudgment_03",
               "next_projectile_emit_chance": 10000,
               "next_projectile_name": "",
@@ -204594,13 +204714,13 @@
   },
   "schema": "smashdump.vocation_mechanics.compiler.v6",
   "source_binding": {
-    "acquisition_seal_sha256": "7e2f89860431080d918690659845d69af5baaf247f68e45f2b002ebf1083dc78",
-    "asset_a_sha256": "d4b7d11cea72fb6ab702667f1a9f7b6f479c7220ed317c147bbc1cc9d68e00ec",
-    "asset_snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe",
-    "dictionary_sha256": "fdd70b341f1b31a8e055d4bd863ddf4be7392a47a66433aee0eac90f453dab0a",
-    "masterdata_sha256": "7cfa1fd61eb7a76339b00d83f834b609f0eaf448a8c46b70c465994f505be54e",
-    "repository_manifest_sha256": "51747daf558d273fa5a94e717186d6cfe2801e2bbe285ff04744b5ac2817a970",
-    "runtime_enums_sha256": "25176fa9217003b019b5dab8f0f58bd7d3c833f9540425bcc2d678222eafbfd8",
+    "acquisition_seal_sha256": "8b4cea2970b84cba06dd8f81ac8e09aa3c2e8fa292cbad9f4dd6b6e3596d5888",
+    "asset_a_sha256": "b0b52316f52249fdf7fabed7e69526fab7b080511043a76a2f848d8cc5ac9038",
+    "asset_snapshot_sha256": "1057916c82ff950f192bf5b67a9e42eb7b30848fb2232b0d46bad3670738eb44",
+    "dictionary_sha256": "f083bca3bffee22370c4d1d38849658ead7a93e4cddff62cae9d2009129931c7",
+    "masterdata_sha256": "cf516ea08221ec7c18120963eb774c5bbe888760d42da2e626d811441a8291e5",
+    "repository_manifest_sha256": "162479a4c838315bd8c822e47ef62fcb2f29023b0f8d14437ac6080c0c91b515",
+    "runtime_enums_sha256": "0656a71f76df3e96642728649ed6bbe7e6a68cf05d44a3f1a1d97ad3b79f7ebf",
     "s1_id": "SMASHDUMP_S1_SUCCESSOR_CONSTRUCTION_R1"
   },
   "trait_profiles": [
@@ -207203,7 +207323,9 @@
         "note": "Select the three tree levels; the clicked node is marked as this node.",
         "states": [
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Movement speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "While controlling a Thief."
             ],
@@ -207212,23 +207334,26 @@
             "label": "Lv1",
             "outputs": [
               {
+                "caveat": "The additive unit for Movement speed is not proven by the static schema.",
                 "label": "Movement speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "MoveSpeed",
                   "parameter_type": 5,
-                  "raw": 10300,
+                  "raw": 300,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+3%"
+                "value": "300 raw additive units"
               }
             ],
             "raw_conditions": [],
             "source_ability_id": 305140010
           },
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Movement speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "While controlling a Thief."
             ],
@@ -207237,23 +207362,26 @@
             "label": "Lv2",
             "outputs": [
               {
+                "caveat": "The additive unit for Movement speed is not proven by the static schema.",
                 "label": "Movement speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "MoveSpeed",
                   "parameter_type": 5,
-                  "raw": 10500,
+                  "raw": 500,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+5%"
+                "value": "500 raw additive units"
               }
             ],
             "raw_conditions": [],
             "source_ability_id": 305140020
           },
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Movement speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "While controlling a Thief."
             ],
@@ -207262,16 +207390,17 @@
             "label": "Lv3",
             "outputs": [
               {
+                "caveat": "The additive unit for Movement speed is not proven by the static schema.",
                 "label": "Movement speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "MoveSpeed",
                   "parameter_type": 5,
-                  "raw": 11000,
+                  "raw": 1000,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+10%"
+                "value": "1,000 raw additive units"
               }
             ],
             "raw_conditions": [],
@@ -207308,7 +207437,9 @@
           "305140030": "level_3"
         }
       },
-      "caveats": [],
+      "caveats": [
+        "The additive unit for Movement speed remains unresolved; the raw value is retained instead of being guessed."
+      ],
       "conditions": [
         "While controlling a Thief."
       ],
@@ -207324,8 +207455,8 @@
             {
               "row": {
                 "ability_id": 305140010,
-                "add_value": 0,
-                "multiply_value": 10300,
+                "add_value": 300,
+                "multiply_value": 10000,
                 "parameter_type": 5
               },
               "table": "m_ability_correct_parameter"
@@ -207348,8 +207479,8 @@
             {
               "row": {
                 "ability_id": 305140020,
-                "add_value": 0,
-                "multiply_value": 10500,
+                "add_value": 500,
+                "multiply_value": 10000,
                 "parameter_type": 5
               },
               "table": "m_ability_correct_parameter"
@@ -207372,8 +207503,8 @@
             {
               "row": {
                 "ability_id": 1000002008,
-                "add_value": 0,
-                "multiply_value": 11000,
+                "add_value": 1000,
+                "multiply_value": 10000,
                 "parameter_type": 5
               },
               "table": "m_ability_correct_parameter"
@@ -208455,7 +208586,9 @@
         "note": "Select the three tree levels; the clicked node is marked as this node.",
         "states": [
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Movement speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "While controlling a Ranger."
             ],
@@ -208464,23 +208597,26 @@
             "label": "Lv1",
             "outputs": [
               {
+                "caveat": "The additive unit for Movement speed is not proven by the static schema.",
                 "label": "Movement speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "MoveSpeed",
                   "parameter_type": 5,
-                  "raw": 10500,
+                  "raw": 500,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+5%"
+                "value": "500 raw additive units"
               }
             ],
             "raw_conditions": [],
             "source_ability_id": 306760001
           },
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Movement speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "While controlling a Ranger."
             ],
@@ -208489,23 +208625,26 @@
             "label": "Lv2",
             "outputs": [
               {
+                "caveat": "The additive unit for Movement speed is not proven by the static schema.",
                 "label": "Movement speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "MoveSpeed",
                   "parameter_type": 5,
-                  "raw": 10700,
+                  "raw": 700,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+7%"
+                "value": "700 raw additive units"
               }
             ],
             "raw_conditions": [],
             "source_ability_id": 306760011
           },
           {
-            "caveats": [],
+            "caveats": [
+              "The additive unit for Movement speed remains unresolved; the raw value is retained instead of being guessed."
+            ],
             "conditions": [
               "While controlling a Ranger."
             ],
@@ -208514,16 +208653,17 @@
             "label": "Lv3",
             "outputs": [
               {
+                "caveat": "The additive unit for Movement speed is not proven by the static schema.",
                 "label": "Movement speed",
                 "provenance": {
-                  "field": "multiply_value",
-                  "formula": "(raw/10000 - 1) × 100",
+                  "field": "add_value",
+                  "formula": "unit semantics unresolved; raw value retained",
                   "parameter_name": "MoveSpeed",
                   "parameter_type": 5,
-                  "raw": 11200,
+                  "raw": 1200,
                   "table": "m_ability_correct_parameter"
                 },
-                "value": "+12%"
+                "value": "1,200 raw additive units"
               }
             ],
             "raw_conditions": [],
@@ -208560,7 +208700,9 @@
           "306760021": "level_3"
         }
       },
-      "caveats": [],
+      "caveats": [
+        "The additive unit for Movement speed remains unresolved; the raw value is retained instead of being guessed."
+      ],
       "conditions": [
         "While controlling a Ranger."
       ],
@@ -208576,8 +208718,8 @@
             {
               "row": {
                 "ability_id": 306760001,
-                "add_value": 0,
-                "multiply_value": 10500,
+                "add_value": 500,
+                "multiply_value": 10000,
                 "parameter_type": 5
               },
               "table": "m_ability_correct_parameter"
@@ -208600,8 +208742,8 @@
             {
               "row": {
                 "ability_id": 306760011,
-                "add_value": 0,
-                "multiply_value": 10700,
+                "add_value": 700,
+                "multiply_value": 10000,
                 "parameter_type": 5
               },
               "table": "m_ability_correct_parameter"
@@ -208624,8 +208766,8 @@
             {
               "row": {
                 "ability_id": 306760021,
-                "add_value": 0,
-                "multiply_value": 11200,
+                "add_value": 1200,
+                "multiply_value": 10000,
                 "parameter_type": 5
               },
               "table": "m_ability_correct_parameter"
@@ -214117,7 +214259,9 @@
           "special_effect_id": 901290100
         },
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases the character's normal attack speed.",
           "is_permanent": false,
@@ -214126,16 +214270,17 @@
           "name": "Normal Attack Speed",
           "outputs": [
             {
+              "caveat": "The additive unit for Attack speed is not proven by the static schema.",
               "label": "Attack speed",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(raw/10000 - 1) × 100",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "AttackSpeed",
                 "parameter_type": 4,
-                "raw": 10300,
+                "raw": 300,
                 "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "300 raw additive units"
             }
           ],
           "raw_conditions": [],
@@ -214145,8 +214290,8 @@
               {
                 "row": {
                   "ability_id": 302220030,
-                  "add_value": 0,
-                  "multiply_value": 10300,
+                  "add_value": 300,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -214181,7 +214326,9 @@
           "special_effect_id": 901330030
         },
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases the character's normal attack speed.",
           "is_permanent": true,
@@ -214190,16 +214337,17 @@
           "name": "(Hero) Normal Attack Speed",
           "outputs": [
             {
+              "caveat": "The additive unit for Attack speed is not proven by the static schema.",
               "label": "Attack speed",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(raw/10000 - 1) × 100",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "AttackSpeed",
                 "parameter_type": 4,
-                "raw": 10100,
+                "raw": 100,
                 "table": "m_ability_correct_parameter"
               },
-              "value": "+1%"
+              "value": "100 raw additive units"
             }
           ],
           "raw_conditions": [],
@@ -214209,8 +214357,8 @@
               {
                 "row": {
                   "ability_id": 302220010,
-                  "add_value": 0,
-                  "multiply_value": 10100,
+                  "add_value": 100,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"
@@ -215339,7 +215487,9 @@
           "special_effect_id": 901690100
         },
         {
-          "caveats": [],
+          "caveats": [
+            "The additive unit for Attack speed remains unresolved; the raw value is retained instead of being guessed."
+          ],
           "conditions": [],
           "description": "Increases the character's normal attack speed.",
           "is_permanent": false,
@@ -215348,16 +215498,17 @@
           "name": "Normal Attack Speed",
           "outputs": [
             {
+              "caveat": "The additive unit for Attack speed is not proven by the static schema.",
               "label": "Attack speed",
               "provenance": {
-                "field": "multiply_value",
-                "formula": "(raw/10000 - 1) × 100",
+                "field": "add_value",
+                "formula": "unit semantics unresolved; raw value retained",
                 "parameter_name": "AttackSpeed",
                 "parameter_type": 4,
-                "raw": 10300,
+                "raw": 300,
                 "table": "m_ability_correct_parameter"
               },
-              "value": "+3%"
+              "value": "300 raw additive units"
             }
           ],
           "raw_conditions": [],
@@ -215367,8 +215518,8 @@
               {
                 "row": {
                   "ability_id": 302220030,
-                  "add_value": 0,
-                  "multiply_value": 10300,
+                  "add_value": 300,
+                  "multiply_value": 10000,
                   "parameter_type": 4
                 },
                 "table": "m_ability_correct_parameter"

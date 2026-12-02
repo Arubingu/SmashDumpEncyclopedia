@@ -114,7 +114,7 @@
     }
   },
   "authority_state": "CURRENT_GENERATED",
-  "baseline_version": "1.7.0.1",
+  "baseline_version": "1.7.1.1",
   "candidate_only": true,
   "category_identity_policies": {
     "abilities": {
@@ -204,7 +204,7 @@
     }
   },
   "deferred_not_in_this_patch": [],
-  "game_version": "1.7.1.1",
+  "game_version": "1.8.0.1",
   "generated_utc": null,
   "item_corrections": {
     "profile_pose_class_fallback": {
@@ -477,6 +477,85 @@
       "publication": {
         "public_visible": true
       }
+    },
+    {
+      "entity": {
+        "baseline": {},
+        "category": "enemies",
+        "current": {
+          "authority_state": "UNRESOLVED_WITH_REASON",
+          "current_source_proof": {
+            "enemy_kind_id": 267,
+            "main_team_rows": 0,
+            "nonmain_team_rows": 0,
+            "placement_team_count": 0,
+            "template_ids": [
+              326711
+            ]
+          },
+          "enemy_kind_id": 267,
+          "family_name": "Ewwnicorn",
+          "hidden_by_default_reason": "Current enemy identity exists, but current source does not prove a top-level public or technical placement classification.",
+          "publication_state": "ENTITY_UNRESOLVED",
+          "reference_identity_state": "ENTITY_UNRESOLVED",
+          "search_aliases": [
+            "Ewwnicorn"
+          ],
+          "stage_contexts": [],
+          "template_ids": [
+            326711
+          ],
+          "unit_family": 2,
+          "unit_family_ids": [
+            2
+          ],
+          "unit_family_name": "Beast",
+          "unit_family_names": [
+            "Beast"
+          ],
+          "visibility_status": "ENTITY_UNRESOLVED"
+        },
+        "description": {
+          "missing": false,
+          "text": "Pronged ponies preposterously proud of their horns and manes. Their powerful healing spells are enough to annoy the most ardent adventurers."
+        },
+        "display_asset": {
+          "confidence": 1.0,
+          "fallback_url": "../../../assets/current/5f2a1847622c0d4575a68cfd7b0a999388d9e2a35394c17cb571f3c162324f94.webp",
+          "locale": "neutral",
+          "logical_path": "UI/Download/productimage/mns/prt_tmb_mns_mns0142_01",
+          "match_method": "EXACT_CURRENT_LOGICAL_PATH",
+          "orientation": "AS_STORED",
+          "role": "source_asset",
+          "sha256": "5f2a1847622c0d4575a68cfd7b0a999388d9e2a35394c17cb571f3c162324f94",
+          "url": "../../../assets/current/5f2a1847622c0d4575a68cfd7b0a999388d9e2a35394c17cb571f3c162324f94.webp"
+        },
+        "evidence": {
+          "grouped_by": "m_enemy.enemy_kind_id",
+          "kind_id": 267,
+          "template_count": 1
+        },
+        "facts": [
+          "0 stage appearance(s)"
+        ],
+        "id": "kind:267",
+        "name": {
+          "fallback": false,
+          "key": "Status/EnemyName/status_enemyname_267_name",
+          "locale": "en",
+          "missing": false,
+          "text": "Ewwnicorn"
+        },
+        "r5_ref": {
+          "category": "enemies",
+          "id": "kind:267"
+        },
+        "status": "Added",
+        "subtitle": "Unresolved enemy identity"
+      },
+      "publication": {
+        "public_visible": true
+      }
     }
   ],
   "s1_authority_state": "CURRENT_GENERATED",
@@ -486,7 +565,7 @@
   },
   "source_database": {
     "authority": "certified current source",
-    "snapshot_sha256": "6359f488baeed5ce78814b69e3d85eb17804f31eb52ad94cdc0f58f1f558e6fe"
+    "snapshot_sha256": "1057916c82ff950f192bf5b67a9e42eb7b30848fb2232b0d46bad3670738eb44"
   },
   "stage_ui_corrections": {
     "scope": "current-source derived; no predecessor chapter identity carry-forward"

@@ -7,10 +7,10 @@
   <script>globalThis.__SMASHDUMP_STARTUP_LAB_CLOCK__={started:performance.now(),wall_started:Date.now()};</script>
   <style id="startupLabLoadingStyle">#startupLabLoading{position:fixed;inset:0;z-index:2147483646;display:grid;place-items:center;background:rgba(6,10,15,.94);color:#eef3f8;font:600 16px system-ui,sans-serif}#startupLabLoading>div{display:grid;gap:8px;padding:22px 28px;border:1px solid #34404d;border-radius:14px;background:#151b22}#startupLabLoading span{font-weight:400;color:#b8c2cc}</style>
   <script>if(new URLSearchParams(location.search).get('embedded')==='1')document.documentElement.classList.add('sd-embedded');</script>
-  <link rel="stylesheet" href="styles/styles.css?release=22f5c1546e3ecca9">
-  <link rel="stylesheet" href="styles/encyclopedia_extensions.css?release=22f5c1546e3ecca9">
-  <link rel="preload" href="startup/runtime.json?source=9a0e421a0bb0421fc47f179fd6e9579cabab06d6bfb6e54f4c60c4bed8918239" as="fetch" crossorigin="anonymous">
-<link rel="stylesheet" href="styles/encyclopedia_3d_pilot.css?release=22f5c1546e3ecca9">
+  <link rel="stylesheet" href="styles/styles.css?release=20f463ca9b200850">
+  <link rel="stylesheet" href="styles/encyclopedia_extensions.css?release=20f463ca9b200850">
+  <link rel="preload" href="startup/runtime.json?source=c749dfe278ba4fe12a5eca41793ec864d5c2d1432aee4e3071e79ed60f51ff95" as="fetch" crossorigin="anonymous">
+<link rel="stylesheet" href="styles/encyclopedia_3d_pilot.css?release=20f463ca9b200850">
 <!-- SMASHDUMP_ENCYCLOPEDIA_BROWSER_INTEGRATION_R5_4 -->
 </head>
 <body>
@@ -27,7 +27,7 @@
     <div class="version-block"><span>Version comparison</span><strong id="versionLabel">Loading…</strong></div>
   </header>
 
-  <section class="scope-note"><span class="dot"></span><strong>Encyclopedia 0.1.31</strong><span>Responsive Encyclopedia interface with the accepted current-data presentation. The production Archive Browser is untouched.</span></section>
+  <section class="scope-note"><span class="dot"></span><strong>Encyclopedia 0.1.32</strong><span>Responsive Encyclopedia interface with the accepted current-data presentation. The production Archive Browser is untouched.</span></section>
 
   <main class="app-shell">
     <aside class="sidebar">
@@ -80,93 +80,16 @@
   </aside>
 
 <div id="toast" class="toast" role="status"></div>
-<script src="scripts/public_static_transport.js?release=22f5c1546e3ecca9"></script>
-<script src="data/encyclopedia_snapshots_bootstrap.js?release=22f5c1546e3ecca9"></script>
-<script src="data/encyclopedia_changelog_bootstrap.js?release=22f5c1546e3ecca9"></script>
-<script src="data/encyclopedia_release_dates.js?release=22f5c1546e3ecca9"></script>
-<script src="data/encyclopedia_memory_eligibility.js?release=22f5c1546e3ecca9"></script>
-<script>(()=>{const script=document.createElement('script');script.src=new URL('scripts/encyclopedia_3d_pilot.js?release=22f5c1546e3ecca9',location.href).href;document.body.appendChild(script)})()</script>
-<script src="scripts/encyclopedia_extensions_bootstrap.js?release=22f5c1546e3ecca9"></script>
-<script src="scripts/encyclopedia_startup_render_coalescer.js?release=22f5c1546e3ecca9"></script>
-<script src="scripts/app.js?release=22f5c1546e3ecca9"></script>
-<script>
-/* SmashDump Encyclopedia release overlay: Memory eligibility badges, changelog item filtering and release history loading. */
-(()=>{'use strict';
-  const MARKER='SMASHDUMP_ENCYCLOPEDIA_RELEASE_OVERLAY';
-  if(globalThis.__SMASHDUMP_ENCYCLOPEDIA_RELEASE_OVERLAY__)return;
-
-  const eligibilityProjection=globalThis.__SMASHDUMP_MEMORY_ELIGIBILITY_R2__;
-  if(eligibilityProjection?.schema!=='smashdump.encyclopedia.memory-eligibility.r2')throw new Error('Encyclopedia R2 Memory eligibility projection is missing');
-  const conditionsByEffect=new Map(Object.entries(eligibilityProjection.effects||{}).map(([id,row])=>[String(id),row]));
-
-  const diagnostics={marker:MARKER,eligibility_rows_patched:0,changelog_items_before:0,changelog_items_after:0,changelog_items_removed:[]};
-  const patchEligibility=value=>{
-    if(!value||typeof value!=='object')return value;
-    if(Array.isArray(value)){for(const item of value)patchEligibility(item);return value}
-    const effects=Array.isArray(value.source_effect_ids)?value.source_effect_ids.map(String):[];
-    const derived=effects.map(id=>conditionsByEffect.get(id)).filter(Boolean);
-    if(derived.length){
-      const existing=Array.isArray(value.eligibility_conditions)?value.eligibility_conditions:[];
-      const seen=new Set(existing.map(row=>`${row?.condition_type}:${row?.condition_param}`));
-      for(const row of derived)if(!seen.has(`${row.condition_type}:${row.condition_param}`)){existing.push({...row});seen.add(`${row.condition_type}:${row.condition_param}`);diagnostics.eligibility_rows_patched++}
-      value.eligibility_conditions=existing;
-    }
-    for(const child of Object.values(value))patchEligibility(child);
-    return value;
-  };
-
-  const originalFetch=globalThis.fetch.bind(globalThis);
-  globalThis.fetch=async(...args)=>{
-    const response=await originalFetch(...args);
-    let url='';try{url=new URL(typeof args[0]==='string'?args[0]:args[0]?.url,location.href).pathname}catch{}
-    if(!/memory_semantic_stage3_r3\.json$|startup(?:_details_r11|\/details)\/memories\//.test(url))return response;
-    const originalJson=response.json.bind(response);
-    response.json=async()=>patchEligibility(await originalJson());
-    return response;
-  };
-
-  const loadChangelog=()=>{
-    if(document.querySelector('script[data-release-overlay-changelog]'))return;
-    const script=document.createElement('script');
-    script.src=new URL('scripts/encyclopedia_changelog.js?release=22f5c1546e3ecca9',location.href).href;
-    script.dataset.releaseOverlayChangelog='r1';
-    document.body.appendChild(script);
-  };
-
-  const loadReleaseEvidence=async()=>{
-    for(let attempt=0;attempt<400&&!globalThis.__SMASHDUMP_STAGE3_R3_1__;attempt++)await new Promise(resolve=>setTimeout(resolve,25));
-    if(!globalThis.__SMASHDUMP_STAGE3_R3_1__)throw new Error('Encyclopedia renderer did not become ready for release evidence');
-    if(document.querySelector('script[data-release-overlay-release]'))return;
-    const script=document.createElement('script');
-    script.src=new URL('scripts/encyclopedia_release_history.js?release=22f5c1546e3ecca9',location.href).href;
-    script.dataset.releaseOverlayRelease='r1';
-    document.body.appendChild(script);
-  };
-
-  const ready=Promise.resolve(globalThis.__SMASHDUMP_STARTUP_LAB_DATA__).then(data=>{
-    patchEligibility(data);
-    const validItems=new Set((data?.categories?.items||[]).map(row=>`items:${String(row?.id)}`));
-    const changelog=globalThis.__SMASHDUMP_ENCYCLOPEDIA_CHANGELOG__;
-    for(const entry of changelog?.entries||[]){
-      if(String(entry?.content_version)!=='1.7.1.1')continue;
-      for(const changeType of ['added','changed','removed'])for(const group of entry?.content?.[changeType]||[]){
-        if(group?.category!=='items'||!Array.isArray(group.items))continue;
-        diagnostics.changelog_items_before+=group.items.length;
-        const kept=[];
-        for(const item of group.items)(validItems.has(String(item?.target_key))?kept:diagnostics.changelog_items_removed).push(item);
-        group.items=kept;group.count=kept.length;
-        diagnostics.changelog_items_after+=kept.length;
-      }
-    }
-    loadChangelog();
-    loadReleaseEvidence().catch(error=>console.error(MARKER,error));
-    return diagnostics;
-  }).catch(error=>{diagnostics.error=String(error?.stack||error);console.error(MARKER,error);throw error});
-
-  globalThis.__SMASHDUMP_ENCYCLOPEDIA_RELEASE_OVERLAY__={marker:MARKER,ready,diagnostics,patchEligibility};
-})();
-</script>
-
+<script src="scripts/public_static_transport.js?release=20f463ca9b200850"></script>
+<script src="data/encyclopedia_snapshots_bootstrap.js?release=20f463ca9b200850"></script>
+<script src="data/encyclopedia_changelog_bootstrap.js?release=20f463ca9b200850"></script>
+<script src="scripts/encyclopedia_changelog.js?release=20f463ca9b200850"></script>
+<script src="data/encyclopedia_release_dates.js?release=20f463ca9b200850"></script>
+<script src="scripts/encyclopedia_release_history.js?release=20f463ca9b200850"></script>
+<script>(()=>{const script=document.createElement('script');script.src=new URL('scripts/encyclopedia_3d_pilot.js?release=20f463ca9b200850',location.href).href;document.body.appendChild(script)})()</script>
+<script src="scripts/encyclopedia_extensions_bootstrap.js?release=20f463ca9b200850"></script>
+<script src="scripts/encyclopedia_startup_render_coalescer.js?release=20f463ca9b200850"></script>
+<script src="scripts/app.js?release=20f463ca9b200850"></script>
 <!-- SMASHDUMP_BROWSER_REPAIR_STAGE1_FOUNDATION_R1 -->
 <!-- SMASHDUMP_STAGE3_R5_13_STAGE_BROWSER_LIVE_TAKEOVER_CORRECTED_R5 -->
 <!-- SMASHDUMP_STAGE3_R5_13_STAGE_BROWSER_INTERACTION_AND_PRESENTATION_CORRECTED_R6 -->
